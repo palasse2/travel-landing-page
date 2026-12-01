@@ -605,8 +605,11 @@
   display: flex; align-items: flex-end; justify-content: flex-end;
 }
 .bonus-img {
-  object-fit: contain;
-  background: rgba(39,80,57,0.05);
+  width: 140px; height: 140px;
+  object-fit: contain; display: block;
+  transform: translateY(10px) rotate(4deg);
+  transition: transform 0.35s cubic-bezier(0.22,1,0.36,1);
+  filter: drop-shadow(0 8px 18px rgba(0,0,0,0.13));
 }
 .bonus-card:hover .bonus-img { transform: translateY(4px) rotate(2deg) scale(1.05); }
 
@@ -638,7 +641,7 @@
 /* badge: hidden on desktop */
 .bonus-badge { display: none; }
 
-/* ── MOBILE FIXES ── */
+/* ── MOBILE ── */
 @media (max-width: 768px) {
   .bonus-card {
     flex-direction: column;
@@ -652,13 +655,19 @@
     position: relative;
     display: block;
     width: 100%;
-    height: 210px;
+    height: 170px;
     align-self: auto;
+    background: var(--sand);
+  }
+  .bonus-card.whatsapp-card .bonus-img-wrap {
+    background: var(--green-deep);
   }
   .bonus-img {
     width: 100%;
-    height: 210px;
-    object-fit: cover;
+    height: 170px;
+    object-fit: contain;
+    padding: 10px;
+    box-sizing: border-box;
     transform: none;
     filter: none;
   }
