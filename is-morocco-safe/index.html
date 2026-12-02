@@ -271,6 +271,16 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
 .footer-links a:hover { color:rgba(255,255,255,0.8); }
 .footer-copy { font-size:12px; color:rgba(255,255,255,0.25); }
 
+/* RELATED GUIDES */
+.related-section { padding:100px 0; background:var(--sand); }
+.related-grid { display:grid; grid-template-columns:1fr; gap:20px; margin-top:36px; }
+.related-card { display:block; text-decoration:none; color:inherit; border-radius:24px; border:1.5px solid rgba(39,80,57,0.08); background:#fff; overflow:hidden; box-shadow:0 8px 30px rgba(39,80,57,0.06); transition:transform .25s, box-shadow .25s; }
+.related-card:hover { transform:translateY(-3px); box-shadow:0 12px 32px rgba(39,80,57,0.1); }
+.related-img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; background:var(--green-pale); }
+.related-title { font-size:17px; font-weight:800; color:var(--dark); line-height:1.35; letter-spacing:-0.01em; padding:20px 24px 24px; }
+@media (min-width:768px) { .related-grid { grid-template-columns:repeat(3,1fr); } }
+@media (max-width:640px) { .related-section { padding:72px 0; } }
+
 /* REVEAL (only when JS is on) */
 .js .reveal { opacity:0; transform:translateY(28px); transition:opacity .65s ease, transform .65s ease; }
 .js .reveal.visible { opacity:1; transform:translateY(0); }
@@ -508,11 +518,11 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
 
 <!-- NAV -->
 <nav id="navbar">
-  <a href="https://travelreadz.com/" class="nav-logo" onclick="window.gtag&&gtag('event','click_home',{button_location:'nav_logo'})">
+  <a href="https://www.travelreadz.com/" class="nav-logo" onclick="window.gtag&&gtag('event','click_home',{button_location:'nav_logo'})">
     <img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1778849739/Untitled_design_ik5bmt.png" alt="Travel Readz" class="nav-logo-img" width="120" height="38">
   </a>
   <div class="nav-right">
-    <a href="#" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'nav'})">Get the guide</a>
+    <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'nav'})">Get the guide</a>
   </div>
 </nav>
 
@@ -525,7 +535,7 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
     <p class="hero-sub">Yes - If You Know The System. No Sugarcoating, By A Moroccan Local.</p>
     <div class="hero-author"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1795649253/Picsart_26-11-25_23-26-11-578_tm9aia.jpg" alt="Soufiane, Agadir, Morocco" width="44" height="44"><span>By Soufiane, local in Agadir.<small>Last updated November 2026</small></span></div>
     <div class="hero-actions">
-      <a href="www.travelreadz.com" class="btn-pill btn-primary btn-hero" onclick="window.gtag&&gtag('event','click_buy',{button_location:'hero'})">Get The Full Safety Guide - $12.99 →</a>
+      <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" class="btn-pill btn-primary btn-hero" onclick="window.gtag&&gtag('event','click_buy',{button_location:'hero'})">Get The Full Safety Guide - $12.99 →</a>
       <p class="hero-trust">Instant PDF · 7-day guarantee · Lifetime access</p>
     </div>
   </div>
@@ -569,7 +579,7 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
       </div>
     </div>
 
-    <p class="buy-note reveal">These are just 3. The guide has every scam by city, with the exact scripts to shut each one down. <a href="www.travelreadz.com" onclick="window.gtag&&gtag('event','click_buy',{button_location:'scams'})">Get the guide - $12.99 →</a></p>
+    <p class="buy-note reveal">These are just 3. The guide has every scam by city, with the exact scripts to shut each one down. <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" onclick="window.gtag&&gtag('event','click_buy',{button_location:'scams'})">Get the guide - $12.99 →</a></p>
   </div>
 </section>
 
@@ -592,7 +602,7 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
       </table>
     </div>
     <p class="table-note reveal">Full price list for Marrakech, Fes, Agadir &amp; Chefchaouen is inside the guide.</p>
-    <p class="buy-note reveal">One avoided overcharge pays for the guide. <a href="www.travelreadz.com" onclick="window.gtag&&gtag('event','click_buy',{button_location:'prices'})">Get the full price list - $12.99 →</a></p>
+    <p class="buy-note reveal">One avoided overcharge pays for the guide. <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" onclick="window.gtag&&gtag('event','click_buy',{button_location:'prices'})">Get the full price list - $12.99 →</a></p>
   </div>
 </section>
 
@@ -603,7 +613,8 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
     <h2 class="section-title reveal reveal-delay-1">What To Wear In Morocco</h2>
     <div class="wear-card reveal reveal-delay-2" style="margin-top:36px;">
       <p><strong>You don't need a hijab.</strong> Cover your shoulders in the medina. A bikini is OK on the beach in Agadir. At night, stay on main streets.</p>
-      <p>This is covered in detail in the <a href="www.travelreadz.com" onclick="window.gtag&&gtag('event','click_buy',{button_location:'solo_female'})">Solo Female chapter</a> of the guide: what to wear in each city, and what to say when someone follows you.</p>
+      <p>This is covered in detail in the <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" onclick="window.gtag&&gtag('event','click_buy',{button_location:'solo_female'})">Solo Female chapter</a> of the guide: what to wear in each city, and what to say when someone follows you.</p>
+      <p>Travelling alone? Read my full <a href="/solo-female-morocco" onclick="window.gtag&&gtag('event','click_internal',{button_location:'wear_soft_cta'})">solo female travel guide to Morocco</a> for hammams, night trains, riads and more.</p>
     </div>
   </div>
 </section>
@@ -659,7 +670,7 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
         <p class="faq-a">No. Use sealed bottled water for drinking and brushing your teeth. Tap water is fine for showering.</p>
       </div>
     </div>
-    <p class="buy-note reveal">Want every phrase, price and city rule in one place? <a href="www.travelreadz.com" onclick="window.gtag&&gtag('event','click_buy',{button_location:'faq'})">Get the guide - $12.99 →</a></p>
+    <p class="buy-note reveal">Want every phrase, price and city rule in one place? <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" onclick="window.gtag&&gtag('event','click_buy',{button_location:'faq'})">Get the guide - $12.99 →</a></p>
   </div>
 </section>
 
@@ -719,7 +730,7 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
 
       <div class="mid-cta">
         <p><strong>The guide has the full transport section:</strong> real fares, routes and the exact words to use with drivers, city by city.</p>
-        <a href="www.travelreadz.com" class="btn-pill btn-light" onclick="window.gtag&&gtag('event','click_buy',{button_location:'article_mid'})">Get the guide - $12.99 →</a>
+        <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" class="btn-pill btn-light" onclick="window.gtag&&gtag('event','click_buy',{button_location:'article_mid'})">Get the guide - $12.99 →</a>
       </div>
 
       <h3 id="q-money">Money, bargaining and tipping</h3>
@@ -768,7 +779,7 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
 
       <div class="mid-cta">
         <p><strong>Want every scam, price and phrase in one place?</strong> The full 205-page guide is written by me, a local, so you arrive knowing what most tourists spend a whole trip finding out.</p>
-        <a href="https://travelreadz1.gumroad.com/l/Basic?wanted=true" class="btn-pill btn-light" onclick="window.gtag&&gtag('event','click_buy',{button_location:'article_end'})">Get Instant Access - $12.99 →</a>
+        <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" class="btn-pill btn-light" onclick="window.gtag&&gtag('event','click_buy',{button_location:'article_end'})">Get Instant Access - $12.99 →</a>
       </div>
     </div>
   </div>
@@ -1147,21 +1158,47 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
     <h2 class="cta-title reveal reveal-delay-1">Don't Learn The Hard Way. Get The Guide.</h2>
     <p class="cta-sub reveal reveal-delay-2">All scams, all real prices, all phrases, what to wear in each city.</p>
     <div class="cta-actions reveal reveal-delay-3">
-      <a href="https://travelreadz1.gumroad.com/l/Basic?wanted=true" class="btn-pill btn-cta-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'final_cta'})">Get Instant Access - $12.99 →</a>
+      <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" class="btn-pill btn-cta-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'final_cta'})">Get Instant Access - $12.99 →</a>
     </div>
     <div class="cta-trust reveal"><img src="https://i.ibb.co/x8HbqXPp/payment-Capture-removebg-preview.png" alt="Payment methods" loading="lazy" width="260" height="60"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1795622044/7-Day_Money-Back_Guarantee_Badge_woun2d.webp" alt="Money-back guarantee" loading="lazy" width="160" height="120"></div>
     <p class="cta-guarantee reveal reveal-delay-4">📥 Instant PDF download · Works offline · Lifetime access &amp; free updates</p>
   </div>
 </section>
 
+<!-- RELATED GUIDES -->
+<section class="related-section">
+  <div class="container">
+    <p class="section-label reveal">More Guides</p>
+    <h2 class="section-title reveal reveal-delay-1">You May Also Like</h2>
+    <div class="related-grid">
+      <!-- CARD 1: replace IMAGE_URL_1, ARTICLE_TITLE_1 and ARTICLE_LINK_1 -->
+      <a href="ARTICLE_LINK_1" class="related-card reveal">
+        <img src="IMAGE_URL_1" alt="ARTICLE_TITLE_1" class="related-img" width="600" height="375" loading="lazy">
+        <span class="related-title">ARTICLE_TITLE_1</span>
+      </a>
+      <!-- CARD 2: replace IMAGE_URL_2, ARTICLE_TITLE_2 and ARTICLE_LINK_2 -->
+      <a href="ARTICLE_LINK_2" class="related-card reveal reveal-delay-1">
+        <img src="IMAGE_URL_2" alt="ARTICLE_TITLE_2" class="related-img" width="600" height="375" loading="lazy">
+        <span class="related-title">ARTICLE_TITLE_2</span>
+      </a>
+      <!-- CARD 3: replace IMAGE_URL_3, ARTICLE_TITLE_3 and ARTICLE_LINK_3 -->
+      <a href="ARTICLE_LINK_3" class="related-card reveal reveal-delay-2">
+        <img src="IMAGE_URL_3" alt="ARTICLE_TITLE_3" class="related-img" width="600" height="375" loading="lazy">
+        <span class="related-title">ARTICLE_TITLE_3</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
   <div class="container footer-inner">
-    <a href="https://travelreadz.com/"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1778849739/Untitled_design_ik5bmt.png" alt="Travel Readz" class="footer-logo-img" width="100" height="32" loading="lazy"></a>
+    <a href="https://www.travelreadz.com/"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1778849739/Untitled_design_ik5bmt.png" alt="Travel Readz" class="footer-logo-img" width="100" height="32" loading="lazy"></a>
     <ul class="footer-links">
       <li><a href="#local-answers">Local Answers</a></li>
+      <li><a href="https://www.travelreadz.com/">Back to Home</a></li>
       <li><a href="mailto:hello@travelreadz.com">Contact</a></li>
-      <li><a href="https://travelreadz1.gumroad.com/l/Basic?wanted=true">Get the Guide</a></li>
+      <li><a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true">Get the Guide</a></li>
     </ul>
     <div class="footer-copy">© 2026 Travel Readz. All rights reserved.</div>
   </div>
@@ -1174,7 +1211,7 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
 <!-- STICKY BUY BAR (mobile) -->
 <div class="sticky-buy" id="sticky-buy" aria-hidden="true">
   <div class="sticky-buy-text">Morocco Safety Guide<small>Instant PDF · $12.99</small></div>
-  <a href="https://travelreadz1.gumroad.com/l/Basic?wanted=true" class="btn-pill btn-primary" tabindex="-1" onclick="window.gtag&&gtag('event','click_buy',{button_location:'sticky_bar'})">Get the guide →</a>
+  <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" class="btn-pill btn-primary" tabindex="-1" onclick="window.gtag&&gtag('event','click_buy',{button_location:'sticky_bar'})">Get the guide →</a>
 </div>
 <script>
 (function(){
