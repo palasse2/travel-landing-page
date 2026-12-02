@@ -1218,6 +1218,19 @@
             .wx__btns .btn-pill{ width: auto; }
           }
           .wx__trust{ margin: 0; font-size: 13px; color: var(--wx-muted); }
+
+
+    .cyl-card { isolation: isolate; }
+.cyl-card .cyl-img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; border-radius: inherit;
+  z-index: -1; pointer-events: none; user-select: none;
+}
+.cyl-card .cyl-shade {
+  position: absolute; inset: 0; border-radius: inherit;
+  z-index: -1; pointer-events: none;
+  background: linear-gradient(to top, rgba(0,0,0,.7) 0%, rgba(0,0,0,0) 55%);
+}
         
   </style>
 </head>
@@ -1852,22 +1865,34 @@
   <div class="cyl" id="cylCarousel" aria-labelledby="destTitle">
     <div class="cyl-stage" tabindex="0">
       <div class="cyl-ring">
-        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/v1796233048/Marrakech-Jamee-elfna-travel-guide_juqs3b.jpg');--g1:#275039;--g2:#9c5b2e">
+        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233048/Marrakech-Jamee-elfna-travel-guide_juqs3b.jpg');--g1:#275039;--g2:#9c5b2e">
+          <img class="cyl-img" src="https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233048/Marrakech-Jamee-elfna-travel-guide_juqs3b.jpg" alt="Jemaa el-Fnaa square in Marrakech, Morocco: travel guide to prices and tourist scams" loading="lazy" decoding="async" draggable="false">
+          <span class="cyl-shade" aria-hidden="true"></span>
           <div class="cyl-info"><h3 class="cyl-name">Marrakech</h3><p class="cyl-line" data-i18n="dest.c1.line">How to survive Jemaa El-Fnaa</p></div>
         </article>
-        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/v1796233049/Chefchaouen-travel-guide_mtwlwl.jpg');--g1:#1f3f6b;--g2:#4f8fd6">
+        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233049/Chefchaouen-travel-guide_mtwlwl.jpg');--g1:#1f3f6b;--g2:#4f8fd6">
+          <img class="cyl-img" src="https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233049/Chefchaouen-travel-guide_mtwlwl.jpg" alt="Blue streets of Chefchaouen, the blue city of Morocco, travel guide for tourists" loading="lazy" decoding="async" draggable="false">
+          <span class="cyl-shade" aria-hidden="true"></span>
           <div class="cyl-info"><h3 class="cyl-name">Chefchaouen</h3><p class="cyl-line" data-i18n="dest.c2.line">Blue streets without the crowd</p></div>
         </article>
-        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/v1796233049/Fes-travel-guide_ndmwqs.jpg');--g1:#3a2a1c;--g2:#a87642">
+        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233049/Fes-travel-guide_ndmwqs.jpg');--g1:#3a2a1c;--g2:#a87642">
+          <img class="cyl-img" src="https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233049/Fes-travel-guide_ndmwqs.jpg" alt="Fes medina in Morocco: how to explore the old city without getting lost or scammed" loading="lazy" decoding="async" draggable="false">
+          <span class="cyl-shade" aria-hidden="true"></span>
           <div class="cyl-info"><h3 class="cyl-name">Fes</h3><p class="cyl-line" data-i18n="dest.c3.line">Don't get lost in the medina</p></div>
         </article>
-        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/v1796233188/Sahara-merzouga-travel-guide_uxnhmh.jpg');--g1:#7a3f12;--g2:#e0a24a">
+        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233188/Sahara-merzouga-travel-guide_uxnhmh.jpg');--g1:#7a3f12;--g2:#e0a24a">
+          <img class="cyl-img" src="https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233188/Sahara-merzouga-travel-guide_uxnhmh.jpg" alt="Sahara desert dunes at Merzouga, Morocco: what a desert tour should really cost" loading="lazy" decoding="async" draggable="false">
+          <span class="cyl-shade" aria-hidden="true"></span>
           <div class="cyl-info"><h3 class="cyl-name">Merzouga</h3><p class="cyl-line" data-i18n="dest.c4.line">What a desert tour should REALLY cost</p></div>
         </article>
-        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/v1796233049/Essaouira-travel-guide-morocco_yb7tsz.jpg');--g1:#12495a;--g2:#4fb3c4">
+        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233049/Essaouira-travel-guide-morocco_yb7tsz.jpg');--g1:#12495a;--g2:#4fb3c4">
+          <img class="cyl-img" src="https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233049/Essaouira-travel-guide-morocco_yb7tsz.jpg" alt="Essaouira, Morocco: coastal medina travel guide with real seafood prices" loading="lazy" decoding="async" draggable="false">
+          <span class="cyl-shade" aria-hidden="true"></span>
           <div class="cyl-info"><h3 class="cyl-name">Essaouira</h3><p class="cyl-line" data-i18n="dest.c5.line">Best seafood for 40 MAD</p></div>
         </article>
-        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/v1796233048/agadir-travel-guide_jwvilv.jpg');--g1:#275039;--g2:#e7c27d">
+        <article class="cyl-card" style="--img:url('https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233048/agadir-travel-guide_jwvilv.jpg');--g1:#275039;--g2:#e7c27d">
+          <img class="cyl-img" src="https://res.cloudinary.com/dzidoxclo/image/upload/f_auto,q_auto,w_900/v1796233048/agadir-travel-guide_jwvilv.jpg" alt="Agadir beach and bay, Morocco: the best beach without tourist traps" loading="lazy" decoding="async" draggable="false">
+          <span class="cyl-shade" aria-hidden="true"></span>
           <div class="cyl-info"><h3 class="cyl-name">Agadir</h3><p class="cyl-line" data-i18n="dest.c6.line">Best beach, no tourist trap</p></div>
         </article>
       </div>
