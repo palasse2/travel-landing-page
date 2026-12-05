@@ -547,26 +547,50 @@
     .testimonials-section .section-label { color: var(--green-light); }
     .testimonials-section .section-title { color: white; }
     .testimonials-section .section-sub { color: rgba(255,255,255,0.6); }
-    .testimonials-grid {
-      display: grid; grid-template-columns: repeat(3,1fr); gap: 20px;
-    }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; position: relative; }
     @media (max-width: 860px) { .testimonials-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }
     .testimonial-card {
-      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 24px; padding: 28px; backdrop-filter: blur(8px); transition: background 0.25s;
+      position: relative; display: flex; flex-direction: column; padding: 32px 28px 24px; border-radius: 28px;
+      background: linear-gradient(160deg, rgba(255,255,255,0.11), rgba(255,255,255,0.03));
+      border: 1px solid rgba(255,255,255,0.12); box-shadow: 0 24px 50px rgba(0,0,0,0.22);
+      backdrop-filter: blur(10px); transition: border-color 0.3s, box-shadow 0.3s;
     }
-    .testimonial-card:hover { background: rgba(255,255,255,0.1); }
-    .testimonial-stars { color: #FFD036; font-size: 13px; letter-spacing: 2px; margin-bottom: 14px; }
-    .testimonial-text { font-size: 14px; color: rgba(255,255,255,0.85); line-height: 1.65; margin-bottom: 20px; }
-    .testimonial-author { display: flex; align-items: center; gap: 10px; }
+    .testimonial-card::before {
+      content: ''; position: absolute; top: 0; left: 28px; right: 28px; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(156,245,191,0.7), transparent);
+    }
+    .testimonial-card:hover { border-color: rgba(156,245,191,0.4); box-shadow: 0 30px 60px rgba(0,0,0,0.3); }
+    .testimonial-quote { font-size: 26px; color: var(--green-light); opacity: 0.8; margin-bottom: 18px; }
+    .testimonial-text { font-size: 15px; color: rgba(255,255,255,0.9); line-height: 1.7; margin-bottom: 12px; }
+    .testimonial-note { font-size: 11px; font-style: italic; color: rgba(255,255,255,0.5); margin-bottom: 12px; }
+    .testimonial-note:empty { display: none; }
+    .testimonial-footer { margin-top: auto; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
     .testimonial-avatar {
-      width: 36px; height: 36px; border-radius: 50%;
+      width: 46px; height: 46px; border-radius: 50%; flex-shrink: 0;
       display: flex; align-items: center; justify-content: center;
-      font-size: 16px; background: rgba(156,245,191,0.15); border: 1px solid rgba(156,245,191,0.25);
-      overflow: hidden; flex-shrink: 0;
+      font-size: 17px; font-weight: 800; color: var(--green-deep);
+      background: linear-gradient(135deg, var(--green-light), #e9fff2);
+      box-shadow: 0 0 0 4px rgba(156,245,191,0.14);
     }
-    .testimonial-name { font-size: 13px; font-weight: 700; color: white; }
-    .testimonial-origin { font-size: 11px; color: rgba(255,255,255,0.45); }
+    .testimonial-name { font-size: 14px; font-weight: 700; color: white; }
+    .testimonial-origin { font-size: 12px; color: rgba(255,255,255,0.55); }
+    .testimonial-social {
+      display: inline-flex; align-items: center; gap: 10px; max-width: 100%; min-height: 42px;
+      padding: 6px 16px 6px 6px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      color: rgba(255,255,255,0.9); text-decoration: none;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14);
+      transition: background 0.25s, border-color 0.25s, transform 0.25s;
+    }
+    a.testimonial-social:hover { background: rgba(255,255,255,0.14); border-color: rgba(156,245,191,0.5); transform: translateY(-2px); }
+    a.testimonial-social:focus-visible { outline: 2px solid var(--green-light); outline-offset: 3px; }
+    .social-icon {
+      width: 30px; height: 30px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center; font-size: 15px; color: white;
+    }
+    .social-icon.ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+    .social-icon.tt { background: #000; }
+    .social-arrow { font-size: 10px; opacity: 0.6; }
 
 
 /* ── BONUS SECTION ── */
@@ -915,13 +939,6 @@
       .chip-insider { display: none; }
     }
 
-.testimonial-avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  display: block;
-}
 .vip-scarcity {
   font-size: 12px;
   font-weight: 600;
@@ -1233,6 +1250,7 @@
 }
         
   </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
@@ -2079,40 +2097,65 @@
   <div class="container">
   <p class="section-label reveal" data-i18n="testi.label">What Readers Say</p>
   <h2 class="section-title reveal reveal-delay-1" data-i18n="testi.title">Real trips. Real stories.</h2>
-  <p class="section-sub reveal reveal-delay-2">Straight from travelers who used the guide.</p>
+  <p class="section-sub reveal reveal-delay-2" data-i18n="testi.sub">Straight from travelers who used the guide.</p>
 
   <div class="testimonials-grid">
     <div class="testimonial-card reveal">
-      <p class="testimonial-text">"I like your guide. Honest and real Morocco shown. I personally vouch for your guide and experienced the same way as your guide depicts. This guide is helpful to all visitors."</p>
-      <div class="testimonial-author">
-        <div>
-          <div class="testimonial-name">Kaz</div>
-          <div class="testimonial-origin">United Kingdom 🇬🇧</div>
-          <div class="testimonial-source"><a href="https://www.instagram.com/kaztravelstories/" target="_blank" rel="noopener nofollow">@kaztravelstories</a> on Instagram</div>
+      <i class="fa-solid fa-quote-left testimonial-quote" aria-hidden="true"></i>
+      <p class="testimonial-text" data-i18n="testi.1">"I like your guide. Honest and real Morocco shown. I personally vouch for your guide and experienced the same way as your guide depicts. This guide is helpful to all visitors."</p>
+      <p class="testimonial-note" data-i18n="testi.note"></p>
+      <div class="testimonial-footer">
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">K</div>
+          <div>
+            <div class="testimonial-name">Kaz</div>
+            <div class="testimonial-origin" data-i18n="testi.c1">United Kingdom 🇬🇧</div>
+          </div>
         </div>
+        <a class="testimonial-social" href="https://www.instagram.com/kaztravelstories/" target="_blank" rel="noopener nofollow">
+          <span class="social-icon ig"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+          <span>@kaztravelstories</span>
+          <i class="fa-solid fa-arrow-up-right-from-square social-arrow" aria-hidden="true"></i>
+        </a>
       </div>
     </div>
 
     <div class="testimonial-card reveal reveal-delay-1">
-      <p class="testimonial-text">"Amazing work! I think it's a must-have for every person who planned to visit Morocco. In Europe a lot of people are afraid to go there. This guide will help them."</p>
-      <div class="testimonial-author">
-        <div>
-          <div class="testimonial-name">Samo</div>
-          <div class="testimonial-origin">Slovenia 🇸🇮</div>
-          <div class="testimonial-source">Shared on TikTok</div>
+      <i class="fa-solid fa-quote-left testimonial-quote" aria-hidden="true"></i>
+      <p class="testimonial-text" data-i18n="testi.2">"Amazing work! I think it's a must-have for every person who planned to visit Morocco. In Europe a lot of people are afraid to go there. This guide will help them."</p>
+      <p class="testimonial-note" data-i18n="testi.note"></p>
+      <div class="testimonial-footer">
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">S</div>
+          <div>
+            <div class="testimonial-name">Samo</div>
+            <div class="testimonial-origin" data-i18n="testi.c2">Slovenia 🇸🇮</div>
+          </div>
+        </div>
+        <div class="testimonial-social">
+          <span class="social-icon tt"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></span>
+          <span data-i18n="testi.tiktok">Shared on TikTok</span>
         </div>
       </div>
     </div>
 
     <div class="testimonial-card reveal reveal-delay-2">
-      <p class="testimonial-text">"Super comprehensive and genuinely valuable. I'll definitely be using it on my trip to Morocco, especially the language section with the Arabic words!"</p>
-      <div class="testimonial-author">
-        <div>
-          <div class="testimonial-name">Viaggiacon</div>
-          <div class="testimonial-origin">Italy </div>
-          <div class="testimonial-source"><a href="https://www.instagram.com/kaztravelstories/" target="_blank" rel="noopener nofollow">@viaggiacons.maty</a> on Instagram</div>
+      <i class="fa-solid fa-quote-left testimonial-quote" aria-hidden="true"></i>
+      <p class="testimonial-text" data-i18n="testi.3">"Super comprehensive and genuinely valuable. I'll definitely be using it on my trip to Morocco, especially the language section with the Arabic words!"</p>
+      <p class="testimonial-note" data-i18n="testi.note"></p>
+      <div class="testimonial-footer">
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">V</div>
+          <div>
+            <div class="testimonial-name">Viaggiacon</div>
+            <div class="testimonial-origin" data-i18n="testi.c3">Italy 🇮🇹</div>
+          </div>
         </div>
-      </div>
+        <a class="testimonial-social" href="https://www.instagram.com/viaggiacons.maty/" target="_blank" rel="noopener nofollow">
+          <span class="social-icon ig"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+          <span>@viaggiacons.maty</span>
+          <i class="fa-solid fa-arrow-up-right-from-square social-arrow" aria-hidden="true"></i>
+        </a>
       </div>
     </div>
   </div>
@@ -2343,10 +2386,7 @@ const translations = {
     "feat.6.title": "50 Darija Phrases", "feat.6.desc": "Essential Moroccan Arabic phrases that will open doors locals keep firmly shut for ordinary tourists. Instantly build trust.",
     "author.badge": "✍️ About the Author", "author.name": "Soufiane — Agadir, Morocco.",
     "author.bio": "I'm Soufiane, born in Demnate in the Atlas mountains. I started Travel Readz because every Morocco guide I read was written by someone who spent two weeks in Marrakech. This is what I'd tell a close friend before their trip. No fluff, no paid placements, just the truth about this country I love.",
-    "testi.label": "What Readers Say", "testi.title": "Real trips. Real stories.", "testi.sub": "From solo backpackers to family travelers — here's what they found inside.",
-    "testi.1": "\"The scam chapter alone saved my trip. Someone tried the exact 'free mint tea' trick in Marrakech — I spotted it immediately and walked away with my money intact.\"",
-    "testi.2": "\"I read three other Morocco guides and none of them mentioned a single restaurant that actually exists or a bus that actually runs. This one is the real deal.\"",
-    "testi.3": "\"Traveled Morocco for 3 weeks with this as my only guide. The budget breakdown was spot-on — I came in under €30/day for most nights including accommodation.\"",
+    "testi.label": "What Readers Say", "testi.title": "Real trips. Real stories.", "testi.sub": "Straight from travelers who used the guide.", "testi.note": "", "testi.tiktok": "Shared on TikTok", "testi.c1": "United Kingdom 🇬🇧", "testi.c2": "Slovenia 🇸🇮", "testi.c3": "Italy 🇮🇹", "testi.1": "\"I like your guide. Honest and real Morocco shown. I personally vouch for your guide and experienced the same way as your guide depicts. This guide is helpful to all visitors.\"", "testi.2": "\"Amazing work! I think it's a must-have for every person who planned to visit Morocco. In Europe a lot of people are afraid to go there. This guide will help them.\"", "testi.3": "\"Super comprehensive and genuinely valuable. I'll definitely be using it on my trip to Morocco, especially the language section with the Arabic words!\"", 
     "bonus.label": "Stack the Value", "bonus.title": "Everything you need. All in one place.", "bonus.sub": "Higher tiers come loaded with tools that save you real time and money before and during your trip.",
     "bonus.1.val": "Value: $4.99", "bonus.1.title": "Cultural Etiquette Mini Guide", "bonus.1.desc": "Quick-reference guide to Moroccan customs and social norms. Know exactly what to do and what to avoid before you even land.",
     "bonus.2.val": "Value: $5", "bonus.2.title": "Custom Google Maps", "bonus.2.desc": "Pre-loaded maps with all recommended spots, hidden gems, and local restaurants pinned and ready for easy offline navigation.",
@@ -2456,10 +2496,7 @@ const translations = {
     "feat.6.title": "50 Phrases en Darija", "feat.6.desc": "Phrases essentielles en arabe marocain qui ouvriront des portes que les locaux gardent fermées pour les touristes ordinaires.",
     "author.badge": "✍️ À Propos de l'Auteur", "author.name": "Soufiane — Agadir, Maroc.",
     "author.bio": "Je suis Soufiane, né et élevé au Maroc. J'ai passé toute ma vie à parcourir ce pays — ses villes, ses médinas, ses montagnes et ses côtes. J'ai écrit ce guide parce que j'en avais assez de voir des touristes surpayer, se faire arnaquer, et repartir en croyant avoir vu le Maroc alors qu'ils n'en avaient vu que la version touristique. C'est ce que je dirais à un ami proche la veille de son départ. Aucun partenariat, aucun remplissage — juste la réalité vue par quelqu'un qui vit ici.",
-    "testi.label": "Ce Que Disent les Lecteurs", "testi.title": "De vrais voyages. De vraies histoires.", "testi.sub": "Des routards solo aux voyageurs en famille — voici ce qu'ils ont trouvé à l'intérieur.",
-    "testi.1": "\"Le chapitre sur les arnaques a sauvé mon voyage. Quelqu'un a essayé exactement l'arnaque du 'thé à la menthe gratuit' à Marrakech — je l'ai repéré immédiatement.\"",
-    "testi.2": "\"J'ai lu trois autres guides sur le Maroc et aucun n'a mentionné un seul restaurant qui existe réellement. Celui-ci est authentique.\"",
-    "testi.3": "\"J'ai voyagé au Maroc pendant 3 semaines avec ce guide comme seul compagnon. Le budget était parfait — moins de 30€/jour.\"",
+    "testi.label": "Ce Que Disent les Lecteurs", "testi.title": "De vrais voyages. De vraies histoires.", "testi.sub": "Les avis de voyageurs qui ont utilisé le guide.", "testi.note": "Traduit de l'anglais", "testi.tiktok": "Partagé sur TikTok", "testi.c1": "Royaume-Uni 🇬🇧", "testi.c2": "Slovénie 🇸🇮", "testi.c3": "Italie 🇮🇹", "testi.1": "« J'aime votre guide. Il montre le Maroc tel qu'il est, avec honnêteté. Je me porte personnellement garant de votre guide : j'ai vécu les choses comme il les décrit. Il est utile à tous les visiteurs. »", "testi.2": "« Un travail formidable ! Je pense que c'est un indispensable pour toute personne qui prévoit de visiter le Maroc. En Europe, beaucoup de gens ont peur d'y aller. Ce guide les aidera. »", "testi.3": "« Super complet et vraiment précieux. Je vais sans aucun doute l'utiliser pendant mon voyage au Maroc, surtout la partie sur la langue avec les mots arabes ! »", 
     "bonus.label": "Valeur Ajoutée", "bonus.title": "Tout ce dont vous avez besoin. Au même endroit.", "bonus.sub": "Les niveaux supérieurs sont chargés d'outils qui vous font gagner du temps et de l'argent avant et pendant votre voyage.",
     "bonus.1.val": "Valeur : 4,99$", "bonus.1.title": "Mini Guide d'Étiquette Culturelle", "bonus.1.desc": "Guide de référence rapide sur les coutumes et normes sociales marocaines. Sachez exactement quoi faire avant même d'atterrir.",
     "bonus.2.val": "Valeur : 5$", "bonus.2.title": "Google Maps Personnalisé", "bonus.2.desc": "Une Google Maps personnalisée de Marrakech avec tous les endroits recommandés déjà épinglés — riads cachés, restaurants locaux, hammams, souks et joyaux cachés que la plupart des touristes ne trouvent jamais. Ouvrez-la sur votre téléphone et naviguez comme un local dès le premier jour.",
@@ -2572,10 +2609,7 @@ const translations = {
     "feat.6.title": "50 Frases en Darija", "feat.6.desc": "Frases esenciales en árabe marroquí que abrirán puertas que los locales mantienen cerradas para los turistas ordinarios.",
     "author.badge": "✍️ Sobre el Autor", "author.name": "Soufiane — Agadir, Marruecos.",
     "author.bio": "Soy Soufiane, nacido y criado en Marruecos. He pasado toda mi vida recorriendo este país — sus ciudades, sus medinas, sus montañas y sus costas. Escribí esta guía porque estaba harto de ver a turistas pagar de más, ser estafados, y marcharse creyendo que habían visto Marruecos cuando solo habían visto la versión turística. Esto es lo que le diría a un amigo cercano la noche antes de su vuelo. Sin patrocinios, sin relleno — solo la realidad de alguien que vive aquí.",
-    "testi.label": "Lo Que Dicen los Lectores", "testi.title": "Viajes reales. Historias reales.", "testi.sub": "Desde mochileros en solitario hasta viajeros familiares — esto es lo que encontraron dentro.",
-    "testi.1": "\"El capítulo de estafas salvó mi viaje. Alguien intentó exactamente el truco del 'té de menta gratis' en Marrakech — lo detecté de inmediato.\"",
-    "testi.2": "\"Leí otras tres guías sobre Marruecos y ninguna mencionó un solo restaurante que realmente exista. Esta es auténtica.\"",
-    "testi.3": "\"Viajé por Marruecos durante 3 semanas con esta como única guía. El desglose del presupuesto fue exacto — menos de 30€/día.\"",
+    "testi.label": "Lo Que Dicen los Lectores", "testi.title": "Viajes reales. Historias reales.", "testi.sub": "Opiniones de viajeros que usaron la guía.", "testi.note": "Traducido del inglés", "testi.tiktok": "Compartido en TikTok", "testi.c1": "Reino Unido 🇬🇧", "testi.c2": "Eslovenia 🇸🇮", "testi.c3": "Italia 🇮🇹", "testi.1": "«Me gusta tu guía. Muestra un Marruecos real y con honestidad. Respondo personalmente por tu guía: viví las cosas tal como ella las describe. Es útil para todos los visitantes».", "testi.2": "«¡Un trabajo increíble! Creo que es imprescindible para cualquier persona que haya planeado visitar Marruecos. En Europa, mucha gente tiene miedo de ir. Esta guía les ayudará».", "testi.3": "«Súper completa y realmente valiosa. Sin duda la usaré en mi viaje a Marruecos, ¡sobre todo la sección de idioma con las palabras en árabe!».", 
     "bonus.label": "Máximo Valor", "bonus.title": "Todo lo que necesitas. En un solo lugar.", "bonus.sub": "Los niveles superiores incluyen herramientas que te ahorran tiempo y dinero real antes y durante tu viaje.",
     "bonus.1.val": "Valor: $4.99", "bonus.1.title": "Mini Guía de Etiqueta Cultural", "bonus.1.desc": "Guía de referencia rápida sobre costumbres y normas sociales marroquíes. Sabe exactamente qué hacer antes de aterrizar.",
     "bonus.2.val": "Valor: $5", "bonus.2.title": "Google Maps Personalizado", "bonus.2.desc": "Un Google Maps personalizado de Marrakech con todos los lugares recomendados ya marcados — riads ocultos, restaurantes locales, hammams, zocos y joyas escondidas que la mayoría de turistas nunca encuentran. Ábrelo en tu teléfono y navega como un local desde el primer día.",
@@ -2657,7 +2691,6 @@ const translations = {
 "bonus.4.desc": "¿Problemas en Marruecos? Escríbeme directo. Yo te respondo."
   }
 };
-
 /* ── TRANSLATION FIXES (sync with the HTML text) ── */
 Object.assign(translations.en, {
   "nav.cta": "Get the guide →",
@@ -2690,7 +2723,6 @@ Object.assign(translations.en, {
   "author.cta": "READ THE GUIDE →", "author.name": "Soufiane El Ghazzouani - Agadir, Morocco",
   "tp.last": "Last step"
 });
-
 Object.assign(translations.fr, {
   "nav.cta": "Obtenir le guide →",
   "hero.badge": "205 pages · Mis à jour 2026",
@@ -2722,7 +2754,6 @@ Object.assign(translations.fr, {
   "author.cta": "LIRE LE GUIDE →", "author.name": "Soufiane El Ghazzouani - Agadir, Maroc",
   "tp.last": "Dernière étape"
 });
-
 Object.assign(translations.es, {
   "nav.cta": "Obtener la guía →",
   "problem.title": "Pequeños errores que te cuestan cientos.",
@@ -2753,7 +2784,6 @@ Object.assign(translations.es, {
   "author.cta": "LEER LA GUÍA →", "author.name": "Soufiane El Ghazzouani - Agadir, Marruecos",
   "tp.last": "Último paso"
 });
-
 function applyTripLang(t) {
   var r = document.getElementById('trip-planner');
   if (!r) return;
@@ -2787,10 +2817,7 @@ function applyTripLang(t) {
   set('#tp-success h3', t['tp.success_title']); set('#tp-success p', t['tp.success_text']);
   if (window.tpRefreshLabel) window.tpRefreshLabel();
 }
-
-
 let currentLang = 'en';
-
 function applyLang(lang) {
   currentLang = lang;
   const t = translations[lang];
@@ -2804,27 +2831,21 @@ function applyLang(lang) {
   document.documentElement.lang = lang;
   try { applyTripLang(t); } catch (e) {}
 }
-
 document.querySelectorAll('.lang-btn').forEach(btn => {
   btn.addEventListener('click', () => applyLang(btn.dataset.lang));
 });
-
 /* ── NAV SCROLL — shrink/expand ── */
 const navbar = document.getElementById('navbar');
 let lastScrollY = window.scrollY;
 let scrollDir = 'up';
 let expandTimer = null;
-
 window.addEventListener('scroll', () => {
   const y = window.scrollY;
   scrollDir = y > lastScrollY ? 'down' : 'up';
   lastScrollY = y;
-
   navbar.classList.toggle('scrolled', y > 40);
-
   // No shrink on mobile
   if (window.innerWidth <= 767) return;
-
   if (scrollDir === 'down' && y > 80) {
     clearTimeout(expandTimer);
     navbar.classList.add('nav-shrunk');
@@ -2835,19 +2856,16 @@ window.addEventListener('scroll', () => {
     }, 80);
   }
 }, { passive: true });
-
 /* ── SNEAK PEEK SCROLL ANIMATION ── */
 (function() {
   const previewSection = document.querySelector('.preview-section');
   const cards = document.querySelectorAll('.preview-card');
   if (!previewSection || !cards.length) return;
-
   function updatePreviewCards() {
     cards.forEach(card => {
       const rect = card.getBoundingClientRect();
       const winH = window.innerHeight;
       const cardCenter = rect.top + rect.height / 2;
-
       // Card has scrolled above viewport
       if (rect.bottom < winH * 0.08) {
         card.classList.add('peek-gone');
@@ -2864,11 +2882,9 @@ window.addEventListener('scroll', () => {
       }
     });
   }
-
   window.addEventListener('scroll', updatePreviewCards, { passive: true });
   updatePreviewCards();
 })();
-
 </script>
 <script>
 /* ── SCROLL REVEAL (own script block) ── */
@@ -2882,7 +2898,6 @@ const revealObserver = new IntersectionObserver((entries) => {
 revealEls.forEach(el => revealObserver.observe(el));
 </script>
 <script>
-
 /* ── DRAG SCROLL (both strips) — mouse drag; touch uses native swipe ── */
 function makeDraggable(id) {
   const el = document.getElementById(id);
@@ -2907,7 +2922,6 @@ makeDraggable('previewScroll');
 <script>
 (function() {
   'use strict';
-
   function showCoverFallback() {
     var w = document.getElementById('book-canvas-wrap');
     if (!w) return;
@@ -2925,7 +2939,6 @@ makeDraggable('previewScroll');
     return;
   }
   gsap.registerPlugin(ScrollTrigger);
-
   /* ─────────────────────────────────────────
      CONFIG
   ───────────────────────────────────────── */
@@ -2934,16 +2947,13 @@ makeDraggable('previewScroll');
   const COVER_COLOR  = 0x9e3d25;   // terracotta base
   const PAGE_COLOR   = 0xf5f0e8;   // warm ivory
   const COVER_DARK   = 0x5c1f0f;   // deep shadow on back cover
-
   /* ─────────────────────────────────────────
      SCENE SETUP
   ───────────────────────────────────────── */
   const wrap   = document.getElementById('book-canvas-wrap');
   const canvas = document.getElementById('book-canvas');
-
   const W = wrap.clientWidth;
   const H = wrap.clientHeight;
-
   let renderer;
   try {
     renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
@@ -2958,21 +2968,17 @@ makeDraggable('previewScroll');
   renderer.outputEncoding    = THREE.sRGBEncoding;
   renderer.toneMapping       = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.1;
-
   const scene = new THREE.Scene();
-
   /* Camera */
   const camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 100);
   camera.position.set(0, 0.3, 5.5);
   camera.lookAt(0, 0, 0);
-
   /* ─────────────────────────────────────────
      LIGHTING — luxury three-point product setup
   ───────────────────────────────────────── */
   // Ambient fill — warm, low
   const ambient = new THREE.AmbientLight(0xfff5e8, 0.45);
   scene.add(ambient);
-
   // Key light — top-right, warm
   const keyLight = new THREE.DirectionalLight(0xffeedd, 2.2);
   keyLight.position.set(4, 6, 5);
@@ -2983,17 +2989,14 @@ makeDraggable('previewScroll');
   keyLight.shadow.camera.left = keyLight.shadow.camera.bottom = -15;
   keyLight.shadow.camera.right= keyLight.shadow.camera.top   =  10;
   scene.add(keyLight);
-
   // Rim light — cool left edge — gives depth
   const rimLight = new THREE.DirectionalLight(0xc8e8ff, 0.8);
   rimLight.position.set(-5, 2, -1);
   scene.add(rimLight);
-
   // Subtle fill from below — catches book bottom edge
   const fillLight = new THREE.PointLight(0xffddbb, 0.4, 12);
   fillLight.position.set(0, -3, 3);
   scene.add(fillLight);
-
   /* ─────────────────────────────────────────
      BOOK GEOMETRY
      - Hard cover spine: thin box
@@ -3008,13 +3011,10 @@ makeDraggable('previewScroll');
     CoverT: 0.028, // cover thickness
     SpineW: 0.08,  // spine width
   };
-
   const bookRoot = new THREE.Group();
   scene.add(bookRoot);
-
   /* ── Materials ── */
   const loader = new THREE.TextureLoader();
-
   // Cover texture — loaded async, fallback while loading
   const coverMat = new THREE.MeshStandardMaterial({
     color: COVER_COLOR, roughness: 0.55, metalness: 0.04
@@ -3031,7 +3031,6 @@ makeDraggable('previewScroll');
     undefined,
     () => { /* keep terracotta fallback */ }
   );
-
   const spineMat = new THREE.MeshStandardMaterial({
     color: SPINE_COLOR, roughness: 0.65, metalness: 0.05
   });
@@ -3045,14 +3044,12 @@ makeDraggable('previewScroll');
   const pageEdgeMat = new THREE.MeshStandardMaterial({
     color: 0xe8e2d4, roughness: 0.9, metalness: 0.0
   });
-
   /* Reflective shimmer overlay on front cover */
   const shimmerMat = new THREE.MeshStandardMaterial({
     color: 0xffffff, transparent: true, opacity: 0,
     roughness: 0.0, metalness: 0.9, side: THREE.FrontSide,
     depthWrite: false
   });
-
   /* ── Page block (static) ── */
   // Main body
   const pagesGeo = new THREE.BoxGeometry(BOOK.W - 0.02, BOOK.H - 0.04, BOOK.D);
@@ -3062,27 +3059,23 @@ makeDraggable('previewScroll');
   pagesMesh.castShadow = true;
   pagesMesh.receiveShadow = true;
   bookRoot.add(pagesMesh);
-
   /* ── Back cover (static) ── */
   const backGeo = new THREE.BoxGeometry(BOOK.W, BOOK.H, BOOK.CoverT);
   const backMesh = new THREE.Mesh(backGeo, backMat);
   backMesh.position.z = -(BOOK.D / 2 + BOOK.CoverT / 2);
   backMesh.castShadow = true;
   bookRoot.add(backMesh);
-
   /* ── Spine ── */
   const spineGeo = new THREE.BoxGeometry(BOOK.SpineW, BOOK.H, BOOK.D + BOOK.CoverT * 2);
   const spineMesh = new THREE.Mesh(spineGeo, spineMat);
   spineMesh.position.x = -(BOOK.W / 2 + BOOK.SpineW / 2) + 0.01;
   spineMesh.castShadow = true;
   bookRoot.add(spineMesh);
-
   /* ── Front cover group (rotates from spine hinge) ── */
   const coverPivot = new THREE.Group();
   // Pivot at left edge (hinge side)
   coverPivot.position.x = -(BOOK.W / 2) + 0.01;
   bookRoot.add(coverPivot);
-
   // Front cover plate
   const frontCoverGeo = new THREE.BoxGeometry(BOOK.W, BOOK.H, BOOK.CoverT);
   const frontMaterials = [
@@ -3094,23 +3087,19 @@ makeDraggable('previewScroll');
   frontCoverMesh.position.z = BOOK.D / 2 + BOOK.CoverT / 2;
   frontCoverMesh.castShadow = true;
   coverPivot.add(frontCoverMesh);
-
   // Shimmer overlay (same size as cover)
   const shimmerGeo = new THREE.PlaneGeometry(BOOK.W - 0.04, BOOK.H - 0.04);
   const shimmerMesh = new THREE.Mesh(shimmerGeo, shimmerMat);
   shimmerMesh.position.x = BOOK.W / 2;
   shimmerMesh.position.z = BOOK.D / 2 + BOOK.CoverT + 0.002;
   coverPivot.add(shimmerMesh);
-
   /* ── Interior pages (visible when cover opens) ── */
   const interiorGroup = new THREE.Group();
   interiorGroup.position.z = BOOK.D * 0.25;
   bookRoot.add(interiorGroup);
-
   const interiorPageMat = new THREE.MeshStandardMaterial({
     color: 0xfaf6ee, roughness: 0.9
   });
-
   // Create 6 fanned pages
   for (let i = 0; i < 6; i++) {
     const pageGeo = new THREE.BoxGeometry(BOOK.W - 0.06, BOOK.H - 0.08, 0.006);
@@ -3121,7 +3110,6 @@ makeDraggable('previewScroll');
     pageFan.visible = false;
     interiorGroup.add(pageFan);
   }
-
   /* ── Shadow plane ── */
   const shadowGeo  = new THREE.PlaneGeometry(5, 5);
   const shadowMat2 = new THREE.ShadowMaterial({ opacity: 0.22 });
@@ -3130,7 +3118,6 @@ makeDraggable('previewScroll');
   shadowPlane.position.y = -1.4;
   shadowPlane.receiveShadow = true;
   scene.add(shadowPlane);
-
   /* ── Soft glow sprite beneath book ── */
   const glowCanvas = document.createElement('canvas');
   glowCanvas.width = glowCanvas.height = 256;
@@ -3145,7 +3132,6 @@ makeDraggable('previewScroll');
   glowSprite.scale.set(3.5, 0.6, 1);
   glowSprite.position.set(0, -1.3, 0);
   scene.add(glowSprite);
-
   /* ─────────────────────────────────────────
      INITIAL BOOK ORIENTATION
   ───────────────────────────────────────── */
@@ -3153,12 +3139,10 @@ makeDraggable('previewScroll');
   bookRoot.rotation.x = THREE.MathUtils.degToRad(5);
   bookRoot.position.y = 0;
   bookRoot.scale.setScalar(0);   // starts invisible — entrance anim below
-
   /* ─────────────────────────────────────────
      ENTRANCE ANIMATION
   ───────────────────────────────────────── */
   const tl = gsap.timeline({ delay: 0.4 });
-
   // Book scales in from 0
   tl.to(bookRoot.scale, {
     x: 1, y: 1, z: 1,
