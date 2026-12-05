@@ -607,8 +607,13 @@
 }
 .bonus-card.whatsapp-card .bonus-desc { color: rgba(255,255,255,0.75); }
 
-/* badge: hidden on desktop */
-.bonus-badge { display: none; }
+/* tier badge: visible on every screen size */
+.bonus-badge {
+  display: inline-flex; position: absolute; top: 14px; left: 28px; z-index: 2;
+  background: #1f9d55; color: #fff; font-size: 10px; font-weight: 800;
+  letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px;
+}
+@media (min-width: 769px) { .bonus-card { padding-top: 52px; } }
 
 /* ── MOBILE ── */
 @media (max-width: 768px) {
@@ -1524,7 +1529,7 @@
               <a href="#pricing" class="btn-pill btn-primary" data-i18n="inside.cta1"
                  onclick="window.gtag&&gtag('event','click_buy',{button_location:'inside'})">Get The Guide — $12.99 →</a>
               <a href="/sample.pdf" target="_blank" rel="noopener" class="btn-pill btn-ghost" data-i18n="inside.cta2"
-                 onclick="window.gtag&&gtag('event','click_sample',{button_location:'inside'})">See A Free Sample Page</a>
+                 onclick="window.gtag&&gtag('event','click_sample',{button_location:'inside'})">Read a Free Sample</a>
             </div>
             <p class="wx__trust" data-i18n="inside.trust">Instant PDF • Works offline • 7-day money-back guarantee</p>
           </div>
@@ -1689,7 +1694,7 @@
         <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2"/><path d="m12 12 4 4"/><circle cx="12" cy="12" r="2"/></svg>
       </div>
       <div class="feature-title" data-i18n="feat.1.title">Insider Knowledge Only</div>
-      <div class="feature-desc" data-i18n="feat.1.desc">Facts you won't find on Google: which hammams are tourist traps, which ones are the real thing. Where locals eat tagine for 25 dirhams.</div>
+      <div class="feature-desc" data-i18n="feat.1.desc">Facts you won't find on Google: which hammams are tourist traps, which ones are the real thing. Where locals eat tagine for 40–60 dirhams.</div>
     </div>
     <div class="feature-card reveal reveal-delay-1">
       <div class="feature-icon-wrap">
@@ -1736,7 +1741,7 @@
     <div class="author-text">
       <div>
         <h2 class="author-title" data-i18n-html="author.badge">ABOUT<br>THE AUTHOR</h2>
-        <p class="author-p" data-i18n="author.bio">Soufiane is a Moroccan born and raised in Agadir. He grew up watching tourists get scammed, overpay, and leave having seen only the tourist version of Morocco.</p>
+        <p class="author-p" data-i18n="author.bio">Soufiane is a Moroccan born in Demnate and raised in Agadir. He grew up watching tourists get scammed, overpay, and leave having seen only the tourist version of Morocco.</p>
         <p class="author-p" data-i18n="author.bio2">He has spent years helping friends and travelers through its cities, medinas, mountains and coastlines. No sponsorships, no filler, no outsider perspective.</p>
         <p class="author-p author-quote" data-i18n="author.bio3">This is what I'd tell a close friend the night before their flight.</p>
       </div>
@@ -1892,7 +1897,7 @@
   <div class="faq-grid">
     <div class="faq-card reveal">
       <div class="faq-q" data-i18n="faq.1.q">Is this really written by a local?</div>
-      <div class="faq-a" data-i18n="faq.1.a">Yes — I'm Soufiane, born and raised in Agadir. This isn't based on a vacation. It's a lifetime of navigating Morocco's cities, medinas, and mountains.</div>
+      <div class="faq-a" data-i18n="faq.1.a">Yes — I'm Soufiane, born in Demnate and raised in Agadir. This isn't based on a vacation. It's a lifetime of navigating Morocco's cities, medinas, and mountains.</div>
     </div>
     <div class="faq-card reveal reveal-delay-1">
       <div class="faq-q" data-i18n="faq.2.q">Is this worth it if I'm only going for 1 week?</div>
@@ -2420,7 +2425,7 @@ const translations = {
 
     "inside.b6d": "What not to do in a riad, how to respect locals",
     "inside.cta1": "Get The Guide — $12.99 →",
-    "inside.cta2": "See A Free Sample Page",
+    "inside.cta2": "Read a Free Sample",
     "inside.trust": "Instant PDF • Works offline • 7-day money-back guarantee",
 
     "dest.label2": "Top Cities Covered",
@@ -2443,7 +2448,7 @@ const translations = {
     "feat.title": "Written from the inside.",
     "feat.sub": "No copy-pasted Lonely Planet facts. Just real knowledge from someone who grew up here.",
     "feat.1.title": "Insider Knowledge Only",
-    "feat.1.desc": "Facts you won't find on Google: which hammams are tourist traps, which ones are the real thing. Where locals eat tagine for 25 dirhams.",
+    "feat.1.desc": "Facts you won't find on Google: which hammams are tourist traps, which ones are the real thing. Where locals eat tagine for 40–60 dirhams.",
     "feat.2.title": "Scam-Proof Your Trip",
     "feat.2.desc": "The 12 classic tourist scams explained in detail with exact scripts so you recognize them the moment they start.",
     "feat.3.title": "Real Budget Breakdowns",
@@ -2456,7 +2461,7 @@ const translations = {
     "feat.6.desc": "Essential Moroccan Arabic phrases that will open doors locals keep firmly shut for ordinary tourists. Instantly build trust.",
 
     "author.badge": "ABOUT<br>THE AUTHOR",
-    "author.bio": "Soufiane is a Moroccan born and raised in Agadir. He grew up watching tourists get scammed, overpay, and leave having seen only the tourist version of Morocco.",
+    "author.bio": "Soufiane is a Moroccan born in Demnate and raised in Agadir. He grew up watching tourists get scammed, overpay, and leave having seen only the tourist version of Morocco.",
     "author.bio2": "He has spent years helping friends and travelers through its cities, medinas, mountains and coastlines. No sponsorships, no filler, no outsider perspective.",
     "author.bio3": "This is what I'd tell a close friend the night before their flight.",
     "author.cta": "READ THE GUIDE →",
@@ -2516,7 +2521,7 @@ const translations = {
     "faq.title": "Still have questions?",
     "faq.sub": "Here are the ones we hear most often.",
     "faq.1.q": "Is this really written by a local?",
-    "faq.1.a": "Yes — I'm Soufiane, born and raised in Agadir. This isn't based on a vacation. It's a lifetime of navigating Morocco's cities, medinas, and mountains.",
+    "faq.1.a": "Yes — I'm Soufiane, born in Demnate and raised in Agadir. This isn't based on a vacation. It's a lifetime of navigating Morocco's cities, medinas, and mountains.",
     "faq.2.q": "Is this worth it if I'm only going for 1 week?",
     "faq.2.a": "Yes, because avoiding just one scam, overpriced restaurant, or unnecessary tour can easily save you more than the cost of the ebook.",
     "faq.3.q": "Do I get updates?",
@@ -2685,7 +2690,7 @@ const translations = {
 
     "inside.b6d": "Ce qu'il ne faut pas faire dans un riad, comment respecter les locaux",
     "inside.cta1": "Obtenir le guide — 12,99 $ →",
-    "inside.cta2": "Voir une page d'exemple gratuite",
+    "inside.cta2": "Lire un extrait gratuit (en anglais)",
     "inside.trust": "PDF instantané • Fonctionne hors ligne • Garantie de remboursement de 7 jours",
 
     "dest.label2": "Villes principales couvertes",
@@ -2708,7 +2713,7 @@ const translations = {
     "feat.title": "Écrit de l'intérieur.",
     "feat.sub": "Pas de faits copiés-collés de Lonely Planet. Juste de vraies connaissances de quelqu'un qui a grandi ici.",
     "feat.1.title": "Connaissances Exclusives",
-    "feat.1.desc": "Des faits introuvables sur Google : quels hammams sont des pièges à touristes, lesquels sont authentiques. Où les locaux mangent des tajines pour 25 dirhams.",
+    "feat.1.desc": "Des faits introuvables sur Google : quels hammams sont des pièges à touristes, lesquels sont authentiques. Où les locaux mangent des tajines pour 40 à 60 dirhams.",
     "feat.2.title": "Protégez Votre Voyage des Arnaques",
     "feat.2.desc": "Les 12 arnaques classiques expliquées en détail avec des phrases exactes pour les reconnaître dès qu'elles commencent.",
     "feat.3.title": "Budgets Réels",
@@ -2721,7 +2726,7 @@ const translations = {
     "feat.6.desc": "Phrases essentielles en arabe marocain qui ouvriront des portes que les locaux gardent fermées pour les touristes ordinaires.",
 
     "author.badge": "À PROPOS<br>DE L'AUTEUR",
-    "author.bio": "Soufiane est un Marocain né et élevé à Agadir. Il a grandi en voyant des touristes se faire arnaquer, payer trop cher et repartir sans avoir vu que la version touristique du Maroc.",
+    "author.bio": "Soufiane est un Marocain né à Demnate et élevé à Agadir. Il a grandi en voyant des touristes se faire arnaquer, payer trop cher et repartir sans avoir vu que la version touristique du Maroc.",
     "author.bio2": "Il aide depuis des années amis et voyageurs à parcourir les villes, médinas, montagnes et côtes du pays. Aucun sponsor, aucun remplissage, aucun regard d'étranger.",
     "author.bio3": "C'est ce que je dirais à un ami proche la veille de son vol.",
     "author.cta": "LIRE LE GUIDE →",
@@ -2781,7 +2786,7 @@ const translations = {
     "faq.title": "Vous avez encore des questions ?",
     "faq.sub": "Voici celles que nous entendons le plus souvent.",
     "faq.1.q": "Est-ce vraiment écrit par un local ?",
-    "faq.1.a": "Oui — je suis Soufiane, né et élevé à Agadir. Ce n'est pas basé sur des vacances. C'est une vie entière à parcourir les villes, les médinas et les montagnes du Maroc.",
+    "faq.1.a": "Oui — je suis Soufiane, né à Demnate et élevé à Agadir. Ce n'est pas basé sur des vacances. C'est une vie entière à parcourir les villes, les médinas et les montagnes du Maroc.",
     "faq.2.q": "Est-ce que ça vaut le coup pour une seule semaine ?",
     "faq.2.a": "Oui, car éviter une seule arnaque, un restaurant hors de prix ou une excursion inutile peut facilement vous faire économiser plus que le prix de l'ebook.",
     "faq.3.q": "Est-ce que j'obtiens des mises à jour ?",
@@ -2950,7 +2955,7 @@ const translations = {
 
     "inside.b6d": "Qué no hacer en un riad, cómo respetar a los locales",
     "inside.cta1": "Consigue la guía — $12.99 →",
-    "inside.cta2": "Ver una página de muestra gratis",
+    "inside.cta2": "Leer una muestra gratis (en inglés)",
     "inside.trust": "PDF instantáneo • Funciona sin conexión • Garantía de devolución de 7 días",
 
     "dest.label2": "Ciudades principales",
@@ -2973,7 +2978,7 @@ const translations = {
     "feat.title": "Escrita desde adentro.",
     "feat.sub": "Sin datos copiados de Lonely Planet. Solo conocimiento real de alguien que creció aquí.",
     "feat.1.title": "Conocimiento Exclusivo",
-    "feat.1.desc": "Datos que no encontrarás en Google: qué hammams son trampas para turistas, cuáles son auténticos. Dónde los locales comen tajine por 25 dírhams.",
+    "feat.1.desc": "Datos que no encontrarás en Google: qué hammams son trampas para turistas, cuáles son auténticos. Dónde los locales comen tajine por 40–60 dírhams.",
     "feat.2.title": "Protege Tu Viaje de Estafas",
     "feat.2.desc": "Las 12 estafas turísticas clásicas explicadas en detalle con frases exactas para reconocerlas en cuanto empiezan.",
     "feat.3.title": "Presupuestos Reales",
@@ -2986,7 +2991,7 @@ const translations = {
     "feat.6.desc": "Frases esenciales en árabe marroquí que abrirán puertas que los locales mantienen cerradas para los turistas ordinarios.",
 
     "author.badge": "SOBRE<br>EL AUTOR",
-    "author.bio": "Soufiane es un marroquí nacido y criado en Agadir. Creció viendo cómo estafaban a los turistas, pagaban de más y se iban habiendo visto solo la versión turística de Marruecos.",
+    "author.bio": "Soufiane es un marroquí nacido en Demnate y criado en Agadir. Creció viendo cómo estafaban a los turistas, pagaban de más y se iban habiendo visto solo la versión turística de Marruecos.",
     "author.bio2": "Lleva años ayudando a amigos y viajeros por sus ciudades, medinas, montañas y costas. Sin patrocinios, sin relleno, sin mirada de forastero.",
     "author.bio3": "Esto es lo que le diría a un amigo cercano la noche antes de su vuelo.",
     "author.cta": "LEER LA GUÍA →",
@@ -3046,7 +3051,7 @@ const translations = {
     "faq.title": "¿Todavía tienes preguntas?",
     "faq.sub": "Aquí están las que escuchamos con más frecuencia.",
     "faq.1.q": "¿Está realmente escrita por un local?",
-    "faq.1.a": "Sí — soy Soufiane, nacido y criado en Agadir. Esto no está basado en unas vacaciones. Es toda una vida recorriendo las ciudades, medinas y montañas de Marruecos.",
+    "faq.1.a": "Sí — soy Soufiane, nacido en Demnate y criado en Agadir. Esto no está basado en unas vacaciones. Es toda una vida recorriendo las ciudades, medinas y montañas de Marruecos.",
     "faq.2.q": "¿Vale la pena si solo voy una semana?",
     "faq.2.a": "Sí, porque evitar una sola estafa, un restaurante inflado o un tour innecesario puede ahorrarte más de lo que cuesta el ebook.",
     "faq.3.q": "¿Recibo actualizaciones?",
