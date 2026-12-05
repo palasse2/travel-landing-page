@@ -47,7 +47,7 @@
   "description": "Morocco travel guide by a Moroccan local: real prices, scams to avoid and what to say.",
   "author": {
     "@type": "Person",
-    "name": "Soufiane ",
+    "name": "Soufiane",
     "jobTitle": "Moroccan Local in Agadir",
     "description": "Moroccan local living in Agadir, writing honest guides for travelers in Morocco."
   },
@@ -607,20 +607,6 @@
 }
 .bonus-card.whatsapp-card .bonus-desc { color: rgba(255,255,255,0.75); }
 
-.bonus-value-pill {
-  display: inline-flex; align-items: center; gap: 5px;
-  background: rgba(39,80,57,0.08);
-  border: 1px solid rgba(39,80,57,0.12);
-  color: var(--green-deep); font-size: 10px; font-weight: 700;
-  padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;
-  text-transform: uppercase; letter-spacing: 0.08em;
-}
-.bonus-card.whatsapp-card .bonus-value-pill {
-  background: rgba(156,245,191,0.15);
-  border-color: rgba(156,245,191,0.25);
-  color: var(--green-light);
-}
-
 /* badge: hidden on desktop */
 .bonus-badge { display: none; }
 
@@ -1037,6 +1023,7 @@
     font-size: 13.5px; font-weight: 700; line-height: 1.25; color: var(--tp-text);
     transition: transform .2s ease, box-shadow .2s ease, border-color .2s, background .2s;
   }
+  #trip-planner .tp__opt span b { font-weight: inherit; }
   #trip-planner .tp__opt span small { margin-top: 3px; font-weight: 400; font-size: 12px; color: var(--tp-muted); }
   #trip-planner .tp__opt:hover span { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(39, 80, 57, 0.09); border-color: var(--tp-accent); }
   #trip-planner .tp__opt input:focus-visible + span { outline: 3px solid var(--tp-light); outline-offset: 2px; }
@@ -1239,7 +1226,7 @@
       <button class="lang-btn" data-lang="fr">FR</button>
       <button class="lang-btn" data-lang="es">ES</button>
     </div>
- <a href="#pricing" class="btn-pill btn-primary" data-i18n="nav.cta">Get the guide </a>
+ <a href="#pricing" class="btn-pill btn-primary" data-i18n="nav.cta">Get the guide →</a>
 
 
   </div>
@@ -1311,19 +1298,19 @@
       <!-- Floating chips — appear after book enters -->
       <div class="book-chip chip-pages" id="chipPages">
         <div class="book-chip-dot">📖</div>
-        <span>205 pages of insider knowledge</span>
+        <span data-i18n="chip.pages">205 pages of insider knowledge</span>
       </div>
       <div class="book-chip chip-rating" id="chipRating">
         <div class="book-chip-dot">⭐</div>
-        <span>Helping 70+ travelers</span>
+        <span data-i18n="chip.rating">Helping 70+ travelers</span>
       </div>
       <div class="book-chip chip-insider" id="chipInsider">
         <div class="book-chip-dot">🇲🇦</div>
-        <span>Written by a Moroccan local</span>
+        <span data-i18n="chip.local">Written by a Moroccan local</span>
       </div>
 
       <div class="scroll-hint" id="scrollHint">
-        <span>Scroll</span>
+        <span data-i18n="chip.scroll">Scroll</span>
         <div class="scroll-hint-line"></div>
       </div>
     </div>
@@ -1452,7 +1439,7 @@
           <div class="wx__head reveal">
             <p class="section-label" data-i18n="inside.label">What's Inside</p>
 
-            <h2 class="section-title reveal reveal-delay-1" data-i18n="inside.title">Everything they forgot<br/>to put on TripAdvisor.</h2>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n-html="inside.title">Everything they forgot<br/>to put on TripAdvisor.</h2>
             <p class="wx__sub" data-i18n="inside.sub">This isn't a tourist pamphlet. It's the real prices, the real scams, and the real places locals go.</p>
           </div>
       
@@ -1683,8 +1670,8 @@
       <div class="preview-card"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1777558825/Screenshot_2026-04-30_150633_u8qfzc.png" alt="Preview 4"></div>
       <div class="preview-card"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1777558826/Screenshot_2026-04-30_150527_ca5j6j.png" alt="Preview 5"></div>
       <div class="preview-card"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1777558826/Screenshot_2026-04-30_150828_ykkwuz.png" alt="Preview 6"></div>
-      <div class="preview-card"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1777558826/Screenshot_2026-04-30_150435_cqwlej.png" alt="Preview 5"></div>
-      <div class="preview-card"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1777558825/Screenshot_2026-04-30_150659_f3weew.png" alt="Preview 6"></div>
+      <div class="preview-card"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1777558826/Screenshot_2026-04-30_150435_cqwlej.png" alt="Preview 7"></div>
+      <div class="preview-card"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1777558825/Screenshot_2026-04-30_150659_f3weew.png" alt="Preview 8"></div>
   </div>
   </div>
 </section>
@@ -1748,7 +1735,7 @@
   <div class="author-split">
     <div class="author-text">
       <div>
-        <h2 class="author-title" data-i18n="author.badge">ABOUT<br>THE AUTHOR</h2>
+        <h2 class="author-title" data-i18n-html="author.badge">ABOUT<br>THE AUTHOR</h2>
         <p class="author-p" data-i18n="author.bio">Soufiane is a Moroccan born and raised in Agadir. He grew up watching tourists get scammed, overpay, and leave having seen only the tourist version of Morocco.</p>
         <p class="author-p" data-i18n="author.bio2">He has spent years helping friends and travelers through its cities, medinas, mountains and coastlines. No sponsorships, no filler, no outsider perspective.</p>
         <p class="author-p author-quote" data-i18n="author.bio3">This is what I'd tell a close friend the night before their flight.</p>
@@ -1798,7 +1785,7 @@
         <div class="bonus-title" data-i18n="bonus.4.title">Private WhatsApp Assistance</div>
         <div class="bonus-desc" data-i18n="bonus.4.desc">Stuck in Morocco? Message me directly. I answer you.</div>
       </div>
-      <div class="bonus-img-wrap"><span class="bonus-badge" data-i18n="bonus.badge">VIP</span><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1770568621/Untitled_design_8_b26gii.png" alt="WhatsApp" class="bonus-img"></div>
+      <div class="bonus-img-wrap"><span class="bonus-badge" data-i18n="bonus.badge.vip">VIP</span><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1770568621/Untitled_design_8_b26gii.png" alt="WhatsApp" class="bonus-img"></div>
     </div>
   </div>
   </div>
@@ -1828,7 +1815,7 @@
         <li class="missing"><span class="x-icon">✕</span> <span data-i18n="f.maps">Custom Google Maps</span></li>
         <li class="missing"><span class="x-icon">✕</span> <span data-i18n="f.calc">Budget Calculator Tool</span></li>
         <li class="missing"><span class="x-icon">✕</span> <span data-i18n="f.etiquette">Cultural Etiquette Mini Ebook</span></li>
-        <li class="missing"><span class="x-icon">✕</span> <span data-i18n="f.whatsapp">WhatsApp Support</span></li>
+        <li class="missing"><span class="x-icon">✕</span> <span data-i18n="f.whatsapp.short">WhatsApp Support</span></li>
       </ul>
       <a href="https://travelreadz1.gumroad.com/l/Basic?wanted=true" target="_blank" class="btn-pill btn-pricing btn-pricing-outline" data-i18n="tier.1.btn">Get Basic →</a>
     </div>
@@ -1850,7 +1837,7 @@
         <li><span class="check-icon">✓</span> <span data-i18n="f.maps">Custom Google Maps</span></li>
         <li><span class="check-icon">✓</span> <span data-i18n="f.calc">Budget Calculator Tool</span></li>
         <li><span class="check-icon">✓</span> <span data-i18n="f.etiquette">Cultural Etiquette Mini Ebook</span></li>
-        <li class="missing"><span class="x-icon">✕</span> <span data-i18n="f.whatsapp">WhatsApp Support</span></li>
+        <li class="missing"><span class="x-icon">✕</span> <span data-i18n="f.whatsapp.short">WhatsApp Support</span></li>
       </ul>
       <a href="https://travelreadz1.gumroad.com/l/Complete?wanted=true" target="_blank" class="btn-pill btn-pricing btn-pricing-white" data-i18n="tier.2.btn">Get Complete →</a>
     </div>
@@ -1873,9 +1860,7 @@
         <li><span class="check-icon">✓</span> <span data-i18n="f.etiquette">Cultural Etiquette Mini Ebook</span></li>
         <li><span class="check-icon">✓</span> <strong><span data-i18n="f.whatsapp">Direct WhatsApp Access During Trip</span></strong></li>
       </ul>
-      <div class="vip-scarcity">
-        ⚡ WhatsApp support is limited — I can only actively assist a small number of travelers at a time.
-      </div>
+      <div class="vip-scarcity" data-i18n="tier.3.note">⚡ WhatsApp support is limited — I can only actively assist a small number of travelers at a time.</div>
       <br>
       <a href="https://travelreadz1.gumroad.com/l/VIP?wanted=true" target="_blank" class="btn-pill btn-pricing btn-pricing-dark" data-i18n="tier.3.btn">Get VIP →</a>
     </div>
@@ -1887,7 +1872,7 @@
     <span class="trust-item" data-i18n="trust.1">✓ Instant Download</span>
     <span class="trust-item" data-i18n="trust.2">✓ Secure Payment via Gumroad</span>
     <span class="trust-item" data-i18n="trust.3">✓ Lifetime Access</span>
-    <span class="trust-item" data-i18n="trust.4">✓  free updates</span>
+    <span class="trust-item" data-i18n="trust.4">✓ Free Updates</span>
   </div>
   <div class="payment-row">
     <img class="payment-img reveal" src="https://i.ibb.co/x8HbqXPp/payment-Capture-removebg-preview.png" alt="Payment Methods">
@@ -1907,7 +1892,7 @@
   <div class="faq-grid">
     <div class="faq-card reveal">
       <div class="faq-q" data-i18n="faq.1.q">Is this really written by a local?</div>
-      <div class="faq-a" data-i18n="faq.1.a">Yes — I'm Soufiane, born and raised in Agadir . This isn't based on a vacation. It's a lifetime of navigating Morocco's cities, medinas, and mountains.</div>
+      <div class="faq-a" data-i18n="faq.1.a">Yes — I'm Soufiane, born and raised in Agadir. This isn't based on a vacation. It's a lifetime of navigating Morocco's cities, medinas, and mountains.</div>
     </div>
     <div class="faq-card reveal reveal-delay-1">
       <div class="faq-q" data-i18n="faq.2.q">Is this worth it if I'm only going for 1 week?</div>
@@ -1934,9 +1919,9 @@
 <section id="trip-planner" class="tp" aria-labelledby="tp-title">
   <div class="container">
   <div class="tp__card">
-    <p class="tp__eyebrow">Free · Personal · Within 48 hours</p>
-    <h2 id="tp-title">Get your free Morocco trip plan</h2>
-    <p class="tp__sub">
+    <p class="tp__eyebrow" data-i18n="tp.eyebrow">Free · Personal · Within 48 hours</p>
+    <h2 id="tp-title" data-i18n="tp.title">Get your free Morocco trip plan</h2>
+    <p class="tp__sub" data-i18n="tp.sub">
       Answer 4 quick questions. I'm Soufiane, a Moroccan local.
       I'll build your plan by hand and email it to you.
     </p>
@@ -1950,70 +1935,70 @@
 
       <!-- Step 1 -->
       <fieldset class="tp__step" data-step="1">
-        <legend>How long is your trip?</legend>
+        <legend data-i18n="tp.q1">How long is your trip?</legend>
         <div class="tp__grid">
-          <label class="tp__opt"><input type="radio" name="trip_length" value="3-4 days"><span>3–4 days</span></label>
-          <label class="tp__opt"><input type="radio" name="trip_length" value="5-7 days"><span>5–7 days</span></label>
-          <label class="tp__opt"><input type="radio" name="trip_length" value="8-10 days"><span>8–10 days</span></label>
-          <label class="tp__opt"><input type="radio" name="trip_length" value="11+ days"><span>11+ days</span></label>
+          <label class="tp__opt"><input type="radio" name="trip_length" value="3-4 days"><span data-i18n="tp.len1">3–4 days</span></label>
+          <label class="tp__opt"><input type="radio" name="trip_length" value="5-7 days"><span data-i18n="tp.len2">5–7 days</span></label>
+          <label class="tp__opt"><input type="radio" name="trip_length" value="8-10 days"><span data-i18n="tp.len3">8–10 days</span></label>
+          <label class="tp__opt"><input type="radio" name="trip_length" value="11+ days"><span data-i18n="tp.len4">11+ days</span></label>
         </div>
         <label class="tp__field tp__custom">
-          <span>Something else? Type the number of days</span>
-          <input type="number" name="trip_days_custom" min="1" max="60" step="1" inputmode="numeric" placeholder="e.g. 14">
+          <span data-i18n="tp.custom">Something else? Type the number of days</span>
+          <input type="number" name="trip_days_custom" min="1" max="60" step="1" inputmode="numeric" placeholder="e.g. 14" data-i18n-placeholder="tp.custom_ph">
         </label>
       </fieldset>
 
       <!-- Step 2 -->
       <fieldset class="tp__step" data-step="2" hidden>
-        <legend>Which month are you travelling?</legend>
+        <legend data-i18n="tp.q2">Which month are you travelling?</legend>
         <div class="tp__grid tp__grid--3" id="tp-months"><!-- the next 12 months are added by the script --></div>
       </fieldset>
 
       <!-- Step 3 -->
       <fieldset class="tp__step" data-step="3" hidden>
-        <legend>What's your travel style?</legend>
+        <legend data-i18n="tp.q3">What's your travel style?</legend>
         <div class="tp__grid tp__grid--1">
-          <label class="tp__opt"><input type="radio" name="travel_style" value="Budget"><span>Budget<small>Hostels &amp; simple riads, local food</small></span></label>
-          <label class="tp__opt"><input type="radio" name="travel_style" value="Mid-range"><span>Mid-range<small>Nice riads, a mix of local and comfort</small></span></label>
-          <label class="tp__opt"><input type="radio" name="travel_style" value="Comfort"><span>Comfort<small>Boutique stays, private transfers</small></span></label>
+          <label class="tp__opt"><input type="radio" name="travel_style" value="Budget"><span><b data-i18n="tp.style1">Budget</b><small data-i18n="tp.style1d">Hostels &amp; simple riads, local food</small></span></label>
+          <label class="tp__opt"><input type="radio" name="travel_style" value="Mid-range"><span><b data-i18n="tp.style2">Mid-range</b><small data-i18n="tp.style2d">Nice riads, a mix of local and comfort</small></span></label>
+          <label class="tp__opt"><input type="radio" name="travel_style" value="Comfort"><span><b data-i18n="tp.style3">Comfort</b><small data-i18n="tp.style3d">Boutique stays, private transfers</small></span></label>
         </div>
       </fieldset>
 
       <!-- Step 4 -->
       <fieldset class="tp__step" data-step="4" hidden>
-        <legend>What do you want to experience? <small>(pick any)</small></legend>
+        <legend><span data-i18n="tp.q4">What do you want to experience?</span> <small data-i18n="tp.pickany">(pick any)</small></legend>
         <div class="tp__grid">
-          <label class="tp__opt"><input type="checkbox" name="interests" value="Cities &amp; medinas"><span>Cities &amp; medinas</span></label>
-          <label class="tp__opt"><input type="checkbox" name="interests" value="Sahara desert"><span>Sahara desert</span></label>
-          <label class="tp__opt"><input type="checkbox" name="interests" value="Atlas mountains"><span>Atlas mountains</span></label>
-          <label class="tp__opt"><input type="checkbox" name="interests" value="Beaches &amp; coast"><span>Beaches &amp; coast</span></label>
-          <label class="tp__opt"><input type="checkbox" name="interests" value="Food"><span>Local food</span></label>
-          <label class="tp__opt"><input type="checkbox" name="interests" value="Hidden gems"><span>Hidden gems</span></label>
+          <label class="tp__opt"><input type="checkbox" name="interests" value="Cities &amp; medinas"><span data-i18n="tp.int1">Cities &amp; medinas</span></label>
+          <label class="tp__opt"><input type="checkbox" name="interests" value="Sahara desert"><span data-i18n="tp.int2">Sahara desert</span></label>
+          <label class="tp__opt"><input type="checkbox" name="interests" value="Atlas mountains"><span data-i18n="tp.int3">Atlas mountains</span></label>
+          <label class="tp__opt"><input type="checkbox" name="interests" value="Beaches &amp; coast"><span data-i18n="tp.int4">Beaches &amp; coast</span></label>
+          <label class="tp__opt"><input type="checkbox" name="interests" value="Food"><span data-i18n="tp.int5">Local food</span></label>
+          <label class="tp__opt"><input type="checkbox" name="interests" value="Hidden gems"><span data-i18n="tp.int6">Hidden gems</span></label>
         </div>
       </fieldset>
 
       <!-- Step 5: contact -->
       <fieldset class="tp__step" data-step="5" hidden>
-        <legend>Where should I send your plan?</legend>
+        <legend data-i18n="tp.q5">Where should I send your plan?</legend>
 
         <label class="tp__field">
-          <span>First name <small>(optional)</small></span>
+          <span><span data-i18n="tp.fname">First name</span> <small data-i18n="tp.optional">(optional)</small></span>
           <input type="text" name="first_name" autocomplete="given-name" maxlength="60">
         </label>
 
         <label class="tp__field">
-          <span>Email</span>
+          <span data-i18n="tp.email">Email</span>
           <input type="email" name="email" autocomplete="email" inputmode="email" required maxlength="120">
         </label>
 
         <label class="tp__field">
-          <span>Anything specific? <small>(optional)</small></span>
-          <textarea name="notes" rows="3" maxlength="500" placeholder="Travelling with kids, a must-see city, budget per day..."></textarea>
+          <span><span data-i18n="tp.notes">Anything specific?</span> <small data-i18n="tp.optional">(optional)</small></span>
+          <textarea name="notes" rows="3" maxlength="500" placeholder="Travelling with kids, a must-see city, budget per day..." data-i18n-placeholder="tp.notes_ph"></textarea>
         </label>
 
         <label class="tp__consent">
           <input type="checkbox" name="consent" value="yes" required>
-          <span>
+          <span data-i18n-html="tp.consent">
             I agree to receive my trip plan and occasional emails about Morocco travel from Travel Readz.
             I can unsubscribe anytime. See the <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a>.
           </span>
@@ -2023,15 +2008,15 @@
       <p class="tp__error" id="tp-error" role="alert" hidden></p>
 
       <div class="tp__nav">
-        <button type="button" class="tp__btn tp__btn--ghost" id="tp-back" hidden>Back</button>
-        <button type="button" class="tp__btn" id="tp-next" hidden>Next</button>
-        <button type="submit" class="tp__btn" id="tp-submit" hidden>Send me my plan</button>
+        <button type="button" class="tp__btn tp__btn--ghost" id="tp-back" hidden data-i18n="tp.back">Back</button>
+        <button type="button" class="tp__btn" id="tp-next" hidden data-i18n="tp.next">Next</button>
+        <button type="submit" class="tp__btn" id="tp-submit" hidden data-i18n="tp.submit">Send me my plan</button>
       </div>
     </form>
 
     <div class="tp__success" id="tp-success" hidden tabindex="-1">
-      <h3>You're all set 🇲🇦</h3>
-      <p>
+      <h3 data-i18n="tp.success_title">You're all set 🇲🇦</h3>
+      <p data-i18n="tp.success_text">
         Thank you! I'll prepare your plan personally and email it to you
         within 48 hours. Check your spam folder if you don't see it.
       </p>
@@ -2065,12 +2050,20 @@
   var success = root.querySelector('#tp-success');
   var customDays = form.elements['trip_days_custom'];
 
-  // ---- Month options: the next 12 months, starting with this one ----
-  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
-                'July', 'August', 'September', 'October', 'November', 'December'];
-  var monthsBox = root.querySelector('#tp-months');
+  // Looks up the current language; falls back to English
+  function tr(key, fallback) { return (window.tr && window.tr(key)) || fallback; }
 
-  function makeOption(value, text, sub, wide) {
+  // ---- Month options: the next 12 months, starting with this one ----
+  // The value sent by email stays in English; only the visible label is translated.
+  var monthsBox = root.querySelector('#tp-months');
+  var monthLabels = [];
+
+  function monthName(date, lang) {
+    var n = new Intl.DateTimeFormat(lang, { month: 'long' }).format(date);
+    return n.charAt(0).toUpperCase() + n.slice(1);
+  }
+
+  function makeOption(value, wide) {
     var l = document.createElement('label');
     l.className = 'tp__opt' + (wide ? ' tp__opt--wide' : '');
     var inp = document.createElement('input');
@@ -2078,25 +2071,28 @@
     inp.name = 'travel_month';
     inp.value = value;
     var s = document.createElement('span');
-    s.textContent = text;
-    if (sub) {
-      var sm = document.createElement('small');
-      sm.textContent = sub;
-      s.appendChild(sm);
-    }
     l.appendChild(inp);
     l.appendChild(s);
-    return l;
+    monthsBox.appendChild(l);
+    return s;
   }
 
   (function buildMonths() {
     var now = new Date();
     for (var i = 0; i < 12; i++) {
       var d = new Date(now.getFullYear(), now.getMonth() + i, 1);
-      var name = MONTHS[d.getMonth()];
-      monthsBox.appendChild(makeOption(name + ' ' + d.getFullYear(), name, String(d.getFullYear()), false));
+      var span = makeOption(monthName(d, 'en') + ' ' + d.getFullYear(), false);
+      var name = document.createElement('b');
+      var year = document.createElement('small');
+      name.textContent = monthName(d, 'en');
+      year.textContent = d.getFullYear();
+      span.appendChild(name);
+      span.appendChild(year);
+      monthLabels.push({ el: name, date: d });
     }
-    monthsBox.appendChild(makeOption('Not sure yet', 'Not sure yet', '', true));
+    var unsure = makeOption('Not sure yet', true);
+    unsure.setAttribute('data-i18n', 'tp.notsure');
+    unsure.textContent = 'Not sure yet';
   })();
 
   // Trip length = a preset option, or the number the visitor typed
@@ -2124,15 +2120,19 @@
 
   // ---- Step display ----
   function setLabel(n) {
-    var t = window.tpT || {};
     if (n <= TOTAL_QUESTIONS) {
-      label.textContent = (t['tp.step_label'] || 'Question {n} of {total}')
+      label.textContent = tr('tp.step_label', 'Question {n} of {total}')
         .replace('{n}', n).replace('{total}', TOTAL_QUESTIONS);
     } else {
-      label.textContent = t['tp.last'] || 'Last step';
+      label.textContent = tr('tp.last', 'Last step');
     }
   }
-  window.tpRefreshLabel = function () { setLabel(current); };
+  // Called by the language switcher
+  window.tpRefresh = function (lang) {
+    monthLabels.forEach(function (m) { m.el.textContent = monthName(m.date, lang); });
+    setLabel(current);
+    hideError();
+  };
   function show(n) {
     current = n;
     for (var i = 0; i < steps.length; i++) {
@@ -2142,7 +2142,10 @@
     setLabel(n);
 
     btnBack.hidden = (n === 1);
-    btnNext.hidden = !(n === 1 || n === 4); // steps 2-3 auto-advance on click
+    // Steps 2-3 auto-advance on click. Show "Next" there too if already answered,
+    // otherwise someone who pressed "Back" gets stuck.
+    btnNext.hidden = !(n === 1 || n === 4 ||
+      (n === 2 && val('travel_month')) || (n === 3 && val('travel_style')));
     btnSubmit.hidden = (n !== LAST_STEP);
     hideError();
 
@@ -2157,18 +2160,18 @@
   function validateStep(n) {
     if (n === 1) {
       var typed = parseInt(customDays.value, 10);
-      if (customDays.value && !(typed >= 1 && typed <= 60)) return 'Please enter a number of days between 1 and 60.';
-      if (!tripLength()) return 'Please choose how long your trip is, or type a number of days.';
+      if (customDays.value && !(typed >= 1 && typed <= 60)) return tr('tp.err_days', 'Please enter a number of days between 1 and 60.');
+      if (!tripLength()) return tr('tp.err_length', 'Please choose how long your trip is, or type a number of days.');
     }
-    if (n === 2 && !val('travel_month')) return 'Please choose the month you are travelling.';
-    if (n === 3 && !val('travel_style')) return 'Please choose your travel style.';
+    if (n === 2 && !val('travel_month')) return tr('tp.err_month', 'Please choose the month you are travelling.');
+    if (n === 3 && !val('travel_style')) return tr('tp.err_style', 'Please choose your travel style.');
     if (n === 4 && !form.querySelector('input[name="interests"]:checked')) {
-      return 'Please pick at least one thing you want to experience.';
+      return tr('tp.err_interest', 'Please pick at least one thing you want to experience.');
     }
     if (n === 5) {
       var email = form.elements['email'];
-      if (!email.value.trim() || !email.checkValidity()) return 'Please enter a valid email address.';
-      if (!form.elements['consent'].checked) return 'Please tick the box so I can email you your plan.';
+      if (!email.value.trim() || !email.checkValidity()) return tr('tp.err_email', 'Please enter a valid email address.');
+      if (!form.elements['consent'].checked) return tr('tp.err_consent', 'Please tick the box so I can email you your plan.');
     }
     return '';
   }
@@ -2226,7 +2229,7 @@
 
   // Enter key should never submit early
   form.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA') {
+    if (e.key === 'Enter' && !/^(TEXTAREA|BUTTON|A)$/.test(e.target.tagName)) {
       e.preventDefault();
       if (current < LAST_STEP) goNext(); else form.requestSubmit();
     }
@@ -2262,7 +2265,8 @@
     data._replyto = data['Email'];
 
     btnSubmit.disabled = true;
-    btnSubmit.textContent = 'Sending...';
+    btnSubmit.setAttribute('data-i18n', 'tp.sending');
+    btnSubmit.textContent = tr('tp.sending', 'Sending...');
     hideError();
 
     fetch(ENDPOINT, {
@@ -2280,8 +2284,9 @@
       })
       .catch(function () {
         btnSubmit.disabled = false;
-        btnSubmit.textContent = 'Send me my plan';
-        showError('Something went wrong. Please try again, or email me directly at hello@travelreadz.com.');
+        btnSubmit.setAttribute('data-i18n', 'tp.submit');
+        btnSubmit.textContent = tr('tp.submit', 'Send me my plan');
+        showError(tr('tp.err_send', 'Something went wrong. Please try again, or email me directly at hello@travelreadz.com.'));
       });
   });
 
@@ -2311,500 +2316,845 @@
   <ul class="footer-links">
     <li><a href="#author" data-i18n="footer.about">About</a></li>
     <li><a href="#pricing" data-i18n="footer.pricing">Pricing</a></li>
-    <li><a href="mailto:hello@travelreadz.com">Contact</a></li>
+    <li><a href="mailto:hello@travelreadz.com" data-i18n="footer.contact">Contact</a></li>
     <li><a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a></li>
     <li><a href="#" id="cookieSettings" data-i18n="footer.cookies">Cookie settings</a></li>
     <li><a href="#pricing" data-i18n="footer.buy">Get the Guide</a></li>
   </ul>
-  <div class="footer-copy">© 2026 Travel Readz. All rights reserved.</div>
+  <div class="footer-copy" data-i18n="footer.copy">© 2026 Travel Readz. All rights reserved.</div>
   </div>
 </footer>
 
 <script>
-/* ── TRANSLATIONS ── */
+/* ── TRANSLATIONS ──
+   One entry per key per language. Edit a text here AND in the HTML (English).
+   data-i18n = plain text · data-i18n-html = contains tags · data-i18n-placeholder = input hint */
 const translations = {
   en: {
-    "nav.inside": "Inside", "nav.destinations": "Destinations", "nav.pricing": "Pricing", "nav.author": "Author", "nav.cta": "Get the Ebook →",
-   "hero.badge": "205 Pages · Updated 2026","hero.title1a": "Don't","hero.title1b": "Get Scammed", "hero.title2": "in Morocco.",
-    "hero.sub": "The 205-page guide by a Moroccan that shows you every scam, every real price, and exactly what to say - before you land",
-    "hero.cta1b": "Get My Scam-Proof Guide — $12.99 →", "hero.cta2b": "↓ See What's Inside", "hero.trust": "Instant PDF · 7-day guarantee · 70+ travelers",
-    "hero.stat.pages": "Pages", "hero.stat.chapters": "Chapters", "hero.stat.from": "Starts at", "hero.stat.tiers": "Tiers",
-    "problem.label": "The Problem", "problem.title": "Tired of generic travel guides?",
-    "problem.sub": "Most Morocco guides are written by outsiders. Here's what that costs you.",
-    "problem.1.title": "Tourist Trap Restaurants", "problem.1.desc": "Overpriced tagines with mediocre taste while locals eat authentic food around the corner for a fraction of the price.",
-    "problem.2.title": "Common Scams", "problem.2.desc": "Fake guides, inflated prices, and unnecessary \"tours\" targeting uninformed travelers every single day.",
-    "problem.3.title": "Cultural Mistakes", "problem.3.desc": "Accidentally offending locals or standing out as a tourist due to gaps in cultural knowledge no guidebook covers.",
-    "problem.4.title": "Cookie-Cutter Itineraries", "problem.4.desc": "Following the same overcrowded route as every other tourist, missing the real Morocco hidden in plain sight.",
-    "solution.strong": "You deserve better.", "solution.text": "This guide solves all of these with insider knowledge from someone who actually lives here — not a two-week vacation.",
-    "inside.label": "What's Inside", "inside.title": "Everything they forgot to put on TripAdvisor.",
-    "inside.desc": "This isn't a sanitized tourist pamphlet. It's the guide written by someone who has spent his whole life navigating Morocco's cities, mountains, desert, and coasts — and wants you to experience it the way locals do.",
-    "inside.cta": "Get your copy — from $12.99 →",
-    "ch.1": "Culture & Customs — what not to do in a riad", "ch.2": "Food — the best 20-dirham meal in every city",
-    "ch.3": "Transport — CTM vs Supratours vs grand taxis", "ch.4": "Scams — the exact 7 traps tourists fall into",
-    "ch.5": "Budget — how to travel Morocco for €30/day", "ch.6": "Hidden Gems — places locals go, not tourists",
-    "ch.7": "Ramadan Travel — how to navigate it respectfully", "ch.8": "Practical — SIM cards, money, safety, offline maps",
-    "dest.label": "18+ Cities Covered", "dest.title": "Every corner of Morocco.", "dest.sub": "From the blue streets of Chefchaouen to the golden dunes of Merzouga. Drag to explore.",
-    "preview.label": "Sneak Peek", "preview.title": "A look inside the guide.", "preview.sub": "205 pages of real, actionable content. No filler.",
-    "feat.label": "Why This Guide?", "feat.title": "Written from the inside.", "feat.sub": "No copy-pasted Lonely Planet facts. Just real knowledge from someone who grew up here.",
-    "feat.1.title": "Insider Knowledge Only", "feat.1.desc": "Facts you won't find on Google: which hammams are tourist traps, which ones are the real thing. Where locals eat tagine for 25 dirhams.",
-    "feat.2.title": "Scam-Proof Your Trip", "feat.2.desc": "The 7 classic tourist scams explained in detail with exact scripts so you recognize them the moment they start.",
-    "feat.3.title": "Real Budget Breakdowns", "feat.3.desc": "Real numbers. What a mid-range riad costs in each city. How to get a grand taxi for the local price, not the tourist price.",
-    "feat.4.title": "Offline-Ready PDF", "feat.4.desc": "Download once, use everywhere. Works without internet — because Morocco's mountain passes don't always have signal.",
-    "feat.5.title": "Ramadan Coverage", "feat.5.desc": "A full chapter on traveling during Ramadan — what's open, what's not, how to be respectful, and why it might be the most beautiful time to visit.",
-    "feat.6.title": "50 Darija Phrases", "feat.6.desc": "Essential Moroccan Arabic phrases that will open doors locals keep firmly shut for ordinary tourists. Instantly build trust.",
-    "author.badge": "✍️ About the Author", "author.name": "Soufiane — Agadir, Morocco.",
-    "author.bio": "I'm Soufiane, born in Demnate in the Atlas mountains. I started Travel Readz because every Morocco guide I read was written by someone who spent two weeks in Marrakech. This is what I'd tell a close friend before their trip. No fluff, no paid placements, just the truth about this country I love.",
-    "testi.label": "What Readers Say", "testi.title": "Real trips. Real stories.", "testi.sub": "Straight from travelers who used the guide.", "testi.note": "", "testi.tiktok": "Shared on TikTok", "testi.c1": "United Kingdom 🇬🇧", "testi.c2": "Slovenia 🇸🇮", "testi.c3": "Italy 🇮🇹", "testi.1": "\"I like your guide. Honest and real Morocco shown. I personally vouch for your guide and experienced the same way as your guide depicts. This guide is helpful to all visitors.\"", "testi.2": "\"Amazing work! I think it's a must-have for every person who planned to visit Morocco. In Europe a lot of people are afraid to go there. This guide will help them.\"", "testi.3": "\"Super comprehensive and genuinely valuable. I'll definitely be using it on my trip to Morocco, especially the language section with the Arabic words!\"", 
-    "bonus.label": "Stack the Value", "bonus.title": "Everything you need. All in one place.", "bonus.sub": "Higher tiers come loaded with tools that save you real time and money before and during your trip.",
-    "bonus.1.val": "Value: $4.99", "bonus.1.title": "Cultural Etiquette Mini Guide", "bonus.1.desc": "Quick-reference guide to Moroccan customs and social norms. Know exactly what to do and what to avoid before you even land.",
-    "bonus.2.val": "Value: $5", "bonus.2.title": "Custom Google Maps", "bonus.2.desc": "Pre-loaded maps with all recommended spots, hidden gems, and local restaurants pinned and ready for easy offline navigation.",
-    "bonus.3.val": "Value: $5", "bonus.3.title": "Interactive Budget Calculator", "bonus.3.desc": "Plan your daily expenses accurately with a real interactive calculator built around actual Moroccan costs.",
-    "bonus.4.val": "Value: $15", "bonus.4.title": "Private WhatsApp Assistance", "bonus.4.desc": "Lost in a medina? About to pay tourist prices? Message me directly during your trip and get a real answer in minutes. I've navigated every corner of Morocco and I'm available when it matters. This isn't a chatbot — it's direct access to someone who lives here and knows exactly what you're dealing with.",
-    "price.label": "Simple Pricing", "price.title": "Pick your edition.", "price.sub": "All editions include the full 205-page guide. Every tier includes instant PDF download and lifetime access.",
-    "tier.1.label": "Basic", "tier.1.desc": "The complete guide. Everything you need for an incredible Morocco trip.", "tier.1.btn": "Get Basic →",
-    "tier.2.label": "Complete", "tier.2.popular": "Most Popular", "tier.2.desc": "The full guide plus tools and maps. The best value for first-time visitors.", "tier.2.btn": "Get Complete →",
-    "tier.3.label": "VIP", "tier.3.desc": "Everything, plus direct WhatsApp access during your trip. Zero guesswork.", "tier.3.btn": "Get VIP →",
-    "f.guide": "Full 205-page insider guide (PDF)", "f.chapters": "20 chapters", "f.local": "Written by a Morocco local",
-    "f.scams": "Real local prices & scam scripts", "f.darija": "50 Darija phrases guide", "f.lifetime": "Lifetime access & updates",
-    "f.maps": "Custom Google Maps", "f.calc": "Budget Calculator Tool", "f.etiquette": "Cultural Etiquette Mini Ebook", "f.whatsapp": "Direct WhatsApp Access During Trip",
-    "trust.1": "✓ Instant Download", "trust.2": "✓ Secure Payment via Gumroad", "trust.3": "✓ Lifetime Access", "trust.4",
-    "faq.label": "FAQ", "faq.title": "Still have questions?", "faq.sub": "Here are the ones we hear most often.",
-    "faq.1.q": "Is this really written by a local?", "faq.1.a": "Yes — I'm Soufiane, born and raised in Demnate in the Atlas mountains. This isn't based on a vacation. It's a lifetime of navigating Morocco's cities, medinas, and mountains.",
-    "faq.2.q": "What format is the guide?", "faq.2.a": "PDF format — works on your phone, tablet, and computer. Download instantly after purchase and access it anywhere, even offline.",
-    "faq.3.q": "Do I get updates?", "faq.3.a": "Yes — free lifetime updates whenever new content is added or information changes. You buy once and get every future version.",
-    "faq.4.q": "How does WhatsApp support work?", "faq.4.a": "VIP buyers get my WhatsApp number inside the guide. Message me anytime during your trip — questions, recommendations, or if you need help navigating a situation in real time.",
-    "cta.label": "Ready?", "cta.title": "Your Morocco trip starts here.", "cta.sub": "Download instantly. Read on any device. Show up knowing things most tourists spend a whole trip figuring out.",
-    "cta.btn1": "Get Unlocking Morocco — from $12.99 →", "cta.btn2": "Compare editions", "cta.guarantee": "📥 Instant PDF download · Works offline · All 3 languages included",
-    "footer.about": "About", "footer.pricing": "Pricing", "footer.buy": "Get the Guide",
-    "sticky.from": "From", "sticky.cta": "Get the Ebook →",
-    "tp.eyebrow": "Free · Personal · Within 48 hours", "tp.title": "Get your free Morocco trip plan", "tp.sub": "Answer 4 quick questions. I'm Soufiane, a Moroccan local. I'll build your plan by hand and email it to you.",
-"tp.step_label": "Question {n} of {total}", "tp.q1": "How long is your trip?",
-"tp.len1": "3–4 days",
-"tp.len2": "5–7 days",
-"tp.len3": "8–10 days",
-"tp.len4": "11+ days",
-"tp.custom": "Something else? Type the number of days",
-"tp.custom_ph": "e.g. 14",
-"tp.q2": "Which month are you travelling?",
-"tp.q3": "What's your travel style?",
-"tp.style1": "Budget",
-"tp.style1d": "Hostels & simple riads, local food",
-"tp.style2": "Mid-range",
-"tp.style2d": "Nice riads, a mix of local and comfort",
-"tp.style3": "Comfort",
-"tp.style3d": "Boutique stays, private transfers",
-"tp.q4": "What do you want to experience?",
-"tp.pickany": "(pick any)",
-"tp.int1": "Cities & medinas",
-"tp.int2": "Sahara desert",
-"tp.int3": "Atlas mountains",
-"tp.int4": "Beaches & coast",
-"tp.int5": "Local food",
-"tp.int6": "Hidden gems",
-"tp.q5": "Where should I send your plan?",
-"tp.fname": "First name",
-"tp.optional": "(optional)",
-"tp.email": "Email",
-"tp.notes": "Anything specific?",
-"tp.notes_ph": "Travelling with kids, a must-see city, budget per day...",
-"tp.consent": "I agree to receive my trip plan and occasional emails about Morocco travel from Travel Readz. I can unsubscribe anytime. See the <a href=\"/privacy\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.",
-"tp.back": "Back",
-"tp.next": "Next",
-"tp.submit": "Send me my plan",
-"tp.success_title": "You're all set 🇲🇦",
-"tp.success_text": "Thank you! I'll prepare your plan personally and email it to you within 48 hours. Check your spam folder if you don't see it.",
-"inside.sub": "This isn't a tourist pamphlet. It's the real prices, the real scams, and the real places locals go.",
-"inside.s1h": "The 12 traps - what they say, and what you say back",
-"inside.s2h": "Real Prices: Taxi 150 MAD, not 500",
-"inside.s3h": "7-Day Plan, Done For You",
-"inside.b1d": "12 scams, word-for-word scripts of what to say back",
-"inside.b2d": "Where locals eat, the best 20-dirham meal",
-"inside.b3d": "CTM vs Supratours, real taxi prices",
-"inside.b4d": "Full daily budget, no surprises",
-"inside.b5d": "Places tourists never find",
-"inside.b6d": "What not to do in a riad, how to respect locals",
-"inside.cta1": "Get The Guide — $12.99 →",
-"inside.cta2": "See A Free Sample Page",
-"inside.trust": "Instant PDF • Works offline • 15-day money-back guarantee",
- "bonus.badge": "Complete + VIP",
-"bonus.1.desc": "How to greet, what to say, and how to behave - so locals welcome you like a guest, not a tourist.",
-"bonus.2.desc": "Every recommended riad, restaurant & hammam already pinned. Navigate like a local.",
-"bonus.3.desc": "Plan every dirham. Real prices, daily budget + currency converter.",
-"bonus.4.desc": "Stuck in Morocco? Message me directly. I answer you.",
+    "nav.inside": "Inside",
+    "nav.destinations": "Destinations",
+    "nav.pricing": "Pricing",
+    "nav.author": "Author",
+    "nav.cta": "Get the guide →",
 
+    "hero.badge": "205 Pages · Updated 2026",
+    "hero.title1a": "Don't",
+    "hero.title1b": "Get Scammed",
+    "hero.title2": "in Morocco.",
+    "hero.sub": "The 205-page guide by a Moroccan that shows you every scam, every real price, and exactly what to say - before you land",
+    "hero.cta1b": "Get My Scam-Proof Guide — $12.99 →",
+    "hero.cta2b": "↓ See What's Inside",
+    "hero.trust": "Instant PDF · 7-day guarantee · 70+ travelers",
+    "hero.stat.pages": "Pages",
+    "hero.stat.chapters": "Chapters",
+    "hero.stat.from": "Starts at",
+    "hero.stat.tiers": "Tiers",
+
+    "chip.pages": "205 pages of insider knowledge",
+    "chip.rating": "Helping 70+ travelers",
+    "chip.local": "Written by a Moroccan local",
+    "chip.scroll": "Scroll",
+
+    "testi.label": "What Readers Say",
+    "testi.title": "Real trips. Real stories.",
+    "testi.sub": "Straight from travelers who used the guide.",
+    "testi.1": "\"I like your guide. Honest and real Morocco shown. I personally vouch for your guide and experienced the same way as your guide depicts. This guide is helpful to all visitors.\"",
+    "testi.note": "",
+    "testi.c1": "United Kingdom 🇬🇧",
+    "testi.2": "\"Amazing work! I think it's a must-have for every person who planned to visit Morocco. In Europe a lot of people are afraid to go there. This guide will help them.\"",
+    "testi.c2": "Slovenia 🇸🇮",
+    "testi.tiktok": "Shared on TikTok",
+    "testi.3": "\"Super comprehensive and genuinely valuable. I'll definitely be using it on my trip to Morocco, especially the language section with the Arabic words!\"",
+    "testi.c3": "Italy 🇮🇹",
+
+    "problem.label": "The Problem",
+    "problem.title": "Little mistakes that cost you hundreds.",
+    "problem.sub": "TripAdvisor shows you the pretty version. This is what actually happens when you land without a plan.",
+    "problem.1.loss": "-€170",
+    "problem.1.title": "Tourist Trap Restaurants",
+    "problem.1.desc": "You pay 180 MAD for a tagine. Locals pay 45 MAD next door. You do this 2x a day for 7 days = you lose 1,890 MAD (about €170) for nothing.",
+    "problem.2.loss": "-€80",
+    "problem.2.title": "Common Scams",
+    "problem.2.desc": "Fake guide in Fes: 400 MAD. Taxi from airport: 500 MAD instead of 150 MAD. 'Free' henna: 200 MAD. In 1 day, you lose €80.",
+    "problem.3.loss": "-€50",
+    "problem.3.title": "Cultural Mistakes",
+    "problem.3.desc": "You don't just feel embarrassed. You get treated like a tourist everywhere and you pay tourist prices for everything. One mistake follows you for the whole trip.",
+    "problem.4.loss": "-€100 + 7 Days Wasted",
+    "problem.4.title": "Cookie-Cutter Itineraries",
+    "problem.4.desc": "You follow TripAdvisor, you go to the same 5 places as 2 million tourists. You miss the real Morocco, and you pay tourist prices everywhere.",
+
+    "solution.strong": "You deserve better than guesswork.",
+    "solution.text": "All 4 mistakes = €200+ lost. The guide is $12.99. You do the math.",
+
+    "problem.cta": "Fix All 4 Mistakes — $12.99 →",
+    "problem.trust": "Instant PDF • Works offline • 7-day money-back guarantee",
+
+    "inside.label": "What's Inside",
+    "inside.title": "Everything they forgot<br/>to put on TripAdvisor.",
+    "inside.sub": "This isn't a tourist pamphlet. It's the real prices, the real scams, and the real places locals go.",
+    "inside.s1h": "The 12 traps - what they say, and what you say back",
+    "inside.s2h": "Real Prices: Taxi 150 MAD, not 500",
+    "inside.s3h": "7-Day Plan, Done For You",
+
+    "ch.4t": "Scams",
+
+    "inside.b1d": "12 scams, word-for-word scripts of what to say back",
+
+    "ch.2t": "Food",
+
+    "inside.b2d": "Where locals eat, the best 20-dirham meal",
+
+    "ch.3t": "Transport",
+
+    "inside.b3d": "CTM vs Supratours, real taxi prices",
+
+    "ch.5t": "Budget",
+
+    "inside.b4d": "Full daily budget, no surprises",
+
+    "ch.6t": "Hidden Gems",
+
+    "inside.b5d": "Places tourists never find",
+
+    "ch.1t": "Culture & Customs",
+
+    "inside.b6d": "What not to do in a riad, how to respect locals",
+    "inside.cta1": "Get The Guide — $12.99 →",
+    "inside.cta2": "See A Free Sample Page",
+    "inside.trust": "Instant PDF • Works offline • 7-day money-back guarantee",
+
+    "dest.label2": "Top Cities Covered",
+    "dest.title": "Every corner of Morocco.",
+    "dest.sub2": "From the blue streets of Chefchaouen to the golden dunes of Merzouga.",
+    "dest.c1.line": "How to survive Jemaa El-Fnaa",
+    "dest.c2.line": "Blue streets without the crowd",
+    "dest.c3.line": "Don't get lost in the medina",
+    "dest.c4.line": "What a desert tour should REALLY cost",
+    "dest.c5.line": "Best seafood for 40 MAD",
+    "dest.c6.line": "Best beach, no tourist trap",
+    "dest.prev": "Previous city",
+    "dest.next": "Next city",
+
+    "preview.label": "Sneak Peek",
+    "preview.title": "A look inside the guide.",
+    "preview.sub": "205 pages of real, actionable content. No filler.",
+
+    "feat.label": "Why This Guide?",
+    "feat.title": "Written from the inside.",
+    "feat.sub": "No copy-pasted Lonely Planet facts. Just real knowledge from someone who grew up here.",
+    "feat.1.title": "Insider Knowledge Only",
+    "feat.1.desc": "Facts you won't find on Google: which hammams are tourist traps, which ones are the real thing. Where locals eat tagine for 25 dirhams.",
+    "feat.2.title": "Scam-Proof Your Trip",
+    "feat.2.desc": "The 12 classic tourist scams explained in detail with exact scripts so you recognize them the moment they start.",
+    "feat.3.title": "Real Budget Breakdowns",
+    "feat.3.desc": "Real numbers. What a mid-range riad costs in each city. How to get a grand taxi for the local price, not the tourist price.",
+    "feat.4.title": "Offline-Ready PDF",
+    "feat.4.desc": "Download once, use everywhere. Works without internet — because Morocco's mountain passes don't always have signal.",
+    "feat.5.title": "Ramadan Coverage",
+    "feat.5.desc": "A full chapter on traveling during Ramadan — what's open, what's not, how to be respectful, and why it might be the most beautiful time to visit.",
+    "feat.6.title": "50 Darija Phrases",
+    "feat.6.desc": "Essential Moroccan Arabic phrases that will open doors locals keep firmly shut for ordinary tourists. Instantly build trust.",
+
+    "author.badge": "ABOUT<br>THE AUTHOR",
+    "author.bio": "Soufiane is a Moroccan born and raised in Agadir. He grew up watching tourists get scammed, overpay, and leave having seen only the tourist version of Morocco.",
+    "author.bio2": "He has spent years helping friends and travelers through its cities, medinas, mountains and coastlines. No sponsorships, no filler, no outsider perspective.",
+    "author.bio3": "This is what I'd tell a close friend the night before their flight.",
+    "author.cta": "READ THE GUIDE →",
+    "author.name": "Soufiane - Agadir, Morocco",
+
+    "bonus.label": "Stack the Value",
+    "bonus.title": "Everything you need. All in one place.",
+    "bonus.sub": "Higher tiers come loaded with tools that save you real time and money before and during your trip.",
+    "bonus.1.title": "Cultural Etiquette Mini Guide",
+    "bonus.1.desc": "How to greet, what to say, and how to behave - so locals welcome you like a guest, not a tourist.",
+    "bonus.badge": "Complete + VIP",
+    "bonus.2.title": "Custom Google Maps",
+    "bonus.2.desc": "Every recommended riad, restaurant & hammam already pinned. Navigate like a local.",
+    "bonus.3.title": "Interactive Budget Calculator",
+    "bonus.3.desc": "Plan every dirham. Real prices, daily budget + currency converter.",
+    "bonus.4.title": "Private WhatsApp Assistance",
+    "bonus.4.desc": "Stuck in Morocco? Message me directly. I answer you.",
+    "bonus.badge.vip": "VIP",
+
+    "price.label": "Simple Pricing",
+    "price.title": "Pick your edition.",
+    "price.sub": "All editions include the full 205-page guide. Every tier includes instant PDF download and lifetime access.",
+
+    "tier.1.label": "Basic",
+    "tier.1.desc": "The complete guide. Everything you need for an incredible Morocco trip.",
+
+    "f.guide": "Full 205-page insider guide (PDF)",
+    "f.chapters": "20 chapters",
+    "f.local": "Written by a Morocco local",
+    "f.scams": "Real local prices & scam scripts",
+    "f.darija": "50 Darija phrases guide",
+    "f.lifetime": "Lifetime access & updates",
+    "f.maps": "Custom Google Maps",
+    "f.calc": "Budget Calculator Tool",
+    "f.etiquette": "Cultural Etiquette Mini Ebook",
+    "f.whatsapp.short": "WhatsApp Support",
+
+    "tier.1.btn": "Get Basic →",
+    "tier.2.popular": "Most Popular",
+    "tier.2.label": "Complete",
+    "tier.2.desc": "The full guide plus tools and maps. The best value for first-time visitors.",
+    "tier.2.btn": "Get Complete →",
+    "tier.3.label": "VIP",
+    "tier.3.desc": "Everything in Complete, plus direct WhatsApp access to me during your trip.",
+
+    "f.whatsapp": "Direct WhatsApp Access During Trip",
+
+    "tier.3.note": "⚡ WhatsApp support is limited — I can only actively assist a small number of travelers at a time.",
+    "tier.3.btn": "Get VIP →",
+
+    "trust.1": "✓ Instant Download",
+    "trust.2": "✓ Secure Payment via Gumroad",
+    "trust.3": "✓ Lifetime Access",
+    "trust.4": "✓ Free Updates",
+
+    "faq.label": "FAQ",
+    "faq.title": "Still have questions?",
+    "faq.sub": "Here are the ones we hear most often.",
+    "faq.1.q": "Is this really written by a local?",
+    "faq.1.a": "Yes — I'm Soufiane, born and raised in Agadir. This isn't based on a vacation. It's a lifetime of navigating Morocco's cities, medinas, and mountains.",
+    "faq.2.q": "Is this worth it if I'm only going for 1 week?",
+    "faq.2.a": "Yes, because avoiding just one scam, overpriced restaurant, or unnecessary tour can easily save you more than the cost of the ebook.",
+    "faq.3.q": "Do I get updates?",
+    "faq.3.a": "Yes — free lifetime updates whenever new content is added or information changes. You buy once and get every future version.",
+    "faq.4.q": "How does WhatsApp support work?",
+    "faq.4.a": "VIP buyers get my personal WhatsApp number inside the guide. Message me before or during your trip — whether you need a real recommendation, want to know if a price is fair, or find yourself in a situation you're not sure how to handle. I reply personally within a few hours during Morocco daytime. This isn't a support ticket. It's a local contact who actually lives here.",
+
+    "tp.eyebrow": "Free · Personal · Within 48 hours",
+    "tp.title": "Get your free Morocco trip plan",
+    "tp.sub": "Answer 4 quick questions. I'm Soufiane, a Moroccan local. I'll build your plan by hand and email it to you.",
+    "tp.q1": "How long is your trip?",
+    "tp.len1": "3–4 days",
+    "tp.len2": "5–7 days",
+    "tp.len3": "8–10 days",
+    "tp.len4": "11+ days",
+    "tp.custom": "Something else? Type the number of days",
+    "tp.custom_ph": "e.g. 14",
+    "tp.q2": "Which month are you travelling?",
+    "tp.q3": "What's your travel style?",
+    "tp.style1": "Budget",
+    "tp.style1d": "Hostels & simple riads, local food",
+    "tp.style2": "Mid-range",
+    "tp.style2d": "Nice riads, a mix of local and comfort",
+    "tp.style3": "Comfort",
+    "tp.style3d": "Boutique stays, private transfers",
+    "tp.q4": "What do you want to experience?",
+    "tp.pickany": "(pick any)",
+    "tp.int1": "Cities & medinas",
+    "tp.int2": "Sahara desert",
+    "tp.int3": "Atlas mountains",
+    "tp.int4": "Beaches & coast",
+    "tp.int5": "Local food",
+    "tp.int6": "Hidden gems",
+    "tp.q5": "Where should I send your plan?",
+    "tp.fname": "First name",
+    "tp.optional": "(optional)",
+    "tp.email": "Email",
+    "tp.notes": "Anything specific?",
+    "tp.notes_ph": "Travelling with kids, a must-see city, budget per day...",
+    "tp.consent": "I agree to receive my trip plan and occasional emails about Morocco travel from Travel Readz. I can unsubscribe anytime. See the <a href=\"/privacy\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.",
+    "tp.back": "Back",
+    "tp.next": "Next",
+    "tp.submit": "Send me my plan",
+    "tp.success_title": "You're all set 🇲🇦",
+    "tp.success_text": "Thank you! I'll prepare your plan personally and email it to you within 48 hours. Check your spam folder if you don't see it.",
+
+    "cta.label": "Ready?",
+    "cta.title": "Your Morocco trip starts here.",
+    "cta.sub": "Download instantly. Read on any device. Show up knowing things most tourists spend a whole trip figuring out.",
+    "cta.btn1": "Get Unlocking Morocco — from $12.99 →",
+    "cta.btn2": "Compare editions",
+    "cta.guarantee": "📥 Instant PDF download · Works offline · Lifetime access & free updates",
+
+    "footer.about": "About",
+    "footer.pricing": "Pricing",
+    "footer.contact": "Contact",
+    "footer.privacy": "Privacy Policy",
+    "footer.cookies": "Cookie settings",
+    "footer.buy": "Get the Guide",
+    "footer.copy": "© 2026 Travel Readz. All rights reserved.",
+
+    "cookie.text": "We use cookies to measure visits and ads. Nothing is tracked unless you accept.",
+    "cookie.no": "Decline",
+    "cookie.yes": "Accept",
+
+    "tp.notsure": "Not sure yet",
+    "tp.step_label": "Question {n} of {total}",
+    "tp.last": "Last step",
+    "tp.sending": "Sending...",
+    "tp.err_days": "Please enter a number of days between 1 and 60.",
+    "tp.err_length": "Please choose how long your trip is, or type a number of days.",
+    "tp.err_month": "Please choose the month you are travelling.",
+    "tp.err_style": "Please choose your travel style.",
+    "tp.err_interest": "Please pick at least one thing you want to experience.",
+    "tp.err_email": "Please enter a valid email address.",
+    "tp.err_consent": "Please tick the box so I can email you your plan.",
+    "tp.err_send": "Something went wrong. Please try again, or email me directly at hello@travelreadz.com.",
   },
   fr: {
-    "nav.inside": "Contenu", "nav.destinations": "Destinations", "nav.pricing": "Tarifs", "nav.author": "Auteur", "nav.cta": "Obtenir l'Ebook →",
-    "hero.title1a": "Ne vous faites pas","hero.title1b": "arnaquer", "hero.title2": "au Maroc.",
-    "hero.sub": "Le guide de 205 pages écrit par un Marocain qui vous révèle toutes les arnaques, les vrais prix et exactement quoi dire — avant même votre arrivée.",
-   "hero.cta1b": "Obtenir mon guide anti-arnaques — 12,99 $ →", "hero.cta2b": "↓ Découvrez le contenu", "hero.trust": "PDF instantané · Garantie de 7 jours · 70+ voyageurs",
-    "hero.stat.pages": "Pages", "hero.stat.chapters": "Chapitres", "hero.stat.from": "À partir de", "hero.stat.tiers": "Offres",
-    "problem.label": "Le Problème", "problem.title": "Marre des guides touristiques génériques ?",
-    "problem.sub": "La plupart des guides sur le Maroc sont écrits par des étrangers. Voici ce que ça vous coûte.",
-    "problem.1.title": "Restaurants Pièges à Touristes", "problem.1.desc": "Tajines hors de prix avec un goût médiocre pendant que les locaux mangent authentique au coin de la rue pour une fraction du prix.",
-    "problem.2.title": "Arnaques Courantes", "problem.2.desc": "Faux guides, prix gonflés et «visites» inutiles ciblant chaque jour des voyageurs mal informés.",
-    "problem.3.title": "Erreurs Culturelles", "problem.3.desc": "Offenser involontairement les locaux ou vous démarquer comme touriste à cause de lacunes culturelles qu'aucun guide ne couvre.",
-    "problem.4.title": "Itinéraires Clichés", "problem.4.desc": "Suivre le même itinéraire surpeuplé que tous les autres touristes, rater le vrai Maroc caché en pleine vue.",
-    "solution.strong": "Vous méritez mieux.", "solution.text": "Ce guide résout tout cela grâce aux connaissances d'un local qui vit vraiment ici — pas de vacances de deux semaines.",
-    "inside.label": "Ce Qu'il Contient", "inside.title": "Tout ce qu'ils ont oublié de mettre sur TripAdvisor.",
-    "inside.desc": "Ce n'est pas une brochure touristique aseptisée. C'est le guide écrit par quelqu'un qui a passé sa vie à naviguer dans les villes, montagnes, déserts et côtes du Maroc.",
-    "inside.cta": "Obtenir votre exemplaire — à partir de $12.99 →",
-    "ch.1": "Culture & Coutumes — ce qu'il ne faut pas faire dans un riad", "ch.2": "Nourriture — le meilleur repas à 20 dirhams dans chaque ville",
-    "ch.3": "Transport — CTM vs Supratours vs grands taxis", "ch.4": "Arnaques — les 7 pièges exacts dans lesquels tombent les touristes",
-    "ch.5": "Budget — voyager au Maroc pour 30€/jour", "ch.6": "Joyaux Cachés — les endroits où vont les locaux",
-    "ch.7": "Voyage pendant le Ramadan — comment le naviguer respectueusement", "ch.8": "Pratique — cartes SIM, argent, sécurité, cartes hors ligne",
-    "dest.label": "18+ Villes Couvertes", "dest.title": "Chaque coin du Maroc.", "dest.sub": "Des rues bleues de Chefchaouen aux dunes dorées de Merzouga. Faites glisser pour explorer.",
-    "preview.label": "Aperçu", "preview.title": "Un coup d'œil à l'intérieur du guide.", "preview.sub": "205 pages de contenu réel et actionnable. Sans remplissage.",
-    "feat.label": "Pourquoi Ce Guide ?", "feat.title": "Écrit de l'intérieur.", "feat.sub": "Pas de faits copiés-collés de Lonely Planet. Juste de vraies connaissances de quelqu'un qui a grandi ici.",
-    "feat.1.title": "Connaissances Exclusives", "feat.1.desc": "Des faits introuvables sur Google : quels hammams sont des pièges à touristes, lesquels sont authentiques. Où les locaux mangent des tajines pour 25 dirhams.",
-    "feat.2.title": "Protégez Votre Voyage des Arnaques", "feat.2.desc": "Les 7 arnaques classiques expliquées en détail avec des scripts exacts pour les reconnaître dès qu'elles commencent.",
-    "feat.3.title": "Budgets Réels", "feat.3.desc": "Vrais chiffres. Ce que coûte une nuit dans un riad milieu de gamme dans chaque ville. Comment obtenir un grand taxi au prix local.",
-    "feat.4.title": "PDF Hors Ligne", "feat.4.desc": "Téléchargez une fois, utilisez partout. Fonctionne sans internet — parce que les cols de montagne du Maroc n'ont pas toujours du signal.",
-    "feat.5.title": "Couverture du Ramadan", "feat.5.desc": "Un chapitre complet sur le voyage pendant le Ramadan — ce qui est ouvert, ce qui ne l'est pas, comment être respectueux.",
-    "feat.6.title": "50 Phrases en Darija", "feat.6.desc": "Phrases essentielles en arabe marocain qui ouvriront des portes que les locaux gardent fermées pour les touristes ordinaires.",
-    "author.badge": "✍️ À Propos de l'Auteur", "author.name": "Soufiane — Agadir, Maroc.",
-    "author.bio": "Je suis Soufiane, né et élevé au Maroc. J'ai passé toute ma vie à parcourir ce pays — ses villes, ses médinas, ses montagnes et ses côtes. J'ai écrit ce guide parce que j'en avais assez de voir des touristes surpayer, se faire arnaquer, et repartir en croyant avoir vu le Maroc alors qu'ils n'en avaient vu que la version touristique. C'est ce que je dirais à un ami proche la veille de son départ. Aucun partenariat, aucun remplissage — juste la réalité vue par quelqu'un qui vit ici.",
-    "testi.label": "Ce Que Disent les Lecteurs", "testi.title": "De vrais voyages. De vraies histoires.", "testi.sub": "Les avis de voyageurs qui ont utilisé le guide.", "testi.note": "Traduit de l'anglais", "testi.tiktok": "Partagé sur TikTok", "testi.c1": "Royaume-Uni 🇬🇧", "testi.c2": "Slovénie 🇸🇮", "testi.c3": "Italie 🇮🇹", "testi.1": "« J'aime votre guide. Il montre le Maroc tel qu'il est, avec honnêteté. Je me porte personnellement garant de votre guide : j'ai vécu les choses comme il les décrit. Il est utile à tous les visiteurs. »", "testi.2": "« Un travail formidable ! Je pense que c'est un indispensable pour toute personne qui prévoit de visiter le Maroc. En Europe, beaucoup de gens ont peur d'y aller. Ce guide les aidera. »", "testi.3": "« Super complet et vraiment précieux. Je vais sans aucun doute l'utiliser pendant mon voyage au Maroc, surtout la partie sur la langue avec les mots arabes ! »", 
-    "bonus.label": "Valeur Ajoutée", "bonus.title": "Tout ce dont vous avez besoin. Au même endroit.", "bonus.sub": "Les niveaux supérieurs sont chargés d'outils qui vous font gagner du temps et de l'argent avant et pendant votre voyage.",
-    "bonus.1.val": "Valeur : 4,99$", "bonus.1.title": "Mini Guide d'Étiquette Culturelle", "bonus.1.desc": "Guide de référence rapide sur les coutumes et normes sociales marocaines. Sachez exactement quoi faire avant même d'atterrir.",
-    "bonus.2.val": "Valeur : 5$", "bonus.2.title": "Google Maps Personnalisé", "bonus.2.desc": "Une Google Maps personnalisée de Marrakech avec tous les endroits recommandés déjà épinglés — riads cachés, restaurants locaux, hammams, souks et joyaux cachés que la plupart des touristes ne trouvent jamais. Ouvrez-la sur votre téléphone et naviguez comme un local dès le premier jour.",
-    "bonus.3.val": "Valeur : 5$", "bonus.3.title": "Calculateur de Budget Interactif", "bonus.3.desc": "Planifiez vos dépenses quotidiennes avec précision grâce à un vrai calculateur interactif basé sur les coûts réels du Maroc.",
-    "bonus.4.val": "Valeur : 15$", "bonus.4.title": "Assistance WhatsApp Privée", "bonus.4.desc": "Perdu dans une médina ? Sur le point de payer des prix touristiques ? Envoyez-moi un message pendant votre voyage et obtenez une vraie réponse en quelques minutes. J'ai navigué dans chaque coin du Maroc et je suis disponible quand ça compte. Ce n'est pas un chatbot — c'est un accès direct à quelqu'un qui vit ici.",
-    "price.label": "Tarifs Simples", "price.title": "Choisissez votre édition.", "price.sub": "Toutes les éditions incluent le guide complet de 205 pages. Chaque niveau comprend le téléchargement PDF instantané et l'accès à vie.",
-    "tier.1.label": "Basique", "tier.1.desc": "Le guide complet. Tout ce dont vous avez besoin pour un incroyable voyage au Maroc.", "tier.1.btn": "Obtenir Basique →",
-    "tier.2.label": "Complet", "tier.2.popular": "Le Plus Populaire", "tier.2.desc": "Le guide complet plus outils et cartes. Le meilleur rapport qualité-prix pour les premiers visiteurs.", "tier.2.btn": "Obtenir Complet →",
-    "tier.3.label": "VIP", "tier.3.desc": "Tout, plus un accès WhatsApp direct pendant votre voyage. Zéro incertitude.", "tier.3.btn": "Obtenir VIP →",
-    "f.guide": "Guide initié complet de 205 pages (PDF)", "f.chapters": "20 chapitres", "f.local": "Écrit par un local marocain",
-    "f.scams": "Prix locaux réels & scripts d'arnaques", "f.darija": "Guide de 50 phrases en Darija", "f.lifetime": "Accès à vie & mises à jour",
-    "f.maps": "Google Maps Personnalisé", "f.calc": "Calculateur de Budget", "f.etiquette": "Mini Ebook d'Étiquette Culturelle", "f.whatsapp": "Accès WhatsApp Direct Pendant le Voyage",
-    "trust.1": "✓ Téléchargement Instantané", "trust.2": "✓ Paiement Sécurisé via Gumroad", "trust.3": "✓ Accès à Vie", "trust.4": "✓ Les 3 Versions Linguistiques Incluses",
-    "faq.label": "FAQ", "faq.title": "Vous avez encore des questions ?", "faq.sub": "Voici celles que nous entendons le plus souvent.",
-    "faq.1.q": "Est-ce vraiment écrit par un local ?", "faq.1.a": "Oui — je suis Soufiane, né et élevé à Demnate dans les montagnes de l'Atlas. Ce n'est pas basé sur des vacances. C'est une vie entière à naviguer dans les villes, médinas et montagnes du Maroc.",
-    "faq.2.q": "Quel est le format du guide ?", "faq.2.a": "Format PDF — fonctionne sur votre téléphone, tablette et ordinateur. Téléchargez instantanément après l'achat et accédez-y partout, même hors ligne.",
-    "faq.3.q": "Est-ce que j'obtiens des mises à jour ?", "faq.3.a": "Oui — mises à jour gratuites à vie chaque fois que du nouveau contenu est ajouté. Vous achetez une fois et obtenez chaque version future.",
-    "faq.4.q": "Comment fonctionne le support WhatsApp ?", "faq.4.a": "Les acheteurs VIP obtiennent mon numéro WhatsApp dans le guide. Envoyez-moi un message pendant votre voyage — questions, recommandations ou aide en temps réel.",
-    "cta.label": "Prêt ?", "cta.title": "Votre voyage au Maroc commence ici.", "cta.sub": "Téléchargez instantanément. Lisez sur n'importe quel appareil. Arrivez en sachant ce que la plupart des touristes mettent tout un voyage à comprendre.",
-    "cta.btn1": "Obtenir Unlocking Morocco — à partir de $12.99 →", "cta.btn2": "Comparer les éditions", "cta.guarantee": "📥 Téléchargement PDF instantané · Fonctionne hors ligne · Les 3 langues incluses",
-    "footer.about": "À Propos", "footer.pricing": "Tarifs", "footer.buy": "Obtenir le Guide",
-    "sticky.from": "À partir de", "sticky.cta": "Obtenir l'Ebook →",
-    "tp.eyebrow": "Gratuit · Personnalisé · Sous 48 heures",
-"tp.title": "Recevez votre plan de voyage gratuit pour le Maroc",
-"tp.sub": "Répondez à 4 questions rapides. Je suis Soufiane, un Marocain du cru. Je prépare votre plan à la main et je vous l'envoie par e-mail.",
-"tp.step_label": "Question {n} sur {total}",
-"tp.q1": "Quelle est la durée de votre voyage ?",
-"tp.len1": "3–4 jours",
-"tp.len2": "5–7 jours",
-"tp.len3": "8–10 jours",
-"tp.len4": "11+ jours",
-"tp.custom": "Autre durée ? Indiquez le nombre de jours",
-"tp.custom_ph": "ex. 14",
-"tp.q2": "Quel mois voyagez-vous ?",
-"tp.q3": "Quel est votre style de voyage ?",
-"tp.style1": "Petit budget",
-"tp.style1d": "Auberges et riads simples, cuisine locale",
-"tp.style2": "Milieu de gamme",
-"tp.style2d": "Beaux riads, un mélange de local et de confort",
-"tp.style3": "Confort",
-"tp.style3d": "Hébergements de charme, transferts privés",
-"tp.q4": "Qu'aimeriez-vous découvrir ?",
-"tp.pickany": "(plusieurs choix possibles)",
-"tp.int1": "Villes et médinas",
-"tp.int2": "Désert du Sahara",
-"tp.int3": "Montagnes de l'Atlas",
-"tp.int4": "Plages et côte",
-"tp.int5": "Cuisine locale",
-"tp.int6": "Trésors cachés",
-"tp.q5": "Où dois-je envoyer votre plan ?",
-"tp.fname": "Prénom",
-"tp.optional": "(facultatif)",
-"tp.email": "E-mail",
-"tp.notes": "Une demande particulière ?",
-"tp.notes_ph": "Voyage avec des enfants, une ville incontournable, budget par jour...",
-"tp.consent": "J'accepte de recevoir mon plan de voyage et quelques e-mails occasionnels sur les voyages au Maroc de la part de Travel Readz. Je peux me désinscrire à tout moment. Consultez la <a href=\"/privacy\" target=\"_blank\" rel=\"noopener\">Politique de confidentialité</a>.",
-"tp.back": "Retour",
-"tp.next": "Suivant",
-"tp.submit": "Envoyez-moi mon plan",
-"tp.success_title": "Tout est prêt ! 🇲🇦",
-"tp.success_text": "Merci ! Je prépare votre plan personnellement et vous l'envoie par e-mail sous 48 heures. Pensez à vérifier vos spams si vous ne le voyez pas.",
-"inside.sub": "Ce n'est pas une brochure touristique. Ce sont les vrais prix, les vraies arnaques et les vrais lieux que fréquentent les locaux.",
-"inside.s1h": "Les 7 pièges : ce qu'ils disent, et quoi répondre",
-"inside.s2h": "Vrais prix : taxi 150 MAD, pas 500",
-"inside.s3h": "Plan de 7 jours, tout prêt",
-"inside.b1d": "25 arnaques, avec les phrases exactes pour répondre",
-"inside.b2d": "Où mangent les locaux, le meilleur repas à 20 dirhams",
-"inside.b3d": "CTM vs Supratours, vrais prix de taxi",
-"inside.b4d": "Budget quotidien complet, sans surprise",
-"inside.b5d": "Des lieux que les touristes ne trouvent jamais",
-"inside.b6d": "Ce qu'il ne faut pas faire dans un riad, comment respecter les locaux",
-"inside.cta1": "Obtenir le guide — 12,99 $ →",
-"inside.cta2": "Voir une page d'exemple gratuite",
-"inside.trust": "PDF instantané • Fonctionne hors ligne • Garantie de remboursement de 15 jours",
-    "bonus.badge": "Inclus",
-"bonus.1.desc": "Comment saluer, quoi dire et comment se comporter - pour que les locaux vous accueillent comme un invité, pas comme un touriste.",
-"bonus.2.desc": "Riads, restaurants et hammams déjà épinglés. Naviguez comme un local.",
-"bonus.3.desc": "Planifiez chaque dirham. Prix réels, budget/jour + convertisseur de devises.",
-"bonus.4.desc": "Un souci au Maroc ? Écrivez-moi directement. Je vous réponds.",
-  },
+    "nav.inside": "Contenu",
+    "nav.destinations": "Destinations",
+    "nav.pricing": "Tarifs",
+    "nav.author": "Auteur",
+    "nav.cta": "Obtenir le guide →",
 
+    "hero.badge": "205 pages · Mis à jour 2026",
+    "hero.title1a": "Ne vous faites pas",
+    "hero.title1b": "arnaquer",
+    "hero.title2": "au Maroc.",
+    "hero.sub": "Le guide de 205 pages écrit par un Marocain qui vous révèle toutes les arnaques, les vrais prix et exactement quoi dire — avant même votre arrivée.",
+    "hero.cta1b": "Obtenir mon guide anti-arnaques — 12,99 $ →",
+    "hero.cta2b": "↓ Découvrez le contenu",
+    "hero.trust": "PDF instantané · Garantie de 7 jours · 70+ voyageurs",
+    "hero.stat.pages": "Pages",
+    "hero.stat.chapters": "Chapitres",
+    "hero.stat.from": "À partir de",
+    "hero.stat.tiers": "Offres",
+
+    "chip.pages": "205 pages de conseils d'initié",
+    "chip.rating": "Plus de 70 voyageurs aidés",
+    "chip.local": "Écrit par un Marocain",
+    "chip.scroll": "Défiler",
+
+    "testi.label": "Ce Que Disent les Lecteurs",
+    "testi.title": "De vrais voyages. De vraies histoires.",
+    "testi.sub": "Les avis de voyageurs qui ont utilisé le guide.",
+    "testi.1": "« J'aime votre guide. Il montre le Maroc tel qu'il est, avec honnêteté. Je me porte personnellement garant de votre guide : j'ai vécu les choses comme il les décrit. Il est utile à tous les visiteurs. »",
+    "testi.note": "Traduit de l'anglais",
+    "testi.c1": "Royaume-Uni 🇬🇧",
+    "testi.2": "« Un travail formidable ! Je pense que c'est un indispensable pour toute personne qui prévoit de visiter le Maroc. En Europe, beaucoup de gens ont peur d'y aller. Ce guide les aidera. »",
+    "testi.c2": "Slovénie 🇸🇮",
+    "testi.tiktok": "Partagé sur TikTok",
+    "testi.3": "« Super complet et vraiment précieux. Je vais sans aucun doute l'utiliser pendant mon voyage au Maroc, surtout la partie sur la langue avec les mots arabes ! »",
+    "testi.c3": "Italie 🇮🇹",
+
+    "problem.label": "Le Problème",
+    "problem.title": "De petites erreurs qui vous coûtent des centaines d'euros.",
+    "problem.sub": "TripAdvisor vous montre la belle version. Voici ce qui arrive vraiment quand vous atterrissez sans plan.",
+    "problem.1.loss": "-170 €",
+    "problem.1.title": "Restaurants Pièges à Touristes",
+    "problem.1.desc": "Vous payez 180 MAD un tajine. Les locaux paient 45 MAD à côté. Vous le faites 2 fois par jour pendant 7 jours = 1 890 MAD (environ 170 €) perdus pour rien.",
+    "problem.2.loss": "-80 €",
+    "problem.2.title": "Arnaques Courantes",
+    "problem.2.desc": "Faux guide à Fès : 400 MAD. Taxi depuis l'aéroport : 500 MAD au lieu de 150 MAD. Henné « gratuit » : 200 MAD. En 1 jour, vous perdez 80 €.",
+    "problem.3.loss": "-50 €",
+    "problem.3.title": "Erreurs Culturelles",
+    "problem.3.desc": "Vous n'avez pas juste honte. On vous traite en touriste partout et vous payez des prix touristes pour tout. Une seule erreur vous suit pendant tout le voyage.",
+    "problem.4.loss": "-100 € + 7 jours gâchés",
+    "problem.4.title": "Itinéraires Clichés",
+    "problem.4.desc": "Vous suivez TripAdvisor, vous allez aux mêmes 5 endroits que 2 millions de touristes. Vous ratez le vrai Maroc et vous payez des prix touristes partout.",
+
+    "solution.strong": "Vous méritez mieux que de deviner.",
+    "solution.text": "Les 4 erreurs = plus de 200 € perdus. Le guide coûte 12,99 $. Faites le calcul.",
+
+    "problem.cta": "Éviter les 4 erreurs — 12,99 $ →",
+    "problem.trust": "PDF instantané • Fonctionne hors ligne • Garantie de remboursement de 7 jours",
+
+    "inside.label": "Ce Qu'il Contient",
+    "inside.title": "Tout ce qu'ils ont oublié<br/>de mettre sur TripAdvisor.",
+    "inside.sub": "Ce n'est pas une brochure touristique. Ce sont les vrais prix, les vraies arnaques et les vrais lieux que fréquentent les locaux.",
+    "inside.s1h": "Les 12 pièges : ce qu'ils disent, et quoi répondre",
+    "inside.s2h": "Vrais prix : taxi 150 MAD, pas 500",
+    "inside.s3h": "Plan de 7 jours, tout prêt",
+
+    "ch.4t": "Arnaques",
+
+    "inside.b1d": "12 arnaques, avec les phrases exactes pour répondre",
+
+    "ch.2t": "Cuisine",
+
+    "inside.b2d": "Où mangent les locaux, le meilleur repas à 20 dirhams",
+
+    "ch.3t": "Transport",
+
+    "inside.b3d": "CTM vs Supratours, vrais prix de taxi",
+
+    "ch.5t": "Budget",
+
+    "inside.b4d": "Budget quotidien complet, sans surprise",
+
+    "ch.6t": "Trésors cachés",
+
+    "inside.b5d": "Des lieux que les touristes ne trouvent jamais",
+
+    "ch.1t": "Culture et coutumes",
+
+    "inside.b6d": "Ce qu'il ne faut pas faire dans un riad, comment respecter les locaux",
+    "inside.cta1": "Obtenir le guide — 12,99 $ →",
+    "inside.cta2": "Voir une page d'exemple gratuite",
+    "inside.trust": "PDF instantané • Fonctionne hors ligne • Garantie de remboursement de 7 jours",
+
+    "dest.label2": "Villes principales couvertes",
+    "dest.title": "Chaque coin du Maroc.",
+    "dest.sub2": "Des rues bleues de Chefchaouen aux dunes dorées de Merzouga.",
+    "dest.c1.line": "Comment survivre à Jemaa El-Fnaa",
+    "dest.c2.line": "Les rues bleues sans la foule",
+    "dest.c3.line": "Ne vous perdez pas dans la médina",
+    "dest.c4.line": "Ce que coûte VRAIMENT une excursion dans le désert",
+    "dest.c5.line": "Les meilleurs fruits de mer pour 40 MAD",
+    "dest.c6.line": "La meilleure plage, sans piège à touristes",
+    "dest.prev": "Ville précédente",
+    "dest.next": "Ville suivante",
+
+    "preview.label": "Aperçu",
+    "preview.title": "Un coup d'œil à l'intérieur du guide.",
+    "preview.sub": "205 pages de contenu réel et actionnable. Sans remplissage.",
+
+    "feat.label": "Pourquoi Ce Guide ?",
+    "feat.title": "Écrit de l'intérieur.",
+    "feat.sub": "Pas de faits copiés-collés de Lonely Planet. Juste de vraies connaissances de quelqu'un qui a grandi ici.",
+    "feat.1.title": "Connaissances Exclusives",
+    "feat.1.desc": "Des faits introuvables sur Google : quels hammams sont des pièges à touristes, lesquels sont authentiques. Où les locaux mangent des tajines pour 25 dirhams.",
+    "feat.2.title": "Protégez Votre Voyage des Arnaques",
+    "feat.2.desc": "Les 12 arnaques classiques expliquées en détail avec des phrases exactes pour les reconnaître dès qu'elles commencent.",
+    "feat.3.title": "Budgets Réels",
+    "feat.3.desc": "Vrais chiffres. Ce que coûte une nuit dans un riad milieu de gamme dans chaque ville. Comment obtenir un grand taxi au prix local.",
+    "feat.4.title": "PDF Hors Ligne",
+    "feat.4.desc": "Téléchargez une fois, utilisez partout. Fonctionne sans internet — parce que les cols de montagne du Maroc n'ont pas toujours du signal.",
+    "feat.5.title": "Couverture du Ramadan",
+    "feat.5.desc": "Un chapitre complet sur le voyage pendant le Ramadan — ce qui est ouvert, ce qui ne l'est pas, comment être respectueux.",
+    "feat.6.title": "50 Phrases en Darija",
+    "feat.6.desc": "Phrases essentielles en arabe marocain qui ouvriront des portes que les locaux gardent fermées pour les touristes ordinaires.",
+
+    "author.badge": "À PROPOS<br>DE L'AUTEUR",
+    "author.bio": "Soufiane est un Marocain né et élevé à Agadir. Il a grandi en voyant des touristes se faire arnaquer, payer trop cher et repartir sans avoir vu que la version touristique du Maroc.",
+    "author.bio2": "Il aide depuis des années amis et voyageurs à parcourir les villes, médinas, montagnes et côtes du pays. Aucun sponsor, aucun remplissage, aucun regard d'étranger.",
+    "author.bio3": "C'est ce que je dirais à un ami proche la veille de son vol.",
+    "author.cta": "LIRE LE GUIDE →",
+    "author.name": "Soufiane - Agadir, Maroc",
+
+    "bonus.label": "Valeur Ajoutée",
+    "bonus.title": "Tout ce dont vous avez besoin. Au même endroit.",
+    "bonus.sub": "Les niveaux supérieurs sont chargés d'outils qui vous font gagner du temps et de l'argent avant et pendant votre voyage.",
+    "bonus.1.title": "Mini Guide d'Étiquette Culturelle",
+    "bonus.1.desc": "Comment saluer, quoi dire et comment se comporter - pour que les locaux vous accueillent comme un invité, pas comme un touriste.",
+    "bonus.badge": "Complet + VIP",
+    "bonus.2.title": "Google Maps Personnalisé",
+    "bonus.2.desc": "Riads, restaurants et hammams déjà épinglés. Naviguez comme un local.",
+    "bonus.3.title": "Calculateur de Budget Interactif",
+    "bonus.3.desc": "Planifiez chaque dirham. Prix réels, budget/jour + convertisseur de devises.",
+    "bonus.4.title": "Assistance WhatsApp Privée",
+    "bonus.4.desc": "Un souci au Maroc ? Écrivez-moi directement. Je vous réponds.",
+    "bonus.badge.vip": "VIP",
+
+    "price.label": "Tarifs Simples",
+    "price.title": "Choisissez votre édition.",
+    "price.sub": "Toutes les éditions incluent le guide complet de 205 pages. Chaque niveau comprend le téléchargement PDF instantané et l'accès à vie.",
+
+    "tier.1.label": "Basique",
+    "tier.1.desc": "Le guide complet. Tout ce dont vous avez besoin pour un incroyable voyage au Maroc.",
+
+    "f.guide": "Guide initié complet de 205 pages (PDF)",
+    "f.chapters": "20 chapitres",
+    "f.local": "Écrit par un local marocain",
+    "f.scams": "Prix locaux réels & scripts d'arnaques",
+    "f.darija": "Guide de 50 phrases en Darija",
+    "f.lifetime": "Accès à vie & mises à jour",
+    "f.maps": "Google Maps Personnalisé",
+    "f.calc": "Calculateur de Budget",
+    "f.etiquette": "Mini Ebook d'Étiquette Culturelle",
+    "f.whatsapp.short": "Assistance WhatsApp",
+
+    "tier.1.btn": "Obtenir Basique →",
+    "tier.2.popular": "Le Plus Populaire",
+    "tier.2.label": "Complet",
+    "tier.2.desc": "Le guide complet plus outils et cartes. Le meilleur rapport qualité-prix pour les premiers visiteurs.",
+    "tier.2.btn": "Obtenir Complet →",
+    "tier.3.label": "VIP",
+    "tier.3.desc": "Tout ce que contient l'édition Complet, plus un accès WhatsApp direct avec moi pendant votre voyage.",
+
+    "f.whatsapp": "Accès WhatsApp Direct Pendant le Voyage",
+
+    "tier.3.note": "⚡ L'assistance WhatsApp est limitée — je ne peux accompagner activement qu'un petit nombre de voyageurs à la fois.",
+    "tier.3.btn": "Obtenir VIP →",
+
+    "trust.1": "✓ Téléchargement Instantané",
+    "trust.2": "✓ Paiement Sécurisé via Gumroad",
+    "trust.3": "✓ Accès à Vie",
+    "trust.4": "✓ Mises à jour gratuites",
+
+    "faq.label": "FAQ",
+    "faq.title": "Vous avez encore des questions ?",
+    "faq.sub": "Voici celles que nous entendons le plus souvent.",
+    "faq.1.q": "Est-ce vraiment écrit par un local ?",
+    "faq.1.a": "Oui — je suis Soufiane, né et élevé à Agadir. Ce n'est pas basé sur des vacances. C'est une vie entière à parcourir les villes, les médinas et les montagnes du Maroc.",
+    "faq.2.q": "Est-ce que ça vaut le coup pour une seule semaine ?",
+    "faq.2.a": "Oui, car éviter une seule arnaque, un restaurant hors de prix ou une excursion inutile peut facilement vous faire économiser plus que le prix de l'ebook.",
+    "faq.3.q": "Est-ce que j'obtiens des mises à jour ?",
+    "faq.3.a": "Oui — mises à jour gratuites à vie chaque fois que du nouveau contenu est ajouté. Vous achetez une fois et obtenez chaque version future.",
+    "faq.4.q": "Comment fonctionne le support WhatsApp ?",
+    "faq.4.a": "Les acheteurs VIP trouvent mon numéro WhatsApp personnel dans le guide. Écrivez-moi avant ou pendant votre voyage — pour une vraie recommandation, pour savoir si un prix est correct, ou face à une situation que vous ne savez pas gérer. Je réponds personnellement en quelques heures, en journée au Maroc. Ce n'est pas un ticket de support. C'est un contact local qui vit vraiment ici.",
+
+    "tp.eyebrow": "Gratuit · Personnalisé · Sous 48 heures",
+    "tp.title": "Recevez votre plan de voyage gratuit pour le Maroc",
+    "tp.sub": "Répondez à 4 questions rapides. Je suis Soufiane, un Marocain du cru. Je prépare votre plan à la main et je vous l'envoie par e-mail.",
+    "tp.q1": "Quelle est la durée de votre voyage ?",
+    "tp.len1": "3–4 jours",
+    "tp.len2": "5–7 jours",
+    "tp.len3": "8–10 jours",
+    "tp.len4": "11+ jours",
+    "tp.custom": "Autre durée ? Indiquez le nombre de jours",
+    "tp.custom_ph": "ex. 14",
+    "tp.q2": "Quel mois voyagez-vous ?",
+    "tp.q3": "Quel est votre style de voyage ?",
+    "tp.style1": "Petit budget",
+    "tp.style1d": "Auberges et riads simples, cuisine locale",
+    "tp.style2": "Milieu de gamme",
+    "tp.style2d": "Beaux riads, un mélange de local et de confort",
+    "tp.style3": "Confort",
+    "tp.style3d": "Hébergements de charme, transferts privés",
+    "tp.q4": "Qu'aimeriez-vous découvrir ?",
+    "tp.pickany": "(plusieurs choix possibles)",
+    "tp.int1": "Villes et médinas",
+    "tp.int2": "Désert du Sahara",
+    "tp.int3": "Montagnes de l'Atlas",
+    "tp.int4": "Plages et côte",
+    "tp.int5": "Cuisine locale",
+    "tp.int6": "Trésors cachés",
+    "tp.q5": "Où dois-je envoyer votre plan ?",
+    "tp.fname": "Prénom",
+    "tp.optional": "(facultatif)",
+    "tp.email": "E-mail",
+    "tp.notes": "Une demande particulière ?",
+    "tp.notes_ph": "Voyage avec des enfants, une ville incontournable, budget par jour...",
+    "tp.consent": "J'accepte de recevoir mon plan de voyage et quelques e-mails occasionnels sur les voyages au Maroc de la part de Travel Readz. Je peux me désinscrire à tout moment. Consultez la <a href=\"/privacy\" target=\"_blank\" rel=\"noopener\">Politique de confidentialité</a>.",
+    "tp.back": "Retour",
+    "tp.next": "Suivant",
+    "tp.submit": "Envoyez-moi mon plan",
+    "tp.success_title": "Tout est prêt ! 🇲🇦",
+    "tp.success_text": "Merci ! Je prépare votre plan personnellement et vous l'envoie par e-mail sous 48 heures. Pensez à vérifier vos spams si vous ne le voyez pas.",
+
+    "cta.label": "Prêt ?",
+    "cta.title": "Votre voyage au Maroc commence ici.",
+    "cta.sub": "Téléchargez instantanément. Lisez sur n'importe quel appareil. Arrivez en sachant ce que la plupart des touristes mettent tout un voyage à comprendre.",
+    "cta.btn1": "Obtenir Unlocking Morocco — à partir de $12.99 →",
+    "cta.btn2": "Comparer les éditions",
+    "cta.guarantee": "📥 Téléchargement PDF instantané · Fonctionne hors ligne · Accès à vie et mises à jour gratuites",
+
+    "footer.about": "À Propos",
+    "footer.pricing": "Tarifs",
+    "footer.contact": "Contact",
+    "footer.privacy": "Politique de confidentialité",
+    "footer.cookies": "Paramètres des cookies",
+    "footer.buy": "Obtenir le Guide",
+    "footer.copy": "© 2026 Travel Readz. Tous droits réservés.",
+
+    "cookie.text": "Nous utilisons des cookies pour mesurer les visites et les publicités. Rien n'est suivi sans votre accord.",
+    "cookie.no": "Refuser",
+    "cookie.yes": "Accepter",
+
+    "tp.notsure": "Pas encore décidé",
+    "tp.step_label": "Question {n} sur {total}",
+    "tp.last": "Dernière étape",
+    "tp.sending": "Envoi...",
+    "tp.err_days": "Entrez un nombre de jours entre 1 et 60.",
+    "tp.err_length": "Choisissez la durée de votre voyage ou indiquez un nombre de jours.",
+    "tp.err_month": "Choisissez le mois de votre voyage.",
+    "tp.err_style": "Choisissez votre style de voyage.",
+    "tp.err_interest": "Choisissez au moins une expérience.",
+    "tp.err_email": "Entrez une adresse e-mail valide.",
+    "tp.err_consent": "Cochez la case pour que je puisse vous envoyer votre plan.",
+    "tp.err_send": "Une erreur s'est produite. Réessayez ou écrivez-moi à hello@travelreadz.com.",
+  },
   es: {
-    "nav.inside": "Contenido", "nav.destinations": "Destinos", "nav.pricing": "Precios", "nav.author": "Autor", "nav.cta": "Obtener el Ebook →",
-    "hero.badge": "205 páginas · Actualizado 2026", "hero.title1a": "No te dejes", "hero.title1b": "estafar", "hero.title2": "en Marruecos.",
+    "nav.inside": "Contenido",
+    "nav.destinations": "Destinos",
+    "nav.pricing": "Precios",
+    "nav.author": "Autor",
+    "nav.cta": "Obtener la guía →",
+
+    "hero.badge": "205 páginas · Actualizado 2026",
+    "hero.title1a": "No te dejes",
+    "hero.title1b": "estafar",
+    "hero.title2": "en Marruecos.",
     "hero.sub": "La guía de 205 páginas escrita por un marroquí que te revela todas las estafas, los precios reales y exactamente qué decir, antes de llegar a Marruecos.",
-    "hero.cta1b": "Quiero mi guía antiestafas — $12.99 →", "hero.cta2b": "↓ Mira qué incluye", "hero.trust": "PDF instantáneo · Garantía de 7 días · +70 viajeros",
-    "hero.stat.pages": "Páginas", "hero.stat.chapters": "Capítulos", "hero.stat.from": "Desde", "hero.stat.tiers": "Niveles",
-    "problem.label": "El Problema", "problem.title": "¿Cansado de guías de viaje genéricas?",
-    "problem.sub": "La mayoría de guías sobre Marruecos están escritas por forasteros. Esto es lo que te cuesta.",
-    "problem.1.title": "Restaurantes Trampa para Turistas", "problem.1.desc": "Tajines caros con sabor mediocre mientras los locales comen auténtico a la vuelta de la esquina por una fracción del precio.",
-    "problem.2.title": "Estafas Comunes", "problem.2.desc": "Guías falsos, precios inflados y 'tours' innecesarios dirigidos a viajeros desinformados todos los días.",
-    "problem.3.title": "Errores Culturales", "problem.3.desc": "Ofender accidentalmente a los locales o destacar como turista debido a lagunas en el conocimiento cultural que ninguna guía cubre.",
-    "problem.4.title": "Itinerarios de Molde", "problem.4.desc": "Seguir la misma ruta abarrotada que todos los demás turistas, perdiendo el Marruecos real que está a simple vista.",
-    "solution.strong": "Te mereces algo mejor.", "solution.text": "Esta guía resuelve todo esto con conocimiento de iniciado de alguien que realmente vive aquí, no de unas vacaciones de dos semanas.",
-    "inside.label": "Qué Hay Dentro", "inside.title": "Todo lo que olvidaron poner en TripAdvisor.",
-    "inside.desc": "Esto no es un folleto turístico esterilizado. Es la guía escrita por alguien que ha pasado toda su vida navegando por las ciudades, montañas, desiertos y costas de Marruecos.",
-    "inside.cta": "Obtén tu copia — desde $12.99 →",
-    "ch.1": "Cultura y Costumbres — qué no hacer en un riad", "ch.2": "Comida — la mejor comida de 20 dírhams en cada ciudad",
-    "ch.3": "Transporte — CTM vs Supratours vs grand taxis", "ch.4": "Estafas — las 7 trampas exactas en las que caen los turistas",
-    "ch.5": "Presupuesto — viajar por Marruecos por 30€/día", "ch.6": "Joyas Ocultas — los lugares a los que van los locales",
-    "ch.7": "Viaje durante el Ramadán — cómo navegarlo con respeto", "ch.8": "Práctico — tarjetas SIM, dinero, seguridad, mapas sin conexión",
-    "dest.label": "18+ Ciudades Cubiertas", "dest.title": "Cada rincón de Marruecos.", "dest.sub": "Desde las calles azules de Chefchaouen hasta las dunas doradas de Merzouga. Arrastra para explorar.",
-    "preview.label": "Vista Previa", "preview.title": "Un vistazo dentro de la guía.", "preview.sub": "205 páginas de contenido real y práctico. Sin relleno.",
-    "feat.label": "¿Por Qué Esta Guía?", "feat.title": "Escrita desde adentro.", "feat.sub": "Sin datos copiados de Lonely Planet. Solo conocimiento real de alguien que creció aquí.",
-    "feat.1.title": "Conocimiento Exclusivo", "feat.1.desc": "Datos que no encontrarás en Google: qué hammams son trampas para turistas, cuáles son auténticos. Dónde los locales comen tajine por 25 dírhams.",
-    "feat.2.title": "Protege Tu Viaje de Estafas", "feat.2.desc": "Las 7 estafas turísticas clásicas explicadas en detalle con guiones exactos para reconocerlas en el momento en que empiezan.",
-    "feat.3.title": "Presupuestos Reales", "feat.3.desc": "Cifras reales. Lo que cuesta una noche en un riad de gama media en cada ciudad. Cómo conseguir un gran taxi al precio local.",
-    "feat.4.title": "PDF Sin Conexión", "feat.4.desc": "Descarga una vez, úsalo en todas partes. Funciona sin internet — porque los pasos de montaña de Marruecos no siempre tienen señal.",
-    "feat.5.title": "Cobertura del Ramadán", "feat.5.desc": "Un capítulo completo sobre viajar durante el Ramadán — qué está abierto, qué no, cómo ser respetuoso.",
-    "feat.6.title": "50 Frases en Darija", "feat.6.desc": "Frases esenciales en árabe marroquí que abrirán puertas que los locales mantienen cerradas para los turistas ordinarios.",
-    "author.badge": "✍️ Sobre el Autor", "author.name": "Soufiane — Agadir, Marruecos.",
-    "author.bio": "Soy Soufiane, nacido y criado en Marruecos. He pasado toda mi vida recorriendo este país — sus ciudades, sus medinas, sus montañas y sus costas. Escribí esta guía porque estaba harto de ver a turistas pagar de más, ser estafados, y marcharse creyendo que habían visto Marruecos cuando solo habían visto la versión turística. Esto es lo que le diría a un amigo cercano la noche antes de su vuelo. Sin patrocinios, sin relleno — solo la realidad de alguien que vive aquí.",
-    "testi.label": "Lo Que Dicen los Lectores", "testi.title": "Viajes reales. Historias reales.", "testi.sub": "Opiniones de viajeros que usaron la guía.", "testi.note": "Traducido del inglés", "testi.tiktok": "Compartido en TikTok", "testi.c1": "Reino Unido 🇬🇧", "testi.c2": "Eslovenia 🇸🇮", "testi.c3": "Italia 🇮🇹", "testi.1": "«Me gusta tu guía. Muestra un Marruecos real y con honestidad. Respondo personalmente por tu guía: viví las cosas tal como ella las describe. Es útil para todos los visitantes».", "testi.2": "«¡Un trabajo increíble! Creo que es imprescindible para cualquier persona que haya planeado visitar Marruecos. En Europa, mucha gente tiene miedo de ir. Esta guía les ayudará».", "testi.3": "«Súper completa y realmente valiosa. Sin duda la usaré en mi viaje a Marruecos, ¡sobre todo la sección de idioma con las palabras en árabe!».", 
-    "bonus.label": "Máximo Valor", "bonus.title": "Todo lo que necesitas. En un solo lugar.", "bonus.sub": "Los niveles superiores incluyen herramientas que te ahorran tiempo y dinero real antes y durante tu viaje.",
-    "bonus.1.val": "Valor: $4.99", "bonus.1.title": "Mini Guía de Etiqueta Cultural", "bonus.1.desc": "Guía de referencia rápida sobre costumbres y normas sociales marroquíes. Sabe exactamente qué hacer antes de aterrizar.",
-    "bonus.2.val": "Valor: $5", "bonus.2.title": "Google Maps Personalizado", "bonus.2.desc": "Un Google Maps personalizado de Marrakech con todos los lugares recomendados ya marcados — riads ocultos, restaurantes locales, hammams, zocos y joyas escondidas que la mayoría de turistas nunca encuentran. Ábrelo en tu teléfono y navega como un local desde el primer día.",
-    "bonus.3.val": "Valor: $5", "bonus.3.title": "Calculadora de Presupuesto Interactiva", "bonus.3.desc": "Planifica tus gastos diarios con precisión con una calculadora interactiva real basada en costos reales marroquíes.",
-    "bonus.4.val": "Valor: $15", "bonus.4.title": "Asistencia Privada por WhatsApp", "bonus.4.desc": "¿Perdido en una medina? ¿A punto de pagar precios turísticos? Escríbeme directamente durante tu viaje y obtén una respuesta real en minutos. He navegado cada rincón de Marruecos y estoy disponible cuando importa. Esto no es un chatbot — es acceso directo a alguien que vive aquí y sabe exactamente lo que enfrentas.",
-    "price.label": "Precios Simples", "price.title": "Elige tu edición.", "price.sub": "Todas las ediciones incluyen la guía completa de 205 páginas. Cada nivel incluye descarga instantánea en PDF y acceso de por vida.",
-    "tier.1.label": "Básico", "tier.1.desc": "La guía completa. Todo lo que necesitas para un increíble viaje a Marruecos.", "tier.1.btn": "Obtener Básico →",
-    "tier.2.label": "Completo", "tier.2.popular": "Más Popular", "tier.2.desc": "La guía completa más herramientas y mapas. El mejor valor para primeros visitantes.", "tier.2.btn": "Obtener Completo →",
-    "tier.3.label": "VIP", "tier.3.desc": "Todo, más acceso directo a WhatsApp durante tu viaje. Cero incertidumbre.", "tier.3.btn": "Obtener VIP →",
-    "f.guide": "Guía completa de 205 páginas (PDF)", "f.chapters": "20 capítulos", "f.local": "Escrita por un local marroquí",
-    "f.scams": "Precios locales reales y guiones de estafas", "f.darija": "Guía de 50 frases en Darija", "f.lifetime": "Acceso de por vida y actualizaciones",
-    "f.maps": "Google Maps Personalizado", "f.calc": "Calculadora de Presupuesto", "f.etiquette": "Mini Ebook de Etiqueta Cultural", "f.whatsapp": "Acceso Directo a WhatsApp Durante el Viaje",
-    "trust.1": "✓ Descarga Instantánea", "trust.2": "✓ Pago Seguro via Gumroad", "trust.3": "✓ Acceso de Por Vida", "trust.4": "✓ Las 3 Versiones de Idioma Incluidas",
-    "faq.label": "FAQ", "faq.title": "¿Todavía tienes preguntas?", "faq.sub": "Aquí están las que escuchamos con más frecuencia.",
-    "faq.1.q": "¿Está realmente escrita por un local?", "faq.1.a": "Sí — soy Soufiane, nacido y criado en Demnate en las montañas del Atlas. Esto no está basado en unas vacaciones. Es toda una vida navegando por las ciudades, medinas y montañas de Marruecos.",
-    "faq.2.q": "¿En qué formato está la guía?", "faq.2.a": "Formato PDF — funciona en tu teléfono, tableta y computadora. Descarga instantánea después de la compra y accede en cualquier lugar, incluso sin conexión.",
-    "faq.3.q": "¿Recibo actualizaciones?", "faq.3.a": "Sí — actualizaciones gratuitas de por vida cuando se agrega nuevo contenido. Compras una vez y obtienes cada versión futura.",
-    "faq.4.q": "¿Cómo funciona el soporte de WhatsApp?", "faq.4.a": "Los compradores VIP obtienen mi número de WhatsApp dentro de la guía. Escríbeme en cualquier momento durante tu viaje — preguntas, recomendaciones o ayuda en tiempo real.",
-    "cta.label": "¿Listo?", "cta.title": "Tu viaje a Marruecos empieza aquí.", "cta.sub": "Descarga al instante. Lee en cualquier dispositivo. Llega sabiendo lo que la mayoría de turistas tardan un viaje entero en descubrir.",
-    "cta.btn1": "Obtener Unlocking Morocco — desde $12.99 →", "cta.btn2": "Comparar ediciones", "cta.guarantee": "📥 Descarga PDF instantánea · Funciona sin conexión · Los 3 idiomas incluidos",
-    "footer.about": "Acerca de", "footer.pricing": "Precios", "footer.buy": "Obtener la Guía",
-    "sticky.from": "Desde", "sticky.cta": "Obtener el Ebook →",
+    "hero.cta1b": "Quiero mi guía antiestafas — $12.99 →",
+    "hero.cta2b": "↓ Mira qué incluye",
+    "hero.trust": "PDF instantáneo · Garantía de 7 días · +70 viajeros",
+    "hero.stat.pages": "Páginas",
+    "hero.stat.chapters": "Capítulos",
+    "hero.stat.from": "Desde",
+    "hero.stat.tiers": "Niveles",
+
+    "chip.pages": "205 páginas de consejos locales",
+    "chip.rating": "Más de 70 viajeros ayudados",
+    "chip.local": "Escrita por un marroquí",
+    "chip.scroll": "Desliza",
+
+    "testi.label": "Lo Que Dicen los Lectores",
+    "testi.title": "Viajes reales. Historias reales.",
+    "testi.sub": "Opiniones de viajeros que usaron la guía.",
+    "testi.1": "«Me gusta tu guía. Muestra un Marruecos real y con honestidad. Respondo personalmente por tu guía: viví las cosas tal como ella las describe. Es útil para todos los visitantes».",
+    "testi.note": "Traducido del inglés",
+    "testi.c1": "Reino Unido 🇬🇧",
+    "testi.2": "«¡Un trabajo increíble! Creo que es imprescindible para cualquier persona que haya planeado visitar Marruecos. En Europa, mucha gente tiene miedo de ir. Esta guía les ayudará».",
+    "testi.c2": "Eslovenia 🇸🇮",
+    "testi.tiktok": "Compartido en TikTok",
+    "testi.3": "«Súper completa y realmente valiosa. Sin duda la usaré en mi viaje a Marruecos, ¡sobre todo la sección de idioma con las palabras en árabe!».",
+    "testi.c3": "Italia 🇮🇹",
+
+    "problem.label": "El Problema",
+    "problem.title": "Pequeños errores que te cuestan cientos.",
+    "problem.sub": "TripAdvisor te enseña la versión bonita. Esto es lo que pasa de verdad cuando aterrizas sin un plan.",
+    "problem.1.loss": "-170 €",
+    "problem.1.title": "Restaurantes Trampa para Turistas",
+    "problem.1.desc": "Pagas 180 MAD por un tajine. Los locales pagan 45 MAD en el local de al lado. Lo haces 2 veces al día durante 7 días = pierdes 1.890 MAD (unos 170 €) para nada.",
+    "problem.2.loss": "-80 €",
+    "problem.2.title": "Estafas Comunes",
+    "problem.2.desc": "Guía falso en Fez: 400 MAD. Taxi desde el aeropuerto: 500 MAD en vez de 150 MAD. Henna «gratis»: 200 MAD. En 1 día pierdes 80 €.",
+    "problem.3.loss": "-50 €",
+    "problem.3.title": "Errores Culturales",
+    "problem.3.desc": "No solo te da vergüenza. Te tratan como turista en todas partes y pagas precios de turista por todo. Un error te acompaña todo el viaje.",
+    "problem.4.loss": "-100 € + 7 días perdidos",
+    "problem.4.title": "Itinerarios de Molde",
+    "problem.4.desc": "Sigues TripAdvisor, vas a los mismos 5 sitios que 2 millones de turistas. Te pierdes el Marruecos real y pagas precios de turista en todas partes.",
+
+    "solution.strong": "Mereces algo mejor que adivinar.",
+    "solution.text": "Los 4 errores = más de 200 € perdidos. La guía cuesta 12,99 $. Haz las cuentas.",
+
+    "problem.cta": "Evitar los 4 errores — $12.99 →",
+    "problem.trust": "PDF instantáneo • Funciona sin conexión • Garantía de devolución de 7 días",
+
+    "inside.label": "Qué Hay Dentro",
+    "inside.title": "Todo lo que olvidaron<br/>poner en TripAdvisor.",
+    "inside.sub": "Esto no es un folleto turístico. Son los precios reales, las estafas reales y los lugares reales que frecuentan los locales.",
+    "inside.s1h": "Las 12 trampas: lo que dicen y qué responder",
+    "inside.s2h": "Precios reales: taxi 150 MAD, no 500",
+    "inside.s3h": "Plan de 7 días, listo para usar",
+
+    "ch.4t": "Estafas",
+
+    "inside.b1d": "12 estafas, con frases exactas para responder",
+
+    "ch.2t": "Comida",
+
+    "inside.b2d": "Dónde comen los locales, la mejor comida de 20 dirhams",
+
+    "ch.3t": "Transporte",
+
+    "inside.b3d": "CTM vs Supratours, precios reales de taxi",
+
+    "ch.5t": "Presupuesto",
+
+    "inside.b4d": "Presupuesto diario completo, sin sorpresas",
+
+    "ch.6t": "Joyas ocultas",
+
+    "inside.b5d": "Lugares que los turistas nunca encuentran",
+
+    "ch.1t": "Cultura y costumbres",
+
+    "inside.b6d": "Qué no hacer en un riad, cómo respetar a los locales",
+    "inside.cta1": "Consigue la guía — $12.99 →",
+    "inside.cta2": "Ver una página de muestra gratis",
+    "inside.trust": "PDF instantáneo • Funciona sin conexión • Garantía de devolución de 7 días",
+
+    "dest.label2": "Ciudades principales",
+    "dest.title": "Cada rincón de Marruecos.",
+    "dest.sub2": "Desde las calles azules de Chefchaouen hasta las dunas doradas de Merzouga.",
+    "dest.c1.line": "Cómo sobrevivir a Jemaa El-Fnaa",
+    "dest.c2.line": "Calles azules sin multitudes",
+    "dest.c3.line": "No te pierdas en la medina",
+    "dest.c4.line": "Lo que DEBERÍA costar un tour por el desierto",
+    "dest.c5.line": "El mejor marisco por 40 MAD",
+    "dest.c6.line": "La mejor playa, sin trampas para turistas",
+    "dest.prev": "Ciudad anterior",
+    "dest.next": "Ciudad siguiente",
+
+    "preview.label": "Vista Previa",
+    "preview.title": "Un vistazo dentro de la guía.",
+    "preview.sub": "205 páginas de contenido real y práctico. Sin relleno.",
+
+    "feat.label": "¿Por Qué Esta Guía?",
+    "feat.title": "Escrita desde adentro.",
+    "feat.sub": "Sin datos copiados de Lonely Planet. Solo conocimiento real de alguien que creció aquí.",
+    "feat.1.title": "Conocimiento Exclusivo",
+    "feat.1.desc": "Datos que no encontrarás en Google: qué hammams son trampas para turistas, cuáles son auténticos. Dónde los locales comen tajine por 25 dírhams.",
+    "feat.2.title": "Protege Tu Viaje de Estafas",
+    "feat.2.desc": "Las 12 estafas turísticas clásicas explicadas en detalle con frases exactas para reconocerlas en cuanto empiezan.",
+    "feat.3.title": "Presupuestos Reales",
+    "feat.3.desc": "Cifras reales. Lo que cuesta una noche en un riad de gama media en cada ciudad. Cómo conseguir un gran taxi al precio local.",
+    "feat.4.title": "PDF Sin Conexión",
+    "feat.4.desc": "Descarga una vez, úsalo en todas partes. Funciona sin internet — porque los pasos de montaña de Marruecos no siempre tienen señal.",
+    "feat.5.title": "Cobertura del Ramadán",
+    "feat.5.desc": "Un capítulo completo sobre viajar durante el Ramadán — qué está abierto, qué no, cómo ser respetuoso.",
+    "feat.6.title": "50 Frases en Darija",
+    "feat.6.desc": "Frases esenciales en árabe marroquí que abrirán puertas que los locales mantienen cerradas para los turistas ordinarios.",
+
+    "author.badge": "SOBRE<br>EL AUTOR",
+    "author.bio": "Soufiane es un marroquí nacido y criado en Agadir. Creció viendo cómo estafaban a los turistas, pagaban de más y se iban habiendo visto solo la versión turística de Marruecos.",
+    "author.bio2": "Lleva años ayudando a amigos y viajeros por sus ciudades, medinas, montañas y costas. Sin patrocinios, sin relleno, sin mirada de forastero.",
+    "author.bio3": "Esto es lo que le diría a un amigo cercano la noche antes de su vuelo.",
+    "author.cta": "LEER LA GUÍA →",
+    "author.name": "Soufiane - Agadir, Marruecos",
+
+    "bonus.label": "Máximo Valor",
+    "bonus.title": "Todo lo que necesitas. En un solo lugar.",
+    "bonus.sub": "Los niveles superiores incluyen herramientas que te ahorran tiempo y dinero real antes y durante tu viaje.",
+    "bonus.1.title": "Mini Guía de Etiqueta Cultural",
+    "bonus.1.desc": "Cómo saludar, qué decir y cómo comportarte - para que los locales te reciban como un invitado, no como un turista.",
+    "bonus.badge": "Completo + VIP",
+    "bonus.2.title": "Google Maps Personalizado",
+    "bonus.2.desc": "Riads, restaurantes y hammams ya marcados. Muévete como un local.",
+    "bonus.3.title": "Calculadora de Presupuesto Interactiva",
+    "bonus.3.desc": "Planifica cada dírham. Precios reales, presupuesto diario + conversor de divisas.",
+    "bonus.4.title": "Asistencia Privada por WhatsApp",
+    "bonus.4.desc": "¿Problemas en Marruecos? Escríbeme directo. Yo te respondo.",
+    "bonus.badge.vip": "VIP",
+
+    "price.label": "Precios Simples",
+    "price.title": "Elige tu edición.",
+    "price.sub": "Todas las ediciones incluyen la guía completa de 205 páginas. Cada nivel incluye descarga instantánea en PDF y acceso de por vida.",
+
+    "tier.1.label": "Básico",
+    "tier.1.desc": "La guía completa. Todo lo que necesitas para un increíble viaje a Marruecos.",
+
+    "f.guide": "Guía completa de 205 páginas (PDF)",
+    "f.chapters": "20 capítulos",
+    "f.local": "Escrita por un local marroquí",
+    "f.scams": "Precios locales reales y guiones de estafas",
+    "f.darija": "Guía de 50 frases en Darija",
+    "f.lifetime": "Acceso de por vida y actualizaciones",
+    "f.maps": "Google Maps Personalizado",
+    "f.calc": "Calculadora de Presupuesto",
+    "f.etiquette": "Mini Ebook de Etiqueta Cultural",
+    "f.whatsapp.short": "Soporte por WhatsApp",
+
+    "tier.1.btn": "Obtener Básico →",
+    "tier.2.popular": "Más Popular",
+    "tier.2.label": "Completo",
+    "tier.2.desc": "La guía completa más herramientas y mapas. El mejor valor para primeros visitantes.",
+    "tier.2.btn": "Obtener Completo →",
+    "tier.3.label": "VIP",
+    "tier.3.desc": "Todo lo de la edición Completo, más acceso directo a mí por WhatsApp durante tu viaje.",
+
+    "f.whatsapp": "Acceso Directo a WhatsApp Durante el Viaje",
+
+    "tier.3.note": "⚡ El soporte por WhatsApp es limitado: solo puedo atender activamente a un pequeño número de viajeros a la vez.",
+    "tier.3.btn": "Obtener VIP →",
+
+    "trust.1": "✓ Descarga Instantánea",
+    "trust.2": "✓ Pago Seguro via Gumroad",
+    "trust.3": "✓ Acceso de Por Vida",
+    "trust.4": "✓ Actualizaciones gratis",
+
+    "faq.label": "FAQ",
+    "faq.title": "¿Todavía tienes preguntas?",
+    "faq.sub": "Aquí están las que escuchamos con más frecuencia.",
+    "faq.1.q": "¿Está realmente escrita por un local?",
+    "faq.1.a": "Sí — soy Soufiane, nacido y criado en Agadir. Esto no está basado en unas vacaciones. Es toda una vida recorriendo las ciudades, medinas y montañas de Marruecos.",
+    "faq.2.q": "¿Vale la pena si solo voy una semana?",
+    "faq.2.a": "Sí, porque evitar una sola estafa, un restaurante inflado o un tour innecesario puede ahorrarte más de lo que cuesta el ebook.",
+    "faq.3.q": "¿Recibo actualizaciones?",
+    "faq.3.a": "Sí — actualizaciones gratuitas de por vida cuando se agrega nuevo contenido. Compras una vez y obtienes cada versión futura.",
+    "faq.4.q": "¿Cómo funciona el soporte de WhatsApp?",
+    "faq.4.a": "Los compradores VIP reciben mi número personal de WhatsApp dentro de la guía. Escríbeme antes o durante tu viaje: si necesitas una recomendación real, quieres saber si un precio es justo o te encuentras en una situación que no sabes manejar. Respondo personalmente en pocas horas, durante el día en Marruecos. No es un ticket de soporte. Es un contacto local que vive aquí de verdad.",
+
     "tp.eyebrow": "Gratis · Personal · En 48 horas",
-"tp.title": "Consigue tu plan de viaje gratis por Marruecos",
-"tp.sub": "Responde 4 preguntas rápidas. Soy Soufiane, marroquí de pura cepa. Prepararé tu plan a mano y te lo enviaré por email.",
-"tp.step_label": "Pregunta {n} de {total}",
-"tp.q1": "¿Cuánto dura tu viaje?",
-"tp.len1": "3–4 días",
-"tp.len2": "5–7 días",
-"tp.len3": "8–10 días",
-"tp.len4": "11+ días",
-"tp.custom": "¿Otra duración? Escribe el número de días",
-"tp.custom_ph": "p. ej. 14",
-"tp.q2": "¿En qué mes viajas?",
-"tp.q3": "¿Cuál es tu estilo de viaje?",
-"tp.style1": "Económico",
-"tp.style1d": "Albergues y riads sencillos, comida local",
-"tp.style2": "Gama media",
-"tp.style2d": "Buenos riads, una mezcla de lo local y la comodidad",
-"tp.style3": "Confort",
-"tp.style3d": "Alojamientos con encanto, traslados privados",
-"tp.q4": "¿Qué quieres vivir?",
-"tp.pickany": "(elige las que quieras)",
-"tp.int1": "Ciudades y medinas",
-"tp.int2": "Desierto del Sahara",
-"tp.int3": "Montañas del Atlas",
-"tp.int4": "Playas y costa",
-"tp.int5": "Comida local",
-"tp.int6": "Rincones ocultos",
-"tp.q5": "¿Dónde te envío tu plan?",
-"tp.fname": "Nombre",
-"tp.optional": "(opcional)",
-"tp.email": "Email",
-"tp.notes": "¿Algo en concreto?",
-"tp.notes_ph": "Viajo con niños, una ciudad imprescindible, presupuesto por día...",
-"tp.consent": "Acepto recibir mi plan de viaje y algún email ocasional sobre viajes a Marruecos de Travel Readz. Puedo darme de baja cuando quiera. Consulta la <a href=\"/privacy\" target=\"_blank\" rel=\"noopener\">Política de privacidad</a>.",
-"tp.back": "Atrás",
-"tp.next": "Siguiente",
-"tp.submit": "Enviarme mi plan",
-"tp.success_title": "¡Todo listo! 🇲🇦",
-"tp.success_text": "¡Gracias! Prepararé tu plan personalmente y te lo enviaré por email en un máximo de 48 horas. Revisa tu carpeta de spam si no lo ves.",
-"inside.sub": "Esto no es un folleto turístico. Son los precios reales, las estafas reales y los lugares reales que frecuentan los locales.",
-"inside.s1h": "Las 7 trampas: lo que dicen y qué responder",
-"inside.s2h": "Precios reales: taxi 150 MAD, no 500",
-"inside.s3h": "Plan de 7 días, listo para usar",
-"inside.b1d": "25 estafas, con frases exactas para responder",
-"inside.b2d": "Dónde comen los locales, la mejor comida de 20 dirhams",
-"inside.b3d": "CTM vs Supratours, precios reales de taxi",
-"inside.b4d": "Presupuesto diario completo, sin sorpresas",
-"inside.b5d": "Lugares que los turistas nunca encuentran",
-"inside.b6d": "Qué no hacer en un riad, cómo respetar a los locales",
-"inside.cta1": "Consigue la guía — $12.99 →",
-"inside.cta2": "Ver una página de muestra gratis",
-"inside.trust": "PDF instantáneo • Funciona sin conexión • Garantía de devolución de 15 días",
-"bonus.badge": "Incluido",
-"bonus.1.desc": "Cómo saludar, qué decir y cómo comportarte - para que los locales te reciban como un invitado, no como un turista.",
-"bonus.2.desc": "Riads, restaurantes y hammams ya marcados. Muévete como un local.",
-"bonus.3.desc": "Planifica cada dírham. Precios reales, presupuesto diario + conversor de divisas.",
-"bonus.4.desc": "¿Problemas en Marruecos? Escríbeme directo. Yo te respondo."
-  }
+    "tp.title": "Consigue tu plan de viaje gratis por Marruecos",
+    "tp.sub": "Responde 4 preguntas rápidas. Soy Soufiane, marroquí de pura cepa. Prepararé tu plan a mano y te lo enviaré por email.",
+    "tp.q1": "¿Cuánto dura tu viaje?",
+    "tp.len1": "3–4 días",
+    "tp.len2": "5–7 días",
+    "tp.len3": "8–10 días",
+    "tp.len4": "11+ días",
+    "tp.custom": "¿Otra duración? Escribe el número de días",
+    "tp.custom_ph": "p. ej. 14",
+    "tp.q2": "¿En qué mes viajas?",
+    "tp.q3": "¿Cuál es tu estilo de viaje?",
+    "tp.style1": "Económico",
+    "tp.style1d": "Albergues y riads sencillos, comida local",
+    "tp.style2": "Gama media",
+    "tp.style2d": "Buenos riads, una mezcla de lo local y la comodidad",
+    "tp.style3": "Confort",
+    "tp.style3d": "Alojamientos con encanto, traslados privados",
+    "tp.q4": "¿Qué quieres vivir?",
+    "tp.pickany": "(elige las que quieras)",
+    "tp.int1": "Ciudades y medinas",
+    "tp.int2": "Desierto del Sahara",
+    "tp.int3": "Montañas del Atlas",
+    "tp.int4": "Playas y costa",
+    "tp.int5": "Comida local",
+    "tp.int6": "Rincones ocultos",
+    "tp.q5": "¿Dónde te envío tu plan?",
+    "tp.fname": "Nombre",
+    "tp.optional": "(opcional)",
+    "tp.email": "Email",
+    "tp.notes": "¿Algo en concreto?",
+    "tp.notes_ph": "Viajo con niños, una ciudad imprescindible, presupuesto por día...",
+    "tp.consent": "Acepto recibir mi plan de viaje y algún email ocasional sobre viajes a Marruecos de Travel Readz. Puedo darme de baja cuando quiera. Consulta la <a href=\"/privacy\" target=\"_blank\" rel=\"noopener\">Política de privacidad</a>.",
+    "tp.back": "Atrás",
+    "tp.next": "Siguiente",
+    "tp.submit": "Enviarme mi plan",
+    "tp.success_title": "¡Todo listo! 🇲🇦",
+    "tp.success_text": "¡Gracias! Prepararé tu plan personalmente y te lo enviaré por email en un máximo de 48 horas. Revisa tu carpeta de spam si no lo ves.",
+
+    "cta.label": "¿Listo?",
+    "cta.title": "Tu viaje a Marruecos empieza aquí.",
+    "cta.sub": "Descarga al instante. Lee en cualquier dispositivo. Llega sabiendo lo que la mayoría de turistas tardan un viaje entero en descubrir.",
+    "cta.btn1": "Obtener Unlocking Morocco — desde $12.99 →",
+    "cta.btn2": "Comparar ediciones",
+    "cta.guarantee": "📥 Descarga PDF instantánea · Funciona sin conexión · Acceso de por vida y actualizaciones gratis",
+
+    "footer.about": "Acerca de",
+    "footer.pricing": "Precios",
+    "footer.contact": "Contacto",
+    "footer.privacy": "Política de privacidad",
+    "footer.cookies": "Configurar cookies",
+    "footer.buy": "Obtener la Guía",
+    "footer.copy": "© 2026 Travel Readz. Todos los derechos reservados.",
+
+    "cookie.text": "Usamos cookies para medir las visitas y los anuncios. No se rastrea nada si no aceptas.",
+    "cookie.no": "Rechazar",
+    "cookie.yes": "Aceptar",
+
+    "tp.notsure": "Aún no lo sé",
+    "tp.step_label": "Pregunta {n} de {total}",
+    "tp.last": "Último paso",
+    "tp.sending": "Enviando...",
+    "tp.err_days": "Escribe un número de días entre 1 y 60.",
+    "tp.err_length": "Elige la duración de tu viaje o escribe un número de días.",
+    "tp.err_month": "Elige el mes en que viajas.",
+    "tp.err_style": "Elige tu estilo de viaje.",
+    "tp.err_interest": "Elige al menos una experiencia.",
+    "tp.err_email": "Escribe un email válido.",
+    "tp.err_consent": "Marca la casilla para que pueda enviarte tu plan.",
+    "tp.err_send": "Algo ha fallado. Inténtalo de nuevo o escríbeme a hello@travelreadz.com.",
+  },
 };
-/* ── TRANSLATION FIXES (sync with the HTML text) ── */
-Object.assign(translations.en, {
-  "nav.cta": "Get the guide →",
-  "problem.title": "Little mistakes that cost you hundreds.",
-  "problem.sub": "TripAdvisor shows you the pretty version. This is what actually happens when you land without a plan.",
-  "problem.1.loss": "-€170", "problem.2.loss": "-€80", "problem.3.loss": "-€50", "problem.4.loss": "-€100 + 7 Days Wasted",
-  "problem.1.desc": "You pay 180 MAD for a tagine. Locals pay 45 MAD next door. You do this 2x a day for 7 days = you lose 1,890 MAD (about €170) for nothing.",
-  "problem.2.desc": "Fake guide in Fes: 400 MAD. Taxi from airport: 500 MAD instead of 150 MAD. 'Free' henna: 200 MAD. In 1 day, you lose €80.",
-  "problem.3.desc": "You don't just feel embarrassed. You get treated like a tourist everywhere and you pay tourist prices for everything. One mistake follows you for the whole trip.",
-  "problem.4.desc": "You follow TripAdvisor, you go to the same 5 places as 2 million tourists. You miss the real Morocco, and you pay tourist prices everywhere.",
-  "solution.strong": "You deserve better than guesswork.",
-  "solution.text": "All 4 mistakes = €200+ lost. The guide is $12.99. You do the math.",
-  "problem.cta": "Fix All 4 Mistakes — $12.99 →",
-  "problem.trust": "Instant PDF • Works offline • 7-day money-back guarantee",
-  "inside.trust": "Instant PDF • Works offline • 7-day money-back guarantee",
-  "dest.label2": "Top Cities Covered", "dest.sub2": "From the blue streets of Chefchaouen to the golden dunes of Merzouga.",
-  "dest.c1.line": "How to survive Jemaa El-Fnaa", "dest.c2.line": "Blue streets without the crowd",
-  "dest.c3.line": "Don't get lost in the medina", "dest.c4.line": "What a desert tour should REALLY cost",
-  "dest.c5.line": "Best seafood for 40 MAD", "dest.c6.line": "Best beach, no tourist trap",
-  "dest.prev": "Previous city", "dest.next": "Next city",
-  "faq.2.q": "Is this worth it if I'm only going for 1 week?",
-  "faq.2.a": "Yes, because avoiding just one scam, overpriced restaurant, or unnecessary tour can easily save you more than the cost of the ebook.",
-  "faq.4.a": "VIP buyers get my personal WhatsApp number inside the guide. Message me before or during your trip — whether you need a real recommendation, want to know if a price is fair, or find yourself in a situation you're not sure how to handle. I reply personally within a few hours during Morocco daytime. This isn't a support ticket. It's a local contact who actually lives here.",
-  "tier.3.desc": "Everything in Complete, plus direct WhatsApp access to me during your trip.",
-  "trust.4": "✓ free updates",
-  "author.badge": "ABOUT THE AUTHOR",
-  "author.bio": "Soufiane is a Moroccan born and raised in Agadir. He grew up watching tourists get scammed, overpay, and leave having seen only the tourist version of Morocco.",
-  "author.bio2": "He has spent years helping friends and travelers through its cities, medinas, mountains and coastlines. No sponsorships, no filler, no outsider perspective.",
-  "author.bio3": "This is what I'd tell a close friend the night before their flight.",
-  "author.cta": "READ THE GUIDE →", "author.name": "Soufiane El Ghazzouani - Agadir, Morocco",
-  "tp.last": "Last step"
-});
-Object.assign(translations.fr, {
-  "nav.cta": "Obtenir le guide →",
-  "hero.badge": "205 pages · Mis à jour 2026",
-  "problem.title": "De petites erreurs qui vous coûtent des centaines d'euros.",
-  "problem.sub": "TripAdvisor vous montre la belle version. Voici ce qui arrive vraiment quand vous atterrissez sans plan.",
-  "problem.1.loss": "-170 €", "problem.2.loss": "-80 €", "problem.3.loss": "-50 €", "problem.4.loss": "-100 € + 7 jours gâchés",
-  "problem.1.desc": "Vous payez 180 MAD un tajine. Les locaux paient 45 MAD à côté. Vous le faites 2 fois par jour pendant 7 jours = 1 890 MAD (environ 170 €) perdus pour rien.",
-  "problem.2.desc": "Faux guide à Fès : 400 MAD. Taxi depuis l'aéroport : 500 MAD au lieu de 150 MAD. Henné « gratuit » : 200 MAD. En 1 jour, vous perdez 80 €.",
-  "problem.3.desc": "Vous n'avez pas juste honte. On vous traite en touriste partout et vous payez des prix touristes pour tout. Une seule erreur vous suit pendant tout le voyage.",
-  "problem.4.desc": "Vous suivez TripAdvisor, vous allez aux mêmes 5 endroits que 2 millions de touristes. Vous ratez le vrai Maroc et vous payez des prix touristes partout.",
-  "solution.strong": "Vous méritez mieux que de deviner.",
-  "solution.text": "Les 4 erreurs = plus de 200 € perdus. Le guide coûte 12,99 $. Faites le calcul.",
-  "problem.cta": "Éviter les 4 erreurs — 12,99 $ →",
-  "problem.trust": "PDF instantané • Fonctionne hors ligne • Garantie de remboursement de 7 jours",
-  "inside.trust": "PDF instantané • Fonctionne hors ligne • Garantie de remboursement de 7 jours",
-  "dest.label2": "Villes principales couvertes", "dest.sub2": "Des rues bleues de Chefchaouen aux dunes dorées de Merzouga.",
-  "dest.c1.line": "Comment survivre à Jemaa El-Fnaa", "dest.c2.line": "Les rues bleues sans la foule",
-  "dest.c3.line": "Ne vous perdez pas dans la médina", "dest.c4.line": "Ce que coûte VRAIMENT une excursion dans le désert",
-  "dest.c5.line": "Les meilleurs fruits de mer pour 40 MAD", "dest.c6.line": "La meilleure plage, sans piège à touristes",
-  "dest.prev": "Ville précédente", "dest.next": "Ville suivante",
-  "faq.2.q": "Est-ce que ça vaut le coup pour une seule semaine ?",
-  "faq.2.a": "Oui, car éviter une seule arnaque, un restaurant hors de prix ou une excursion inutile peut facilement vous faire économiser plus que le prix de l'ebook.",
-  "tier.3.desc": "Tout ce que contient l'édition Complete, plus un accès WhatsApp direct avec moi pendant votre voyage.",
-  "trust.4": "✓ Mises à jour gratuites",
-  "author.badge": "À PROPOS DE L'AUTEUR",
-  "author.bio": "Soufiane est un Marocain né et élevé à Agadir. Il a grandi en voyant des touristes se faire arnaquer, payer trop cher et repartir sans avoir vu que la version touristique du Maroc.",
-  "author.bio2": "Il aide depuis des années amis et voyageurs à parcourir les villes, médinas, montagnes et côtes du pays. Aucun sponsor, aucun remplissage, aucun regard d'étranger.",
-  "author.bio3": "C'est ce que je dirais à un ami proche la veille de son vol.",
-  "author.cta": "LIRE LE GUIDE →", "author.name": "Soufiane El Ghazzouani - Agadir, Maroc",
-  "tp.last": "Dernière étape"
-});
-Object.assign(translations.es, {
-  "nav.cta": "Obtener la guía →",
-  "problem.title": "Pequeños errores que te cuestan cientos.",
-  "problem.sub": "TripAdvisor te enseña la versión bonita. Esto es lo que pasa de verdad cuando aterrizas sin un plan.",
-  "problem.1.loss": "-170 €", "problem.2.loss": "-80 €", "problem.3.loss": "-50 €", "problem.4.loss": "-100 € + 7 días perdidos",
-  "problem.1.desc": "Pagas 180 MAD por un tajine. Los locales pagan 45 MAD en el local de al lado. Lo haces 2 veces al día durante 7 días = pierdes 1.890 MAD (unos 170 €) para nada.",
-  "problem.2.desc": "Guía falso en Fez: 400 MAD. Taxi desde el aeropuerto: 500 MAD en vez de 150 MAD. Henna «gratis»: 200 MAD. En 1 día pierdes 80 €.",
-  "problem.3.desc": "No solo te da vergüenza. Te tratan como turista en todas partes y pagas precios de turista por todo. Un error te acompaña todo el viaje.",
-  "problem.4.desc": "Sigues TripAdvisor, vas a los mismos 5 sitios que 2 millones de turistas. Te pierdes el Marruecos real y pagas precios de turista en todas partes.",
-  "solution.strong": "Mereces algo mejor que adivinar.",
-  "solution.text": "Los 4 errores = más de 200 € perdidos. La guía cuesta 12,99 $. Haz las cuentas.",
-  "problem.cta": "Evitar los 4 errores — $12.99 →",
-  "problem.trust": "PDF instantáneo • Funciona sin conexión • Garantía de devolución de 7 días",
-  "inside.trust": "PDF instantáneo • Funciona sin conexión • Garantía de devolución de 7 días",
-  "dest.label2": "Ciudades principales", "dest.sub2": "Desde las calles azules de Chefchaouen hasta las dunas doradas de Merzouga.",
-  "dest.c1.line": "Cómo sobrevivir a Jemaa El-Fnaa", "dest.c2.line": "Calles azules sin multitudes",
-  "dest.c3.line": "No te pierdas en la medina", "dest.c4.line": "Lo que DEBERÍA costar un tour por el desierto",
-  "dest.c5.line": "El mejor marisco por 40 MAD", "dest.c6.line": "La mejor playa, sin trampas para turistas",
-  "dest.prev": "Ciudad anterior", "dest.next": "Ciudad siguiente",
-  "faq.2.q": "¿Vale la pena si solo voy una semana?",
-  "faq.2.a": "Sí, porque evitar una sola estafa, un restaurante inflado o un tour innecesario puede ahorrarte más de lo que cuesta el ebook.",
-  "tier.3.desc": "Todo lo de la edición Complete, más acceso directo a mí por WhatsApp durante tu viaje.",
-  "trust.4": "✓ Actualizaciones gratis",
-  "author.badge": "SOBRE EL AUTOR",
-  "author.bio": "Soufiane es un marroquí nacido y criado en Agadir. Creció viendo cómo estafaban a los turistas, pagaban de más y se iban habiendo visto solo la versión turística de Marruecos.",
-  "author.bio2": "Lleva años ayudando a amigos y viajeros por sus ciudades, medinas, montañas y costas. Sin patrocinios, sin relleno, sin mirada de forastero.",
-  "author.bio3": "Esto es lo que le diría a un amigo cercano la noche antes de su vuelo.",
-  "author.cta": "LEER LA GUÍA →", "author.name": "Soufiane El Ghazzouani - Agadir, Marruecos",
-  "tp.last": "Último paso"
-});
-Object.assign(translations.en, {"footer.privacy": "Privacy Policy", "footer.cookies": "Cookie settings", "cookie.text": "We use cookies to measure visits and ads. Nothing is tracked unless you accept.", "cookie.no": "Decline", "cookie.yes": "Accept"});
-Object.assign(translations.fr, {"footer.privacy": "Politique de confidentialité", "footer.cookies": "Paramètres des cookies", "cookie.text": "Nous utilisons des cookies pour mesurer les visites et les publicités. Rien n'est suivi sans votre accord.", "cookie.no": "Refuser", "cookie.yes": "Accepter"});
-Object.assign(translations.es, {"footer.privacy": "Política de privacidad", "footer.cookies": "Configurar cookies", "cookie.text": "Usamos cookies para medir las visitas y los anuncios. No se rastrea nada si no aceptas.", "cookie.no": "Rechazar", "cookie.yes": "Aceptar"});
-function applyTripLang(t) {
-  var r = document.getElementById('trip-planner');
-  if (!r) return;
-  window.tpT = t;
-  function set(sel, txt) { var e = r.querySelector(sel); if (e && txt !== undefined) e.textContent = txt; }
-  function html(sel, h) { var e = r.querySelector(sel); if (e && h !== undefined) e.innerHTML = h; }
-  set('.tp__eyebrow', t['tp.eyebrow']); set('#tp-title', t['tp.title']); set('.tp__sub', t['tp.sub']);
-  set('[data-step="1"] legend', t['tp.q1']); set('[data-step="2"] legend', t['tp.q2']);
-  set('[data-step="3"] legend', t['tp.q3']); set('[data-step="5"] legend', t['tp.q5']);
-  html('[data-step="4"] legend', t['tp.q4'] + ' <small>' + t['tp.pickany'] + '</small>');
-  r.querySelectorAll('input[name="trip_length"]').forEach(function (inp, i) {
-    var sp = inp.nextElementSibling; if (sp && t['tp.len' + (i + 1)]) sp.textContent = t['tp.len' + (i + 1)];
-  });
-  set('.tp__custom > span', t['tp.custom']);
-  var cd = r.querySelector('input[name="trip_days_custom"]'); if (cd) cd.placeholder = t['tp.custom_ph'];
-  r.querySelectorAll('input[name="travel_style"]').forEach(function (inp, i) {
-    var sp = inp.nextElementSibling;
-    if (sp) sp.innerHTML = t['tp.style' + (i + 1)] + '<small>' + t['tp.style' + (i + 1) + 'd'] + '</small>';
-  });
-  r.querySelectorAll('input[name="interests"]').forEach(function (inp, i) {
-    var sp = inp.nextElementSibling; if (sp && t['tp.int' + (i + 1)]) sp.textContent = t['tp.int' + (i + 1)];
-  });
-  html('input[name="first_name"]', undefined);
-  var fn = r.querySelector('input[name="first_name"]'); if (fn) fn.parentNode.querySelector('span').innerHTML = t['tp.fname'] + ' <small>' + t['tp.optional'] + '</small>';
-  var em = r.querySelector('input[name="email"]'); if (em) em.parentNode.querySelector('span').textContent = t['tp.email'];
-  var nt = r.querySelector('textarea[name="notes"]');
-  if (nt) { nt.parentNode.querySelector('span').innerHTML = t['tp.notes'] + ' <small>' + t['tp.optional'] + '</small>'; nt.placeholder = t['tp.notes_ph']; }
-  html('.tp__consent span', t['tp.consent']);
-  set('#tp-back', t['tp.back']); set('#tp-next', t['tp.next']);
-  var sb = r.querySelector('#tp-submit'); if (sb && !sb.disabled) sb.textContent = t['tp.submit'];
-  set('#tp-success h3', t['tp.success_title']); set('#tp-success p', t['tp.success_text']);
-  if (window.tpRefreshLabel) window.tpRefreshLabel();
-}
+
+/* ── LANGUAGE SWITCHER ── */
 let currentLang = 'en';
+window.tr = function (key) { return translations[currentLang][key]; };
+
 function applyLang(lang) {
+  if (!translations[lang]) return;
   currentLang = lang;
   const t = translations[lang];
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.getAttribute('data-i18n');
-    if (t[key] !== undefined) el.textContent = t[key];
-  });
+  function each(attr, apply) {
+    document.querySelectorAll('[' + attr + ']').forEach(el => {
+      const value = t[el.getAttribute(attr)];
+      if (value !== undefined) apply(el, value);
+    });
+  }
+  each('data-i18n', (el, v) => { el.textContent = v; });
+  each('data-i18n-html', (el, v) => { el.innerHTML = v; });
+  each('data-i18n-placeholder', (el, v) => { el.placeholder = v; });
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === lang);
   });
   document.documentElement.lang = lang;
-  try { applyTripLang(t); } catch (e) {}
+  if (window.tpRefresh) window.tpRefresh(lang);
 }
 document.querySelectorAll('.lang-btn').forEach(btn => {
   btn.addEventListener('click', () => applyLang(btn.dataset.lang));
 });
+</script>
+<script>
 /* ── NAV SCROLL — shrink/expand ── */
 const navbar = document.getElementById('navbar');
 let lastScrollY = window.scrollY;
