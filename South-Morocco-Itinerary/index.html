@@ -440,10 +440,15 @@ footer { background:var(--dark-2); border-top:1px solid rgba(255,255,255,0.06); 
 <!-- FREE MAP -->
 <section class="map-section" id="free-map">
   <div class="container narrow faq-wide">
-    <div class="map-card has-img">
-      <a href="https://travelreadz1.gumroad.com/l/South-Morocco-Itinerary" target="_blank" rel="noopener" class="map-img-link" onclick="window.gtag&&gtag('event','click_maps_list',{button_location:'top_map_image'})">
-        <img src="https://public-files.gumroad.com/7114jydg26jrxfkuudctky8b2k40" alt="South Morocco road trip Google Maps itinerary" onerror="this.closest('.map-card').classList.remove('has-img');this.parentNode.style.display='none'">
-      </a>
+    <div class="map-card">
+    <div style="border-radius:16px;overflow:hidden;">
+  <iframe
+    src="https://www.google.com/maps/d/embed?mid=1ZpjgRjqZ6lDblCK65uVk6mmO47aNKgI&ehbc=2E312F" width="640" height="480""
+    title="South Morocco 7-day itinerary map"
+    style="display:block;width:100%;height:450px;border:0;"
+    loading="lazy"
+    allowfullscreen></iframe>
+</div>
       <div>
         <p class="map-label">Free download</p>
         <h2 class="map-title">Get the South Morocco Google Map</h2>
