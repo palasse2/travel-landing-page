@@ -1207,6 +1207,10 @@
   .hero-stat-num { font-size: 1.3rem; }
   .hero-stat-label { font-size: 9.5px; letter-spacing: 0.06em; }
 }
+    .hero-secondary { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+@media (max-width: 900px) {
+  .hero-secondary { width: 100%; flex-direction: column; align-items: center; }
+}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
@@ -1263,9 +1267,14 @@
   <a href="#pricing" class="btn-pill btn-primary btn-hero"
      data-i18n="hero.cta1b"
      onclick="window.gtag&&gtag('event','click_buy',{button_location:'hero'})">Get My Scam-Proof Guide — $12.99 →</a>
+<div class="hero-secondary">
   <a href="#what-inside" class="btn-pill btn-ghost btn-hero btn-hero-2"
      data-i18n="hero.cta2b"
      onclick="window.gtag&&gtag('event','click_free_plan',{button_location:'hero'})">↓ See What's Inside</a>
+  <a href="/sample.pdf" target="_blank" rel="noopener" class="btn-pill btn-ghost btn-hero btn-hero-2"
+     data-i18n="hero.cta3"
+     onclick="window.gtag&&gtag('event','click_sample',{button_location:'hero'})">📖 Free Sample (40 pages)</a>
+</div>
   <p class="hero-trust" data-i18n="hero.trust">Instant PDF · 7-day guarantee · 70+ travelers</p>
     </div>
 
@@ -2599,6 +2608,7 @@ const translations = {
     "tp.err_email": "Please enter a valid email address.",
     "tp.err_consent": "Please tick the box so I can email you your plan.",
     "tp.err_send": "Something went wrong. Please try again, or email me directly at hello@travelreadz.com.",
+    "hero.cta3": "📖 Free Sample (40 pages)",
   },
   fr: {
     "nav.inside": "Contenu",
@@ -2864,6 +2874,7 @@ const translations = {
     "tp.err_email": "Entrez une adresse e-mail valide.",
     "tp.err_consent": "Cochez la case pour que je puisse vous envoyer votre plan.",
     "tp.err_send": "Une erreur s'est produite. Réessayez ou écrivez-moi à hello@travelreadz.com.",
+    "hero.cta3": "📖 Extrait gratuit (en anglais)",
   },
   es: {
     "nav.inside": "Contenido",
@@ -3129,6 +3140,7 @@ const translations = {
     "tp.err_email": "Escribe un email válido.",
     "tp.err_consent": "Marca la casilla para que pueda enviarte tu plan.",
     "tp.err_send": "Algo ha fallado. Inténtalo de nuevo o escríbeme a hello@travelreadz.com.",
+    "hero.cta3": "📖 Muestra gratis (en inglés)",
   },
 };
 
