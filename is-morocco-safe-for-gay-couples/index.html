@@ -33,7 +33,7 @@
 {"@type":"Article","@id":"https://travelreadz.com/is-morocco-safe-for-gay-couples#article","headline":"Is Morocco Safe for Gay Couples? Honest Local Answer (2026)","description":"Is Morocco safe for gay couples? Same-sex relations are illegal (Article 489), yet discreet couples travel safely. A local explains rooms, apps and PDA.","image":"https://travelreadz.com/images/morocco-solo-female-guide.jpg","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"en","mainEntityOfPage":"https://travelreadz.com/is-morocco-safe-for-gay-couples","author":{"@id":"https://travelreadz.com/about-the-author#soufiane"},"publisher":{"@id":"https://travelreadz.com/#org"},"about":{"@type":"Place","name":"Morocco"},"articleSection":"LGBTQ+ travel"},
 {"@type":"Person","@id":"https://travelreadz.com/about-the-author#soufiane","name":"Soufiane El Ghazzouani","url":"https://travelreadz.com/about-the-author"},
 {"@type":"Organization","@id":"https://travelreadz.com/#org","name":"TravelReadz","url":"https://travelreadz.com/"},
-{"@type":"Product","name":"Morocco Together","description":"A local’s honest guide for same-sex couples travelling in Morocco.","image":"https://travelreadz.com/images/morocco-together-cover.jpg","brand":{"@type":"Brand","name":"TravelReadz"},"offers":{"@type":"Offer","url":"https://travelreadz1.gumroad.com/l/morocco-together?wanted=true","priceCurrency":"USD","price":"19.99","availability":"https://schema.org/InStock"}},
+{"@type":"Product","name":"Morocco Together","description":"A local’s honest guide for same-sex couples travelling in Morocco.","image":"https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg","brand":{"@type":"Brand","name":"TravelReadz"},"offers":{"@type":"Offer","url":"https://travelreadz1.gumroad.com/l/morocco-together?wanted=true","priceCurrency":"USD","price":"19.99","availability":"https://schema.org/InStock"}},
 {"@type":"BreadcrumbList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"Home","item":"https://travelreadz.com/"},
 {"@type":"ListItem","position":2,"name":"Is Morocco Safe for Gay Couples? Honest Local Answer (2026)","item":"https://travelreadz.com/is-morocco-safe-for-gay-couples"}]},
@@ -179,7 +179,8 @@ footer{background:var(--dark-2);border-top:1px solid rgba(255,255,255,.06);paddi
 #cookieBanner #cookieYes{background:#275039;color:#fff}
 .gb{padding:70px 0;background:var(--green-pale)}
 .gb .box{max-width:900px;margin:0 auto;display:grid;gap:28px;align-items:center;background:#fff;border-radius:28px;padding:32px;border:1.5px solid rgba(39,80,57,.14);box-shadow:0 20px 50px rgba(39,80,57,.1)}
-.gb img{display:block;width:100%;max-width:220px;margin:0 auto;border-radius:12px}
+.gb img{display:block;width:100%;max-width:300px;height:auto;margin:0 auto;border-radius:4px 10px 10px 4px;box-shadow:-3px 0 0 rgba(0,0,0,.12) inset,0 24px 50px rgba(39,80,57,.32),0 6px 14px rgba(0,0,0,.14);transform:rotate(-2deg);transition:transform .3s}
+.gb img:hover{transform:rotate(0) scale(1.03)}
 .gb .lab{font-size:12px;font-weight:700;color:var(--green-deep);margin-bottom:8px}
 .gb h2{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:900;letter-spacing:-.03em;line-height:1.1;margin-bottom:12px}
 .gb p{font-size:15px;color:var(--n6);line-height:1.75;margin-bottom:14px}
@@ -187,12 +188,17 @@ footer{background:var(--dark-2);border-top:1px solid rgba(255,255,255,.06);paddi
 .gb li{font-size:14.5px;padding-left:26px;position:relative;line-height:1.5}
 .gb li::before{content:'✓';position:absolute;left:0;color:var(--green-deep);font-weight:900}
 .gb .btn-pill{white-space:normal;text-align:center;justify-content:center;font-size:16px;padding:16px 28px}
-@media(min-width:760px){.gb .box{grid-template-columns:220px 1fr;gap:40px}}
+@media(min-width:760px){.gb .box{grid-template-columns:300px 1fr;gap:48px}}
+.hero-cover{display:block;width:min(240px,62vw);margin:34px auto 0;position:relative}
+.hero-cover::before{content:"";position:absolute;inset:8% -14% -6%;background:radial-gradient(closest-side,rgba(156,245,191,.55),transparent 75%);z-index:0}
+.hero-cover img{position:relative;z-index:1;display:block;width:100%;height:auto;border-radius:4px 10px 10px 4px;box-shadow:-3px 0 0 rgba(0,0,0,.12) inset,0 28px 56px rgba(39,80,57,.38),0 8px 16px rgba(0,0,0,.16);transform:rotate(-3deg);transition:transform .3s}
+.hero-cover:hover img{transform:rotate(0) scale(1.03)}
+@media(min-width:768px){.hero-cover{width:280px}}
 .hero-cta{margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:10px}
 .hero-cta .btn-pill{padding:17px 34px;font-size:16px;white-space:normal;text-align:center;justify-content:center;max-width:100%}
 .hero-cta small{font-size:12.5px;color:var(--n6)}
 .mini{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:36px 0;padding:20px 22px;border-radius:24px;background:var(--green-pale);border:1.5px solid rgba(39,80,57,.16)}
-.mini img{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none}
+.mini img{width:84px;height:auto;border-radius:6px;flex:none;box-shadow:0 8px 20px rgba(39,80,57,.28)}
 .mini div{flex:1 1 220px;min-width:0}
 .mini b{display:block;font-size:15px;line-height:1.4;color:var(--dark)}
 .mini span{display:block;font-size:13px;color:var(--n6);line-height:1.5;margin-top:2px}
@@ -216,6 +222,7 @@ footer{background:var(--dark-2);border-top:1px solid rgba(255,255,255,.06);paddi
     <h1>Is Morocco Safe for <em>Gay Couples?</em></h1>
     <p class="hero-sub">Not in law. In practice, discreet couples travel here every year. An honest answer from a local, with no pinkwashing and no fear.</p>
     <div class="byline"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1795649253/Picsart_26-11-25_23-26-11-578_tm9aia.jpg" alt="Soufiane, Moroccan travel writer from Agadir" width="44" height="44"><span>By <a href="/about-the-author">Soufiane El Ghazzouani</a>, local in Agadir<small>Updated 9 December 2026 · 9 min read</small></span></div>
+    <a class="hero-cover" href="https://travelreadz1.gumroad.com/l/morocco-together?wanted=true" aria-label="Get Morocco Together" onclick="window.gtag&&gtag('event','click_buy',{button_location:'hero_cover'})"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg" alt="Morocco Together book cover: a local’s honest guide for same-sex couples" width="280" fetchpriority="high"></a>
     <div class="hero-cta"><a href="https://travelreadz1.gumroad.com/l/morocco-together?wanted=true" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'hero_gay_guide'})">Get Morocco Together – $19.99 →</a><small>My honest guide for same-sex couples travelling in Morocco</small></div>
   </div>
 </header>
@@ -256,7 +263,7 @@ footer{background:var(--dark-2);border-top:1px solid rgba(255,255,255,.06);paddi
   </ul>
   <p>Avoid these four and your risk drops a lot. For general safety, see <a href="/is-morocco-safe">Is Morocco safe?</a></p>
 
-  <aside class="mini" aria-label="Morocco Together guide"><img src="/https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg" alt="Morocco Together book cover" width="64" height="64" loading="lazy"><div><b>Want the full plan, not just the law?</b><span>Morocco Together is my honest guide for same-sex couples.</span></div><a href="https://travelreadz1.gumroad.com/l/morocco-together?wanted=true" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'mid1_gay_guide'})">Get it – $19.99 →</a></aside>
+  <aside class="mini" aria-label="Morocco Together guide"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg" alt="Morocco Together book cover" width="84" loading="lazy"><div><b>Want the full plan, not just the law?</b><span>Morocco Together is my honest guide for same-sex couples.</span></div><a href="https://travelreadz1.gumroad.com/l/morocco-together?wanted=true" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'mid1_gay_guide'})">Get it – $19.99 →</a></aside>
 
   <h2 id="section-discretion">What discretion really means in Morocco</h2>
   <p>Many foreign blogs make discretion sound like something only gay couples must do. It is not. Moroccan couples, married or not, rarely kiss or cuddle in the street or in a restaurant. Affection stays at home.</p>
@@ -308,7 +315,7 @@ footer{background:var(--dark-2);border-top:1px solid rgba(255,255,255,.06);paddi
   </ul>
   <p>Above all, don’t look for a Moroccan partner on apps. You can fly home. He or she cannot. If you want to meet people, take a cooking class, a surf camp in Taghazout or a group tour.</p>
 
-  <aside class="mini" aria-label="Morocco Together guide"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg" alt="Morocco Together book cover" width="64" height="64" loading="lazy"><div><b>Travelling as a couple? Plan it properly.</b><span>Rooms, cities, apps and what to avoid, in one guide.</span></div><a href="https://travelreadz1.gumroad.com/l/morocco-together?wanted=true" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'mid2_gay_guide'})">Get it – $19.99 →</a></aside>
+  <aside class="mini" aria-label="Morocco Together guide"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg" alt="Morocco Together book cover" width="84" loading="lazy"><div><b>Travelling as a couple? Plan it properly.</b><span>Rooms, cities, apps and what to avoid, in one guide.</span></div><a href="https://travelreadz1.gumroad.com/l/morocco-together?wanted=true" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'mid2_gay_guide'})">Get it – $19.99 →</a></aside>
 
   <h2 id="section-partner">If your partner is Moroccan</h2>
   <p>Your risk and your partner’s risk are not the same. A Moroccan partner usually faces far heavier consequences than a visiting foreigner: prosecution, and the loss of family and work.</p>
@@ -345,7 +352,7 @@ footer{background:var(--dark-2);border-top:1px solid rgba(255,255,255,.06);paddi
   </ul>
   <p>Morocco is not gay-friendly in law. But a discreet couple who plans carefully can have a beautiful trip: the food, the light in Marrakech at 6pm, the wind in Essaouira, tea on a rooftop.</p>
 
-  <aside class="mini" aria-label="Morocco Together guide"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg" alt="Morocco Together book cover" width="64" height="64" loading="lazy"><div><b>Ready to go? Take the guide with you.</b><span>Morocco Together: a local’s honest guide for same-sex couples.</span></div><a href="https://travelreadz1.gumroad.com/l/morocco-together?wanted=true" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'mid3_gay_guide'})">Get it – $19.99 →</a></aside>
+  <aside class="mini" aria-label="Morocco Together guide"><img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg" alt="Morocco Together book cover" width="84" loading="lazy"><div><b>Ready to go? Take the guide with you.</b><span>Morocco Together: a local’s honest guide for same-sex couples.</span></div><a href="https://travelreadz1.gumroad.com/l/morocco-together?wanted=true" class="btn-pill btn-primary" onclick="window.gtag&&gtag('event','click_buy',{button_location:'mid3_gay_guide'})">Get it – $19.99 →</a></aside>
 
   <h2 id="faq">Frequently asked questions</h2>
   <div class="faq">
@@ -375,7 +382,7 @@ footer{background:var(--dark-2);border-top:1px solid rgba(255,255,255,.06);paddi
 <section class="gb" id="gay-guide">
   <div class="container">
     <div class="box">
-      <img src="/images/morocco-together-cover.jpg" alt="Morocco Together book cover: a local’s honest guide for same-sex couples" width="220" height="220" loading="lazy">
+      <img src="https://res.cloudinary.com/dzidoxclo/image/upload/v1796852511/morocco-together-cover_uddxof.jpg" alt="Morocco Together book cover: a local’s honest guide for same-sex couples" width="300" loading="lazy">
       <div>
         <p class="lab">Planning this trip as a same-sex couple?</p>
         <h2>Morocco Together</h2>
