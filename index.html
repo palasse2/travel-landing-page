@@ -77,7 +77,10 @@
         fbq('track', 'PageView');
       }
     }
-    try { if (localStorage.getItem('tr_consent') === 'yes') loadTracking(); } catch (e) {}
+    // COOKIE: consent is OFF, tracking loads for everyone.
+    loadTracking();
+    // COOKIE: TO TURN CONSENT BACK ON, delete the line above and remove the two slashes in front of the next line.
+    // try { if (localStorage.getItem('tr_consent') === 'yes') loadTracking(); } catch (e) {}
   </script>
 
 
@@ -2284,8 +2287,10 @@
     <li><a href="#pricing" data-i18n="footer.pricing">Pricing</a></li>
     <li><a href="mailto:hello@travelreadz.com" data-i18n="footer.contact">Contact</a></li>
     <li><a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a></li>
-    <li><a href="#" id="cookieSettings" data-i18n="footer.cookies">Cookie settings</a></li>
     <li><a href="#pricing" data-i18n="footer.buy">Get the Guide</a></li>
+    <!-- COOKIE: to turn the settings link back on, remove the comment markers around the next line
+    <li><a href="#" id="cookieSettings" data-i18n="footer.cookies">Cookie settings</a></li>
+    -->
   </ul>
   <div class="footer-copy" data-i18n="footer.copy">© 2026 Travel Readz. All rights reserved.</div>
   </div>
@@ -3580,7 +3585,18 @@ makeDraggable('previewScroll');
 </script>
 
 
-<!-- COOKIE CONSENT -->
+<!-- Meta: record clicks on the buy buttons -->
+<script>
+(function () {
+  document.querySelectorAll('a[href*="gumroad.com/l/"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.fbq) fbq('track', 'InitiateCheckout', { content_name: a.href.split('/l/')[1].split('?')[0] });
+    });
+  });
+})();
+</script>
+
+<!-- COOKIE BANNER DISABLED. TO TURN ON: delete the comment start (the 4 characters at the very top of this block) and the comment end (3 characters at the very bottom). Also see the 2 other places marked COOKIE.
 <div id="cookieBanner" role="dialog" aria-label="Cookies" hidden>
   <p data-i18n="cookie.text">We use cookies to measure visits and ads. Nothing is tracked unless you accept.</p>
   <div>
@@ -3612,11 +3628,9 @@ makeDraggable('previewScroll');
   document.getElementById('cookieYes').addEventListener('click', function () { choose('yes'); });
   document.getElementById('cookieNo').addEventListener('click', function () { choose('no'); });
   document.getElementById('cookieSettings').addEventListener('click', function (e) { e.preventDefault(); box.hidden = false; });
-  // Meta: record clicks on the buy buttons
-  document.querySelectorAll('a[href*="gumroad.com/l/"]').forEach(function (a) {
-    a.addEventListener('click', function () { if (window.fbq) fbq('track', 'InitiateCheckout', { content_name: a.href.split('/l/')[1].split('?')[0] }); });
-  });
 })();
 </script>
+-->
+
 </body>
 </html>
