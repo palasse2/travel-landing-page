@@ -87,7 +87,7 @@
       --sand:#FAF9F6; --sand-2:#f0ede6; --dark:#171717; --dark-2:#111111; --white:#fff;
       --neutral-400:#a1a1a1; --neutral-600:#525252;
     }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; overflow-x: hidden; max-width: 100%; }
     section, footer { width: 100%; }
     .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
     .narrow { max-width: 760px; margin: 0 auto; }
@@ -226,6 +226,18 @@
     .footer-links a { font-size: 12px; color: rgba(255,255,255,0.4); text-decoration: none; transition: color .2s; }
     .footer-links a:hover { color: rgba(255,255,255,0.8); }
     .footer-copy { font-size: 12px; color: rgba(255,255,255,0.25); }
+
+
+    /* MOBILE FIX: long buttons wrap instead of overflowing the page */
+    .book-box .btn-pill, .btn-cta-primary { white-space: normal; text-align: center; justify-content: center; max-width: 100%; line-height: 1.35; }
+    .cta-actions { width: 100%; }
+    @media (max-width: 600px) {
+      .book-box { padding: 28px 20px; }
+      .book-box .btn-pill, .btn-cta-primary { display: flex; width: 100%; padding: 14px 18px; font-size: 14px; }
+      nav { width: calc(100% - 24px); max-width: calc(100vw - 24px); gap: 8px; }
+      nav .btn-pill.btn-primary { white-space: nowrap; flex-shrink: 0; padding: 8px 12px; font-size: 11.5px; }
+      .nav-logo-img { height: 26px; max-width: 110px; }
+    }
 
     .reveal { transition: opacity .65s ease, transform .65s ease; }
     .js .reveal { opacity: 0; transform: translateY(28px); }
