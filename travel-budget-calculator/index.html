@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- ===== SEO ===== -->
+  <title>Travel Budget Planner &amp; Group Expense Splitter | TravelReadz</title>
+  <meta name="description" content="Plan your trip budget, track real spending and split shared costs with friends or family. A travel expense tracker and budget planner for up to 10 travellers.">
+  <link rel="canonical" href="https://travelreadz.com/travel-budget-calculator/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- ===== Open Graph / Twitter ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TravelReadz">
+  <meta property="og:title" content="Travel Budget Planner &amp; Group Expense Splitter | TravelReadz">
+  <meta property="og:description" content="Plan your trip budget, track real spending and split shared costs with friends or family.">
+  <meta property="og:url" content="https://travelreadz.com/travel-budget-calculator/">
+  <meta property="og:image" content="https://travelreadz.com/travel-budget-calculator/assets/other-assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TravelReadz Budget Calculator showing planned versus actual spending by category">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Travel Budget Planner &amp; Group Expense Splitter | TravelReadz">
+  <meta name="twitter:description" content="Plan your trip budget, track real spending and split shared costs with friends or family.">
+  <meta name="twitter:image" content="https://travelreadz.com/travel-budget-calculator/assets/other-assets/og-image.jpg">
+  <meta name="theme-color" content="#1f4a37">
+  <link rel="icon" href="assets/other-assets/favicon.svg" type="image/svg+xml">
+
+  <!-- ===== Fonts (system fallbacks are defined in CSS) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Font override: same typeface as the main TravelReadz landing page (Poppins). Only typography is changed here. -->
+  <style>
+    :root { --serif: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; --sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    h1, h2, h3, .brand-text, .footer-brand, .statement, .pain-list li::before, .glance-list strong, .price-line strong { font-family: var(--sans); letter-spacing: -.035em; }
+    h1, h2 { font-weight: 800; line-height: 1.06; }
+    h3 { font-weight: 700; }
+    .brand-text { font-weight: 800; letter-spacing: -.03em; }
+    .brand-text small { letter-spacing: .02em; }
+    .statement { font-weight: 700; }
+    .glance-list strong, .pain-list li::before { font-weight: 800; }
+    body { line-height: 1.7; }
+  </style>
+
+  <!-- Analytics (same IDs as the main site) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-16PK2XV7FL"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-16PK2XV7FL');</script>
+  <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","x70iqff3ym");</script>
+
+  <!-- ===== Structured data (only what the page visibly supports) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TravelReadz Budget Calculator",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Web browser",
+    "description": "A travel budget planner and expense tracker that helps travellers plan spending, track real expenses, manage group budgets and split shared costs. Supports up to 10 travellers."
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is TravelReadz Budget Calculator suitable for group trips?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can add up to 10 traveller profiles, record who paid for each expense, add shared bills, choose who took part and split the cost equally, by exact amounts or by percentages. A settlement plan then suggests transfers so the group can settle up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I manage individual traveller budgets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each traveller has a profile that shows what they paid, their share and their net balance, and you can filter the view by person. The planned budget is a single total for the trip, so TravelReadz does not set a separate spending limit for each traveller."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we split shared expenses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Add a shared expense with a title, amount, category and payer, choose the participants, then pick an equal split, exact amounts or percentages. The app checks that exact amounts equal the bill total and that percentages add up to 100%. You can edit or delete shared expenses later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I track actual expenses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Use Add Expense to enter an amount, tap a category and save. You can add a description, a date, who the expense was for and who paid. The tracker shows what you have spent, what is left, and planned versus actual spending for each category."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it support different currencies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You choose an active currency for each trip, and there is a built-in currency converter with 62 currency codes. Converter rates come from an online exchange-rate service, are cached on your device, and fall back to approximate built-in rates when fresh ones are unavailable. They are estimates, so check your bank for the rate you will actually get."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I save multiple trips?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can save up to 30 trips, switch between them, and rename, duplicate or delete them. Trips are saved automatically, and you can also save manually."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I export my budget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can export a CSV or Excel-compatible spreadsheet with trip costs, actual spending and settlement data, and you can generate a print-ready A4 PDF report through your browser's print dialog. You can also back up all your trips to a file and restore them later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does my data sync between devices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Trips are stored locally in the browser on the device you use, and there is no cloud sync. To keep a safe copy or move trips to another device, use the backup and restore tools. Restoring does not overwrite your existing trips."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I clear my browser data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because trips live in your browser, clearing browser data can remove them. Back up your trips to a file first, and restore from that file if you need to."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get the calculator after buying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "After you buy on Gumroad, you receive a PDF that contains the link to open the calculator in your browser."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on mobile?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The layout adapts to phones, with a bottom navigation bar, a mobile menu, and a bottom-sheet form for adding expenses. Daily planning switches from a table on desktop to cards on mobile."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to create an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no login or online account inside the calculator. Your trips are saved in your own browser."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate are the destination estimates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They are guidance, not a quote. TravelReadz shows suggested daily ranges based on the destination, season and travel style you choose, plus a trip-total estimate, and the app itself notes that actual costs vary. Use them as a starting point and enter your own numbers."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="TravelReadz Budget Calculator — back to top">
+        <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2l2.4 5.2 5.6-1.6-1.6 5.6L23.6 12l-5.2 2.4 1.6 5.6-5.6-1.6L12 22l-2.4-5.2-5.6 1.6 1.6-5.6L.4 12l5.2-2.4L4 4l5.6 1.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <span class="brand-text">travelreadz<small>Budget Calculator</small></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#group-travel">Group travel</a></li>
+          <li><a href="#who-its-for">Who it's for</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" data-cta="nav" href="https://travelreadz1.gumroad.com/l/Travel-Budget-Calculator?wanted=true">Get the calculator</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+
+      <!-- ============================ A. HERO ============================ -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Travel budget planner &amp; expense tracker</p>
+            <h1 id="hero-title">Know what your trip will cost — and where every payment went.</h1>
+            <p class="lead">TravelReadz Budget Calculator helps you plan your spending before you leave, track real expenses while you travel, and work out who owes whom when you share costs with friends, family or your partner.</p>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" data-cta="hero" href="https://travelreadz1.gumroad.com/l/Travel-Budget-Calculator?wanted=true">Get the Budget Calculator</a>
+              <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
+            </div>
+            <p class="price-line" data-price-line hidden><strong data-price></strong> <span data-price-note></span></p>
+
+            <ul class="hero-points">
+              <li>Plan, track and split in one place</li>
+              <li>Up to 10 travellers per trip</li>
+              <li>Works in your browser on desktop and mobile</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-desktop">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+                <img src="assets/screenshots/tracker-desktop.webp" width="1440" height="1010" fetchpriority="high"
+                     alt="TravelReadz Actual Spending screen on desktop: spent so far, remaining budget and each category's planned versus actual spending with progress bars.">
+              </div>
+              <div class="phone hero-phone">
+                <img src="assets/screenshots/add-expense-form-mobile.webp" width="390" height="844"
+                     alt="The Add Expense sheet on mobile: enter an amount, tap a category, choose who it was for and who paid, then save.">
+              </div>
+            </figure>
+            <figure class="hero-mobile">
+              <div class="phone">
+                <img src="assets/screenshots/tracker-mobile.webp" width="390" height="844"
+                     alt="TravelReadz Actual Spending screen on a phone showing spent so far, remaining budget and category progress.">
+              </div>
+            </figure>
+            <p class="demo-note">Screenshots show a demo trip (Alex &amp; Jamie, Marrakech). The numbers are illustrative.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================== AT A GLANCE STRIP ====================== -->
+      <section class="glance" aria-label="What is inside">
+        <div class="wrap">
+          <ul class="glance-list">
+            <li><strong>74</strong><span>countries with destination price guidance</span></li>
+            <li><strong>10</strong><span>traveller profiles per trip</span></li>
+            <li><strong>3</strong><span>ways to split a shared bill</span></li>
+            <li><strong>62</strong><span>currency codes in the converter</span></li>
+            <li><strong>30</strong><span>saved trips</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ========================== B. PROBLEM ========================== -->
+      <section class="section" id="problem" aria-labelledby="problem-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">The problem</p>
+          <h2 id="problem-title">Managing travel expenses is harder than it looks</h2>
+          <p class="lead">Trips rarely go over budget because of one big mistake. It is usually dozens of small ones — and no clear picture until the trip is over.</p>
+        </div>
+
+        <div class="wrap">
+          <ol class="pain-list">
+            <li><h3>You underestimate the real cost</h3><p>Flights are easy to price. A week of meals, taxis, tickets and small extras is much harder to guess.</p></li>
+            <li><h3>Small expenses go unrecorded</h3><p>A coffee, a tip, a museum ticket. Each one is tiny. Together they decide whether you finish under or over budget.</p></li>
+            <li><h3>Daily spending becomes a guess</h3><p>By day four you are no longer sure what you have spent, or whether you are on track.</p></li>
+            <li><h3>You pass your budget unnoticed</h3><p>Without a running total, you only find out you overspent when you are already home.</p></li>
+            <li><h3>Shared costs get messy</h3><p>One person books the accommodation. Another pays for dinner. Someone covers the taxi. Nobody is quite sure how it balances.</p></li>
+            <li><h3>"Who paid, and who owes what?"</h3><p>Working it out afterwards from memory and receipts is awkward, and it can strain a good trip.</p></li>
+          </ol>
+          <p class="problem-bridge">Spreadsheets and basic calculators can help, but you still have to design the layout, keep the formulas right and do the splitting yourself. A tool made for travel can remove that work.</p>
+        </div>
+      </section>
+
+      <!-- ========================= C. SOLUTION ========================= -->
+      <section class="section section-tint" id="solution" aria-labelledby="solution-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">The solution</p>
+          <h2 id="solution-title">One planner for the whole trip: before you go, while you travel, when you settle up</h2>
+          <p class="lead">TravelReadz Budget Calculator combines the tools travellers usually patch together from spreadsheets, notes and chat messages.</p>
+        </div>
+
+        <div class="wrap">
+          <div class="pillars">
+            <div class="pillar">
+              <span class="pillar-n">1</span>
+              <h3>Plan</h3>
+              <p>Set your destination, dates, season, travel style and number of travellers. Get a suggested daily range and trip total, then enter your own budget and planned costs.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-n">2</span>
+              <h3>Track</h3>
+              <p>Log each payment in a few taps. See what you have spent, what is left, and how every category compares with your plan.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-n">3</span>
+              <h3>Split</h3>
+              <p>Add traveller profiles and shared bills. Choose who took part, split the cost, and see suggested transfers to settle up.</p>
+            </div>
+          </div>
+          <p class="statement">Plan your trip before you leave. Track every expense while travelling. Know exactly where your money goes.</p>
+        </div>
+      </section>
+
+      <!-- ===================== E. HOW IT WORKS (moved up) ===================== -->
+      <section class="section" id="how-it-works" aria-labelledby="how-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">From an empty trip to a settled-up group, in six steps</h2>
+          <p class="lead">No manual needed. Here is the real interface, step by step.</p>
+        </div>
+
+        <div class="wrap">
+          <div class="strip-controls">
+            <p class="strip-hint">Swipe or use the arrows</p>
+            <div class="strip-buttons">
+              <button type="button" class="strip-btn" data-strip="prev" aria-label="Previous steps">&larr;</button>
+              <button type="button" class="strip-btn" data-strip="next" aria-label="Next steps">&rarr;</button>
+            </div>
+          </div>
+        </div>
+        <div class="steps-strip" id="steps-strip" role="region" aria-label="Six-step walkthrough, scrollable" tabindex="0">
+          <ol class="steps">
+            <li>
+              <div class="phone"><img loading="lazy" src="assets/screenshots/overview-mobile.webp" width="390" height="844" alt="Trip Setup and Overview on mobile: group name, destination country and city, currency, duration and start date."></div>
+              <span class="step-n">Step 1</span>
+              <h3>Set up your trip</h3>
+              <p>Name the trip, pick the destination, currency, length, season and number of travellers.</p>
+            </li>
+            <li>
+              <div class="phone"><img loading="lazy" src="assets/screenshots/expenses-mobile.webp" width="390" height="844" alt="Fixed pre-trip costs on mobile: flights, visa and fees, travel insurance, vaccinations, luggage and other fixed costs with a running total."></div>
+              <span class="step-n">Step 2</span>
+              <h3>Create your budget</h3>
+              <p>Enter your total planned budget and your fixed pre-trip costs, such as flights and insurance.</p>
+            </li>
+            <li>
+              <div class="phone"><img loading="lazy" src="assets/screenshots/daily-expenses-mobile.webp" width="390" height="844" alt="Daily expense planning on mobile with fill-all and copy-day tools and a card for each day of the trip."></div>
+              <span class="step-n">Step 3</span>
+              <h3>Plan daily expenses</h3>
+              <p>Set what each person expects to spend per day. Fill every day at once or copy one day to others.</p>
+            </li>
+            <li>
+              <div class="phone"><img loading="lazy" src="assets/screenshots/add-expense-form-mobile.webp" width="390" height="844" alt="Add Expense sheet on mobile with amount field, six category tiles, optional description, a For field and a Paid by field."></div>
+              <span class="step-n">Step 4</span>
+              <h3>Track actual spending</h3>
+              <p>Enter the amount, tap a category and save. Add who it was for and who paid when it matters.</p>
+            </li>
+            <li>
+              <div class="phone"><img loading="lazy" src="assets/screenshots/travellers-mobile.webp" width="390" height="844" alt="Travellers and Shared Splits on mobile with traveller profiles, balances and the start of a settlement plan."></div>
+              <span class="step-n">Step 5</span>
+              <h3>Manage shared costs</h3>
+              <p>Add traveller profiles and shared bills. See each person's balance and suggested transfers.</p>
+            </li>
+            <li>
+              <div class="phone"><img loading="lazy" src="assets/screenshots/summary-mobile.webp" width="390" height="844" alt="Budget Summary and Analysis on mobile showing total fixed costs, daily and shared expenses, planned budget, remaining budget and the grand total trip cost."></div>
+              <span class="step-n">Step 6</span>
+              <h3>Review your budget</h3>
+              <p>Check your totals, remaining budget and balances before, during and after the trip.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ========================= D. FEATURES ========================= -->
+      <section class="section section-tint" id="features" aria-labelledby="features-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">Features</p>
+          <h2 id="features-title">What each tool does for your trip</h2>
+          <p class="lead">Every feature below exists to solve a specific travel-budget headache.</p>
+        </div>
+
+        <!-- D1 -->
+        <div class="wrap feature" id="trip-planning">
+          <div class="feature-text">
+            <p class="eyebrow eyebrow-sm">Trip planning</p>
+            <h3>Start with a realistic budget estimate, not a guess</h3>
+            <dl class="fx">
+              <dt>The problem</dt>
+              <dd>You are not sure what a week in a new destination should cost, so you pick a number and hope.</dd>
+              <dt>How it works</dt>
+              <dd>Choose your destination country and, where available, a city or region. Add trip length (1–365 days), an optional start date, the season and the number of travellers. Pick Essential, Comfortable or Premium and TravelReadz shows a suggested daily range per person plus a trip-total estimate.</dd>
+              <dt>Why it matters</dt>
+              <dd>You begin with a grounded starting point, then compare it with the budget you actually have. The estimate is guidance, not a quote. Real prices vary.</dd>
+            </dl>
+            <ul class="ticks">
+              <li>Price guidance for 74 countries, with city or region adjustments for 30 of them</li>
+              <li>Season options: low, shoulder, peak and holiday or festival</li>
+              <li>Your own total budget sits next to the estimate</li>
+            </ul>
+          </div>
+          <figure class="feature-media">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/overview-desktop.webp" width="1440" height="1000" alt="Trip Setup and Overview on desktop: destination, season, travellers, planned budget of 16,000 and suggested daily ranges for Essential, Comfortable and Premium travel styles in Marrakech.">
+            </div>
+            <figcaption>Trip setup with suggested daily ranges for each travel style, plus an estimated trip total for the group.</figcaption>
+          </figure>
+        </div>
+
+        <!-- D2 -->
+        <div class="wrap feature flip" id="daily-planning">
+          <div class="feature-text">
+            <p class="eyebrow eyebrow-sm">Daily expense planning</p>
+            <h3>Plan every day of the trip without retyping the same numbers</h3>
+            <dl class="fx">
+              <dt>The problem</dt>
+              <dd>Planning a 10-day trip day by day sounds tedious, so most people skip it and only plan the big costs.</dd>
+              <dt>How it works</dt>
+              <dd>Enter fixed pre-trip costs as group totals: flights, visa and fees, insurance, vaccinations, gear and other. Then plan each day, per person, across accommodation, food, transport, activities, shopping and miscellaneous. TravelReadz multiplies by the number of travellers for you.</dd>
+              <dt>Why it matters</dt>
+              <dd>Fill one category across every day, or copy one day's amounts to a range of days. You get a detailed plan in minutes, and a clear baseline to compare against later.</dd>
+            </dl>
+          </div>
+          <figure class="feature-media">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/daily-expenses-desktop.webp" width="1440" height="1010" alt="Daily Breakdown table on desktop with fill-all and copy-day tools and a row for each day showing accommodation, food, transport, activities, shopping and miscellaneous amounts.">
+            </div>
+            <figcaption>On desktop, daily planning is a table. On mobile it becomes one card per day.</figcaption>
+          </figure>
+        </div>
+
+        <!-- D3 -->
+        <div class="wrap feature" id="spending-tracker">
+          <div class="feature-text">
+            <p class="eyebrow eyebrow-sm">Actual spending tracker</p>
+            <h3>See your plan meet reality, one payment at a time</h3>
+            <dl class="fx">
+              <dt>The problem</dt>
+              <dd>A plan is only useful if you can compare it with what really happened, and logging expenses usually feels like a chore.</dd>
+              <dt>How it works</dt>
+              <dd>Tap Add Expense, enter the amount, tap a category and save. Add a description, a date, who it was for and who paid if you need them. Each payment is stored separately and grouped under its category.</dd>
+              <dt>Why it matters</dt>
+              <dd>You always see what you have spent, what is left and how many payments you have recorded. Each category shows planned versus actual with a progress bar and flags anything over plan. You can edit or delete any entry.</dd>
+            </dl>
+          </div>
+          <figure class="feature-media media-combo">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/spending-history-desktop.webp" width="1024" height="610" alt="Spending history on desktop listing dinner, museum tickets, taxi, lunch and breakfast with amounts, who the expense was for, who paid, and Edit and Delete buttons.">
+            </div>
+            <div class="phone combo-phone">
+              <img loading="lazy" src="assets/screenshots/tracker-mobile.webp" width="390" height="844" alt="Actual Spending on mobile with spent so far, remaining budget, planned budget and transaction count.">
+            </div>
+            <figcaption>Every payment is its own entry, so you can see exactly what was paid, by whom, and fix mistakes.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============== GROUP TRAVEL (flagship, dark band) ============== -->
+      <section class="section section-dark" id="group-travel" aria-labelledby="group-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow eyebrow-light">Group travel and shared expenses</p>
+          <h2 id="group-title">Travelling with other people? This is where it earns its place.</h2>
+          <p class="lead">Shared trips are where budgets get awkward. TravelReadz gives every traveller a profile, records who paid, splits each bill the way you choose, and shows a settlement plan at the end.</p>
+        </div>
+
+        <div class="wrap group-grid">
+          <div class="group-text">
+            <h3>What you can do</h3>
+            <ul class="ticks ticks-light">
+              <li><strong>Traveller profiles.</strong> Up to 10 people, with editable names and optional profile photos.</li>
+              <li><strong>Individual figures.</strong> See what each person paid, their share and their net balance. Filter the view by person.</li>
+              <li><strong>Shared expenses.</strong> Add a bill with a title, amount, category and payer, then choose who took part.</li>
+              <li><strong>Three split methods.</strong> Equal, exact amounts or percentages. The app checks that exact amounts add up to the bill and percentages total 100%.</li>
+              <li><strong>Settlement plan.</strong> Suggested transfers between travellers so the group can settle up.</li>
+              <li><strong>Everyday payments count too.</strong> Payments logged in the tracker with a "Paid by" traveller feed into the same balances.</li>
+            </ul>
+
+            <h3 class="mt">A realistic example</h3>
+            <p>Alex and Jamie travel to Marrakech together. Alex books a riad for MAD 1,200 and they split it equally, MAD 600 each. During the trip they log breakfast, taxis, tickets, lunch and dinner and mark who paid. TravelReadz then shows:</p>
+            <div class="table-wrap">
+              <table class="mini-table">
+                <caption class="sr-only">Demo balances for Alex and Jamie</caption>
+                <thead><tr><th scope="col">Traveller</th><th scope="col">Paid</th><th scope="col">Share</th><th scope="col">Net balance</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Alex</th><td>MAD 1,380</td><td>MAD 822.50</td><td class="pos">+MAD 557.50</td></tr>
+                  <tr><th scope="row">Jamie</th><td>MAD 145</td><td>MAD 702.50</td><td class="neg">−MAD 557.50</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="result-line"><strong>Suggested settlement:</strong> Jamie pays Alex MAD 557.50. No spreadsheet, no arguing over receipts.</p>
+            <p class="fine">Demo figures from the screenshots. They are illustrative and not built into the calculator.</p>
+
+            <a class="btn btn-primary" data-cta="group" href="https://travelreadz1.gumroad.com/l/Travel-Budget-Calculator?wanted=true">Get the group expense tools</a>
+          </div>
+
+          <figure class="group-media">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/travellers-desktop.webp" width="1440" height="1010" alt="Travellers and Shared Splits on desktop: Alex and Jamie profiles with paid amounts and balances, a settlement plan saying Jamie pays Alex MAD 557.50, and a shared riad booking split equally.">
+            </div>
+            <div class="phone combo-phone">
+              <img loading="lazy" src="assets/screenshots/travellers-mobile.webp" width="390" height="844" alt="Travellers and Shared Splits on a phone with the same profiles, balances and settlement plan.">
+            </div>
+            <figcaption>Profiles, balances, shared bills and the settlement plan on one screen, on desktop and mobile.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- D5 + D6 + D7 -->
+      <section class="section" id="features-more" aria-labelledby="more-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">More tools</p>
+          <h2 id="more-title">Understand the totals, convert currencies, save for the trip</h2>
+        </div>
+
+        <!-- D5 -->
+        <div class="wrap feature flip" id="budget-overview">
+          <div class="feature-text">
+            <p class="eyebrow eyebrow-sm">Budget overview and charts</p>
+            <h3>One clear picture of what the trip costs</h3>
+            <dl class="fx">
+              <dt>The problem</dt>
+              <dd>Costs sit in different places, so the total is hard to see and harder to trust.</dd>
+              <dt>How it works</dt>
+              <dd>The summary brings together fixed costs, daily and shared costs, your planned budget, your remaining budget and the grand total. It shows whether you are under or over budget and compares your plan with the suggested range for your destination and travel style. A chart breaks daily and shared spending down by category.</dd>
+              <dt>Why it matters</dt>
+              <dd>You can see where the money is going and decide what to adjust before it becomes a problem.</dd>
+            </dl>
+          </div>
+          <figure class="feature-media media-stack">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/summary-desktop.webp" width="1184" height="1290" alt="Budget Summary and Analysis on desktop: fixed costs, daily and shared expenses, planned and remaining budget, grand total trip cost of MAD 13,450, traveller settlement and a budget comparison analysis.">
+            </div>
+            <div class="browser browser-secondary">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/charts-desktop.webp" width="1024" height="286" alt="Donut chart of daily and shared spending by category with a legend showing accommodation 52 percent, food and dining 16 percent, transport 8 percent, activities 15 percent, shopping 6 percent and miscellaneous 3 percent.">
+            </div>
+            <figcaption>The summary and the category chart from the demo trip.</figcaption>
+          </figure>
+        </div>
+
+        <!-- D6 -->
+        <div class="wrap feature" id="currency-savings">
+          <div class="feature-text">
+            <p class="eyebrow eyebrow-sm">Currency converter and savings planner</p>
+            <h3>Check prices in your own currency. See how long it takes to save.</h3>
+            <dl class="fx">
+              <dt>Currency converter</dt>
+              <dd>Choose a from and to currency, swap them, type an amount or tap a quick amount, and see the converted figure with the rate used. There are 62 currency codes. Rates come from an online exchange-rate service, are cached on your device, and fall back to approximate built-in rates when fresh ones are unavailable.</dd>
+              <dt>Savings goal planner</dt>
+              <dd>Enter a target budget, what you have already saved, a monthly contribution and, if you like, a target trip date. You see how much is still needed, your progress, the estimated time to reach the goal, and guidance on the monthly amount needed to hit your date.</dd>
+              <dt>Worth knowing</dt>
+              <dd>Converter rates are estimates, not bank rates. Check with your bank for the rate you will actually get.</dd>
+            </dl>
+          </div>
+          <figure class="feature-media media-stack">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/currency-desktop.webp" width="1024" height="404" alt="Currency converter converting 100 US dollars to 1,022.00 Moroccan dirhams, with a swap button and quick amount buttons.">
+            </div>
+            <div class="browser browser-secondary">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/savings-desktop.webp" width="1024" height="474" alt="Savings Goal Planner with target budget, amount already saved, monthly contribution and optional trip date, showing target, saved so far, still needed and time to goal.">
+            </div>
+            <figcaption>Converter and savings planner, shown here with demo values.</figcaption>
+          </figure>
+        </div>
+
+        <!-- D7 -->
+        <div class="wrap feature flip" id="trips-backup">
+          <div class="feature-text">
+            <p class="eyebrow eyebrow-sm">Multiple trips, backup and exports</p>
+            <h3>Keep every trip, and take your data with you</h3>
+            <dl class="fx">
+              <dt>The problem</dt>
+              <dd>Planning more than one trip, or sharing numbers with someone else, usually means copying files around.</dd>
+              <dt>How it works</dt>
+              <dd>Save up to 30 trips. Create, open, rename, duplicate or delete them. Back up all trips to one file and restore later; restoring never overwrites an existing trip. Export a CSV or Excel-compatible spreadsheet of costs, actual spending and settlement, or print a clean A4 PDF report from your browser.</dd>
+              <dt>Where your data lives</dt>
+              <dd>Trips are saved locally in your browser on the device you use. There is no cloud sync and no online account, so use the backup file to keep a safe copy or move trips to another device.</dd>
+            </dl>
+          </div>
+          <figure class="feature-media media-combo">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/screenshots/trips-data-desktop.webp" width="1024" height="444" alt="Trip management menu with options to manage saved trips, save the current trip, back up all trips, restore from backup, export to Excel or CSV and download a PDF or print report.">
+            </div>
+            <div class="phone combo-phone">
+              <img loading="lazy" src="assets/screenshots/more-mobile.webp" width="390" height="844" alt="Charts, Tools and Settings on mobile with the spending chart and savings goal planner.">
+            </div>
+            <figcaption>Trip management, backup and export options, on desktop and mobile.</figcaption>
+          </figure>
+        </div>
+
+        <div class="wrap center-cta">
+          <a class="btn btn-primary" data-cta="compare" href="https://travelreadz1.gumroad.com/l/Travel-Budget-Calculator?wanted=true">Plan my trip budget</a>
+        </div>
+      </section>
+
+      <!-- ========================== F. WHO FOR ========================== -->
+      <section class="section section-tint" id="who-its-for" aria-labelledby="who-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">Who it's for</p>
+          <h2 id="who-title">Built for the way different travellers actually travel</h2>
+        </div>
+        <div class="wrap">
+          <div class="who-grid">
+            <div class="who">
+              <h3>Solo travellers</h3>
+              <p>Set a realistic daily range for your destination, plan your costs, then log every payment as you go. See your remaining budget at a glance, and use the savings planner to work out how long it will take to afford the trip.</p>
+            </div>
+            <div class="who">
+              <h3>Couples</h3>
+              <p>Two profiles, one shared budget. Record who paid for what, split shared bills equally or in any proportion, and see a suggested transfer to settle up instead of a pile of small repayments.</p>
+            </div>
+            <div class="who">
+              <h3>Friends travelling together</h3>
+              <p>Up to 10 travellers. When people share a room differently or skip an activity, choose participants for each bill and split by exact amounts or percentages. Everyone can see the same balances.</p>
+            </div>
+            <div class="who">
+              <h3>Families</h3>
+              <p>Plan daily costs per person and let TravelReadz scale them to your group size. Keep fixed costs like flights and insurance as group totals, and track what the whole group spends against the plan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================== G. SPREADSHEET COMPARISON ====================== -->
+      <section class="section" id="compare" aria-labelledby="compare-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">TravelReadz vs a spreadsheet</p>
+          <h2 id="compare-title">Why use this instead of a spreadsheet?</h2>
+          <p class="lead">A spreadsheet can do almost anything, if you build it. TravelReadz is already built for the travel budget job.</p>
+        </div>
+        <div class="wrap">
+          <div class="table-wrap">
+            <table class="compare">
+              <caption class="sr-only">Comparison of a typical self-built spreadsheet with TravelReadz Budget Calculator</caption>
+              <thead>
+                <tr><th scope="col">What you need</th><th scope="col">A typical self-built spreadsheet</th><th scope="col" class="col-trz">TravelReadz Budget Calculator</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Travel-specific categories</th><td>You create the rows and columns yourself</td><td class="col-trz">Six fixed pre-trip cost types and six daily categories, ready to use</td></tr>
+                <tr><th scope="row">Planning and actual spending</th><td>Usually separate sheets you reconcile yourself</td><td class="col-trz">Planned versus actual, side by side, with progress bars</td></tr>
+                <tr><th scope="row">Traveller profiles</th><td>Names typed into columns</td><td class="col-trz">Up to 10 profiles with optional photos and individual balances</td></tr>
+                <tr><th scope="row">Shared expense splitting</th><td>Formulas you write and check</td><td class="col-trz">Equal, exact or percentage splits, with built-in checks</td></tr>
+                <tr><th scope="row">Budget summaries</th><td>Totals and charts you set up</td><td class="col-trz">Summary, under or over budget status and a category chart</td></tr>
+                <tr><th scope="row">Currency conversion</th><td>Look rates up elsewhere</td><td class="col-trz">Built-in converter with estimated rates</td></tr>
+                <tr><th scope="row">Savings planning</th><td>Another sheet to build</td><td class="col-trz">Built-in savings goal planner</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fine fine-center">Where a spreadsheet still wins: total flexibility. If you want a layout nobody else designed, build it.</p>
+        </div>
+      </section>
+
+      <!-- ===================== TRANSPARENCY / OBJECTIONS ===================== -->
+      <section class="section section-tint" id="good-to-know" aria-labelledby="know-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">Good to know</p>
+          <h2 id="know-title">Straight answers before you buy</h2>
+          <p class="lead">We would rather you know exactly what this is.</p>
+        </div>
+        <div class="wrap">
+          <ul class="know-list">
+            <li><h3>Your data stays on your device</h3><p>Trips are stored in your browser (IndexedDB, with a localStorage fallback). There is no cloud sync and no online account. Back up before you clear browser data or switch devices.</p></li>
+            <li><h3>Exchange rates are estimates</h3><p>The converter uses an online rate service, a local cache and an approximate fallback. Always check your bank for the rate you will receive.</p></li>
+            <li><h3>Destination figures are guidance</h3><p>Suggested daily ranges help you start. Actual prices change with the season, your choices and the day.</p></li>
+            <li><h3>You enter your own numbers</h3><p>Planned costs and payments are typed in by you. TravelReadz organises, adds up and compares them.</p></li>
+            <li><h3>Clear limits</h3><p>Up to 10 travellers per trip and up to 30 saved trips.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============================ H. FAQ ============================ -->
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="wrap narrow-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+        <div class="wrap faq-wrap">
+          <div class="faq" id="faq-list">
+            <details>
+              <summary>Is TravelReadz Budget Calculator suitable for group trips?</summary>
+              <div class="answer"><p>Yes. You can add up to 10 traveller profiles, record who paid for each expense, add shared bills, choose who took part and split the cost equally, by exact amounts or by percentages. A settlement plan then suggests transfers so the group can settle up.</p></div>
+            </details>
+            <details>
+              <summary>Can I manage individual traveller budgets?</summary>
+              <div class="answer"><p>Each traveller has a profile that shows what they paid, their share and their net balance, and you can filter the view by person. The planned budget is a single total for the trip, so TravelReadz does not set a separate spending limit for each traveller.</p></div>
+            </details>
+            <details>
+              <summary>Can we split shared expenses?</summary>
+              <div class="answer"><p>Yes. Add a shared expense with a title, amount, category and payer, choose the participants, then pick an equal split, exact amounts or percentages. The app checks that exact amounts equal the bill total and that percentages add up to 100%. You can edit or delete shared expenses later.</p></div>
+            </details>
+            <details>
+              <summary>Can I track actual expenses?</summary>
+              <div class="answer"><p>Yes. Use Add Expense to enter an amount, tap a category and save. You can add a description, a date, who the expense was for and who paid. The tracker shows what you have spent, what is left, and planned versus actual spending for each category.</p></div>
+            </details>
+            <details>
+              <summary>Does it support different currencies?</summary>
+              <div class="answer"><p>You choose an active currency for each trip, and there is a built-in currency converter with 62 currency codes. Converter rates come from an online exchange-rate service, are cached on your device, and fall back to approximate built-in rates when fresh ones are unavailable. They are estimates, so check your bank for the rate you will actually get.</p></div>
+            </details>
+            <details>
+              <summary>Can I save multiple trips?</summary>
+              <div class="answer"><p>Yes. You can save up to 30 trips, switch between them, and rename, duplicate or delete them. Trips are saved automatically, and you can also save manually.</p></div>
+            </details>
+            <details>
+              <summary>Can I export my budget?</summary>
+              <div class="answer"><p>Yes. You can export a CSV or Excel-compatible spreadsheet with trip costs, actual spending and settlement data, and you can generate a print-ready A4 PDF report through your browser&#x27;s print dialog. You can also back up all your trips to a file and restore them later.</p></div>
+            </details>
+            <details>
+              <summary>Does my data sync between devices?</summary>
+              <div class="answer"><p>No. Trips are stored locally in the browser on the device you use, and there is no cloud sync. To keep a safe copy or move trips to another device, use the backup and restore tools. Restoring does not overwrite your existing trips.</p></div>
+            </details>
+            <details>
+              <summary>What happens if I clear my browser data?</summary>
+              <div class="answer"><p>Because trips live in your browser, clearing browser data can remove them. Back up your trips to a file first, and restore from that file if you need to.</p></div>
+            </details>
+            <details>
+              <summary>How do I get the calculator after buying?</summary>
+              <div class="answer"><p>After you buy on Gumroad, you receive a PDF that contains the link to open the calculator in your browser.</p></div>
+            </details>
+            <details>
+              <summary>Does it work on mobile?</summary>
+              <div class="answer"><p>Yes. The layout adapts to phones, with a bottom navigation bar, a mobile menu, and a bottom-sheet form for adding expenses. Daily planning switches from a table on desktop to cards on mobile.</p></div>
+            </details>
+            <details>
+              <summary>Do I need to create an account?</summary>
+              <div class="answer"><p>There is no login or online account inside the calculator. Your trips are saved in your own browser.</p></div>
+            </details>
+            <details>
+              <summary>How accurate are the destination estimates?</summary>
+              <div class="answer"><p>They are guidance, not a quote. TravelReadz shows suggested daily ranges based on the destination, season and travel style you choose, plus a trip-total estimate, and the app itself notes that actual costs vary. Use them as a starting point and enter your own numbers.</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================== I. FINAL CTA ====================== -->
+      <section class="final" id="get-it" aria-labelledby="final-title">
+        <div class="wrap final-inner">
+          <h2 id="final-title">Plan smarter. Stay on top of your spending. Make group travel expenses easier to manage.</h2>
+          <p class="lead">Set your budget before you leave, record every payment as you go, and finish the trip knowing exactly where your money went and who owes whom.</p>
+          <a class="btn btn-primary btn-lg" data-cta="final" href="https://travelreadz1.gumroad.com/l/Travel-Budget-Calculator?wanted=true">Get TravelReadz Budget Calculator</a>
+          <p class="price-line price-line-light" data-price-line hidden><strong data-price></strong> <span data-price-note></span></p>
+          <ul class="final-points">
+            <li>Plan, track and split in one place</li>
+            <li>Export to CSV or PDF, and back up your trips</li>
+            <li>Data stored locally in your browser</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">travelreadz</p>
+        <p class="fine">Global Travel Budget Calculator</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="fine footer-note">Screenshots are real captures of the calculator using demo data. Exchange rates and destination figures are estimates and guidance only.</p>
+      <p class="fine">&copy; <span id="year">2026</span> TravelReadz</p>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile CTA (appears after the hero, hides near the final CTA) -->
+  <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
+    <a class="btn btn-primary" data-cta="sticky" href="https://travelreadz1.gumroad.com/l/Travel-Budget-Calculator?wanted=true" tabindex="-1">Get the Budget Calculator</a>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
